@@ -8,15 +8,15 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-03 13:46-0400\n"
-"PO-Revision-Date: 2026-08-09 06:31+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-18 23:17+0000\n"
+"Last-Translator: vorbis <vorbis@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/neodb/neodb/es/>\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.9.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: boofilsic/settings.py:504 common/models/lang.py:232
 msgid "English"
@@ -69,7 +69,7 @@ msgstr "Valor de identificador principal"
 
 #: catalog/forms.py:177
 msgid "Invalid date, expecting YYYY, YYYY-MM or YYYY-MM-DD."
-msgstr ""
+msgstr "Fecha no válida, se esperaba AAAA, AAAA-MM o AAAA-MM-DD."
 
 #: catalog/models/book.py:141 catalog/models/book.py:160
 #: catalog/models/common.py:290 catalog/models/common.py:308
@@ -193,11 +193,11 @@ msgstr "BooksTW"
 #: catalog/models/common.py:31 catalog/models/common.py:95
 #: catalog/models/common.py:97
 msgid "Bibliotek.dk"
-msgstr ""
+msgstr "Bibliotek.dk"
 
 #: catalog/models/common.py:32 catalog/models/common.py:96
 msgid "eReolen.dk"
-msgstr ""
+msgstr "eReolen.dk"
 
 #: catalog/models/common.py:33 catalog/models/common.py:78
 #: catalog/templates/movie.html:41 catalog/templates/people.html:39
@@ -227,7 +227,7 @@ msgstr "Steam"
 
 #: catalog/models/common.py:39 catalog/models/common.py:119
 msgid "itch.io"
-msgstr ""
+msgstr "itch.io"
 
 #: catalog/models/common.py:40 catalog/models/common.py:120
 msgid "Bangumi"
@@ -279,7 +279,7 @@ msgstr "WikiData"
 
 #: catalog/models/common.py:52 catalog/models/common.py:129
 msgid "Open Library"
-msgstr ""
+msgstr "Open Library"
 
 #: catalog/models/common.py:53
 msgid "MusicBrainz"
@@ -287,7 +287,7 @@ msgstr "MusicBrainz"
 
 #: catalog/models/common.py:54
 msgid "WorldCat"
-msgstr ""
+msgstr "WorldCat"
 
 #: catalog/models/common.py:55 catalog/models/common.py:131
 msgid "MobyGames"
@@ -295,7 +295,7 @@ msgstr "MobyGames"
 
 #: catalog/models/common.py:56 catalog/models/common.py:132
 msgid "StoryGraph"
-msgstr ""
+msgstr "StoryGraph"
 
 #: catalog/models/common.py:57 catalog/models/common.py:123
 msgid "YouTube Music"
@@ -303,31 +303,31 @@ msgstr "YouTube Music"
 
 #: catalog/models/common.py:58
 msgid "RateYourMusic"
-msgstr ""
+msgstr "RateYourMusic"
 
 #: catalog/models/common.py:59
 msgid "AniList"
-msgstr ""
+msgstr "AniList"
 
 #: catalog/models/common.py:60
 msgid "Readmoo"
-msgstr ""
+msgstr "Readmoo"
 
 #: catalog/models/common.py:61
 msgid "MyAnimeList"
-msgstr ""
+msgstr "MyAnimeList"
 
 #: catalog/models/common.py:62 catalog/models/common.py:143
 msgid "MangaUpdates"
-msgstr ""
+msgstr "MangaUpdates"
 
 #: catalog/models/common.py:63
 msgid "TheTVDB"
-msgstr ""
+msgstr "TheTVDB"
 
 #: catalog/models/common.py:64
 msgid "BnF"
-msgstr ""
+msgstr "BnF"
 
 #: catalog/models/common.py:69
 msgid "ISBN10"
@@ -359,7 +359,7 @@ msgstr "GTIN UPC EAN"
 
 #: catalog/models/common.py:76
 msgid "OCLC Number"
-msgstr ""
+msgstr "Número OCLC"
 
 #: catalog/models/common.py:77
 msgid "RSS Feed URL"
@@ -419,7 +419,7 @@ msgstr "Libro de BooksTW"
 
 #: catalog/models/common.py:94
 msgid "Readmoo Book"
-msgstr ""
+msgstr "Libro de Readmoo"
 
 #: catalog/models/common.py:98
 msgid "BnF Catalogue"
@@ -471,11 +471,11 @@ msgstr "Persona de TMDB"
 
 #: catalog/models/common.py:114
 msgid "Open Library Author"
-msgstr ""
+msgstr "Autor de Open Library"
 
 #: catalog/models/common.py:115
 msgid "IGDB Company"
-msgstr ""
+msgstr "Compañía de IGDB"
 
 #: catalog/models/common.py:116
 msgid "IGDB Game"
@@ -491,27 +491,27 @@ msgstr "Juego de Steam"
 
 #: catalog/models/common.py:130
 msgid "Open Library Work"
-msgstr ""
+msgstr "Trabajo de Open Library"
 
 #: catalog/models/common.py:133
 msgid "RateYourMusic Release"
-msgstr ""
+msgstr "Lanzamiento de RateYourMusic"
 
 #: catalog/models/common.py:137
 msgid "AniList Anime"
-msgstr ""
+msgstr "Anime de AniList"
 
 #: catalog/models/common.py:138
 msgid "AniList Manga"
-msgstr ""
+msgstr "Manga de AniList"
 
 #: catalog/models/common.py:139
 msgid "MyAnimeList Anime"
-msgstr ""
+msgstr "Anime de MyAnimeList"
 
 #: catalog/models/common.py:140
 msgid "MyAnimeList Manga"
-msgstr ""
+msgstr "Manga de MyAnimeList"
 
 #: catalog/models/common.py:146
 msgid "TheTVDB Series"
@@ -606,7 +606,7 @@ msgstr "Colección"
 
 #: catalog/models/common.py:188 catalog/models/common.py:201
 msgid "Person / Organization"
-msgstr ""
+msgstr "Persona / Organización"
 
 #: catalog/models/common.py:192 catalog/models/common.py:206
 #: common/templates/_header.html:37
@@ -667,27 +667,27 @@ msgstr "pendiente"
 
 #: catalog/models/creator.py:27
 msgid "verified"
-msgstr ""
+msgstr "verificado"
 
 #: catalog/models/creator.py:28
 msgid "failed"
-msgstr ""
+msgstr "Fallado"
 
 #: catalog/models/creator.py:31
 msgid "no feed url available for this item"
-msgstr ""
+msgstr "no hay URL de feed disponible para este elemento"
 
 #: catalog/models/creator.py:32
 msgid "unable to fetch or parse the feed"
-msgstr ""
+msgstr "No se ha podido obtener o parsear el feed"
 
 #: catalog/models/creator.py:33
 msgid "no audio episode found in the feed"
-msgstr ""
+msgstr "No se ha encontrado ningún episodio de audio en el feed"
 
 #: catalog/models/creator.py:36
 msgid "no matching identity found in the feed or its linked website"
-msgstr ""
+msgstr "No se ha encontrado ninguna identidad que coincida en el feed o en el sitio enlazado"
 
 #: catalog/models/game.py:30
 msgid "Main Game"
@@ -742,7 +742,7 @@ msgstr "fecha de publicación"
 #: catalog/models/music.py:128 catalog/models/tv.py:249
 #: catalog/models/tv.py:476
 msgid "YYYY, YYYY-MM or YYYY-MM-DD"
-msgstr ""
+msgstr "YYYY, YYYY-MM o YYY-MM-DD"
 
 #: catalog/models/game.py:169 catalog/templates/game.html:17
 msgid "release type"
@@ -818,15 +818,15 @@ msgstr "productora"
 
 #: catalog/models/item.py:247
 msgid "record label"
-msgstr ""
+msgstr "Sello discográfico"
 
 #: catalog/models/item.py:248
 msgid "distributor"
-msgstr ""
+msgstr "distribuidor"
 
 #: catalog/models/item.py:249
 msgid "studio"
-msgstr ""
+msgstr "estudio"
 
 #: catalog/models/item.py:250 catalog/models/performance.py:231
 #: catalog/models/performance.py:438
@@ -854,7 +854,7 @@ msgstr "nombre"
 
 #: catalog/models/item.py:282 catalog/templates/_item_credits_list.html:30
 msgid "character name"
-msgstr ""
+msgstr "nombre del personaje"
 
 #: catalog/models/item.py:420 catalog/models/item.py:452
 #: journal/models/collection.py:108
@@ -884,7 +884,7 @@ msgstr "ID de la fuente"
 
 #: catalog/models/item.py:1722
 msgid "source url"
-msgstr "URL de la fuente"
+msgstr "URL de origen"
 
 #: catalog/models/item.py:1738
 msgid "IdType of the source site"
@@ -968,7 +968,7 @@ msgstr "Actor de voz"
 
 #: catalog/models/people.py:47
 msgid "Host"
-msgstr ""
+msgstr "Anfitrión"
 
 #: catalog/models/people.py:48
 msgid "Playwright"
@@ -996,7 +996,7 @@ msgstr "Editor"
 
 #: catalog/models/people.py:56
 msgid "Distributor"
-msgstr ""
+msgstr "Distribuidor"
 
 #: catalog/models/people.py:57
 msgid "Production Company"
@@ -1004,7 +1004,7 @@ msgstr "Productora"
 
 #: catalog/models/people.py:58
 msgid "Record Label"
-msgstr ""
+msgstr "Sello discográfico"
 
 #: catalog/models/people.py:59
 msgid "Developer"
@@ -1012,7 +1012,7 @@ msgstr "Herramientas de desarrollador"
 
 #: catalog/models/people.py:60
 msgid "Studio"
-msgstr ""
+msgstr "Estudio"
 
 #: catalog/models/people.py:61
 msgid "Publishing House"
@@ -1024,15 +1024,15 @@ msgstr "Compañía teatral"
 
 #: catalog/models/people.py:63
 msgid "Crew"
-msgstr ""
+msgstr "Reparto"
 
 #: catalog/models/people.py:151
 msgid "type"
-msgstr ""
+msgstr "tipo"
 
 #: catalog/models/people.py:163
 msgid "bio"
-msgstr ""
+msgstr "biografía"
 
 #: catalog/models/people.py:172
 msgid "date of birth"
@@ -1044,11 +1044,11 @@ msgstr "fecha de fallecimiento"
 
 #: catalog/models/people.py:486
 msgid "character"
-msgstr ""
+msgstr "personaje"
 
 #: catalog/models/people.py:490
 msgid "Character name for actor roles"
-msgstr ""
+msgstr "Nombre del personaje que interpreta el actor"
 
 #: catalog/models/performance.py:130
 msgid "required"
@@ -1120,27 +1120,27 @@ msgstr "El elemento ha sido fusionado con otro."
 
 #: catalog/templates/_catalog_confirm_item.html:22
 msgid "Item has been marked by users."
-msgstr "El elemento ha sido marcado por los usuarios."
+msgstr "Este elemento ha sido registrado por usuarios."
 
 #: catalog/templates/_catalog_edit_preview.html:11
 msgid "Confirm changes"
-msgstr ""
+msgstr "Confirmar cambios"
 
 #: catalog/templates/_catalog_edit_preview.html:16
 msgid "Please correct the errors below."
-msgstr ""
+msgstr "Por favor, corrija los errores a continuación."
 
 #: catalog/templates/_catalog_edit_preview.html:24
 msgid "Field"
-msgstr ""
+msgstr "Campo"
 
 #: catalog/templates/_catalog_edit_preview.html:25
 msgid "From"
-msgstr ""
+msgstr "De"
 
 #: catalog/templates/_catalog_edit_preview.html:26
 msgid "To"
-msgstr ""
+msgstr "A"
 
 #: catalog/templates/_catalog_edit_preview.html:45
 msgid "No changes detected."
@@ -1149,7 +1149,7 @@ msgstr "No se detectaron cambios."
 #: catalog/templates/_catalog_edit_preview.html:54
 #: users/templates/users/register.html:100
 msgid "Confirm and save"
-msgstr ""
+msgstr "Confirmar y guardar"
 
 #: catalog/templates/_catalog_edit_preview.html:57
 msgid "Back to editing"
@@ -1169,7 +1169,7 @@ msgstr "Colecciones"
 
 #: catalog/templates/_discover_collections.html:8
 msgid "Lists made by members, most recently updated first."
-msgstr ""
+msgstr "Listas hechas por los miembros, las actualizadas más recientemente primero."
 
 #: catalog/templates/_discover_collections.html:12
 #: catalog/templates/_discover_shelf.html:14
@@ -1177,7 +1177,7 @@ msgstr ""
 #: catalog/templates/discover.html:196 catalog/templates/discover.html:225
 #: journal/templates/profile.html:75 journal/templates/profile_items.html:16
 msgid "Scroll left"
-msgstr ""
+msgstr "Desplazar hacia la izquierda"
 
 #: catalog/templates/_discover_collections.html:18
 #: catalog/templates/_discover_shelf.html:20
@@ -1185,16 +1185,16 @@ msgstr ""
 #: catalog/templates/discover.html:202 catalog/templates/discover.html:231
 #: journal/templates/profile.html:81 journal/templates/profile_items.html:22
 msgid "Scroll right"
-msgstr ""
+msgstr "Desplazar hacia la derecha"
 
 #: catalog/templates/_discover_originals.html:5
 #: catalog/templates/_discover_originals.html:10
 msgid "Fediverse originals"
-msgstr ""
+msgstr "Originales del Fediverso"
 
 #: catalog/templates/_discover_originals.html:12
 msgid "Podcasts by creators on the Fediverse. Play right on this page."
-msgstr ""
+msgstr "Pódcasts de creadores del Fediverso. Escúchalos aquí mismo."
 
 #: catalog/templates/_discover_originals.html:15
 msgid "All original shows"
@@ -1204,7 +1204,7 @@ msgstr "Todos los programas originales"
 #: catalog/templates/_item_card_metadata_podcast.html:15
 #: social/templates/_event_post.html:38
 msgid "Play"
-msgstr ""
+msgstr "Reproducir"
 
 #: catalog/templates/_discover_originals.html:49
 #, python-format
@@ -1225,7 +1225,7 @@ msgstr "Tendencias"
 
 #: catalog/templates/_discover_spotlight.html:9
 msgid "Marked most across the Fediverse recently."
-msgstr ""
+msgstr "Los más registrados en el Fediverso últimamente."
 
 #: catalog/templates/_discover_spotlight.html:41
 #, python-format
@@ -1434,13 +1434,11 @@ msgid "Because of <a href=\"%(url)s\">%(title)s</a>"
 msgstr ""
 
 #: catalog/templates/_reco_seeds.html:7
-#, fuzzy, python-format
-#| msgid "%(counter)s min read"
-#| msgid_plural "%(counter)s min read"
+#, python-format
 msgid "and %(counter)s more"
 msgid_plural "and %(counter)s more"
-msgstr[0] "%(counter)s min de lectura"
-msgstr[1] "%(counter)s min de lectura"
+msgstr[0] "y %(counter)s más"
+msgstr[1] "y %(counter)s más"
 
 #: catalog/templates/_search_suggest.html:2
 msgid "Suggestions"
@@ -1499,7 +1497,7 @@ msgstr "Este elemento ha sido fusionado con otro."
 
 #: catalog/templates/_sidebar_edit.html:53
 msgid "This item has been marked by users."
-msgstr "Este elemento ha sido marcado por usuarios."
+msgstr "Este elemento ha sido registrado por usuarios."
 
 #: catalog/templates/_sidebar_edit.html:58
 msgid "The following items are merged into this item"
@@ -1613,7 +1611,7 @@ msgstr "Limpiar temporadas"
 
 #: catalog/templates/_sidebar_edit.html:242
 msgid "Remove seasons not marked"
-msgstr "eliminar temporada sin marcadores"
+msgstr "Quitar las temporadas no registradas"
 
 #: catalog/templates/_sidebar_edit.html:248
 msgid "Merge"
@@ -1975,7 +1973,7 @@ msgstr ""
 
 #: catalog/templates/discover.html:77
 msgid "Mark what you read, watch, play and hear. Rate it, review it, put it in a collection, and share it with friends across the Fediverse and Bluesky."
-msgstr ""
+msgstr "Registra lo que lees, ves, juegas y escuchas. Puntúalo, reseñalo, añádelo a una colección y compártelo con tus amigos en el Fediverso y Bluesky."
 
 #: catalog/templates/discover.html:82 common/templates/common/about.html:34
 msgid "Get started"
@@ -2095,7 +2093,7 @@ msgstr ""
 
 #: catalog/templates/discover.html:260
 msgid "Public marks, comments and reviews from around the Fediverse."
-msgstr ""
+msgstr "Registros públicos, comentarios y reseñas de todo el Fediverso."
 
 #: catalog/templates/discover.html:264
 msgid "Open the feed"
@@ -2186,7 +2184,7 @@ msgstr "elige una de las temporadas para comentar"
 
 #: catalog/templates/item_base.html:116
 msgid "Mark, comment and collect"
-msgstr "marcar, comentar y coleccionar"
+msgstr "Registrar, comentar y coleccionar"
 
 #: catalog/templates/item_base.html:129
 msgid "Login or register to review or add this item to your collection."
@@ -2526,11 +2524,11 @@ msgstr "¿Confirmar la cancelación de la fusión?"
 
 #: catalog/views/edit.py:618
 msgid "Cannot be merged to an item already deleted or merged"
-msgstr "No se puede fusionar con un elemento eliminado o ya fusionado."
+msgstr "No se puede fusionar con un elemento que ya ha sido eliminado o fusionado"
 
 #: catalog/views/edit.py:623
 msgid "Cannot merge items in different categories"
-msgstr "No es posible fusionar elementos que pertenecen a categorías distintas."
+msgstr "No se pueden fusionar elementos de categorías distintas"
 
 #: catalog/views/edit.py:627
 msgid "Cannot merge an item to itself"
@@ -2613,7 +2611,7 @@ msgstr "No se encontró el elemento"
 #: catalog/views/view.py:108 catalog/views/view.py:137
 #: catalog/views/view.py:220
 msgid "Item no longer exists"
-msgstr "El elemento ya no existe."
+msgstr "Este elemento ya no existe"
 
 #: catalog/views/view.py:217
 msgid "Invalid role"
@@ -2630,7 +2628,7 @@ msgstr ""
 
 #: catalog/views/view.py:994
 msgid "Most marked across the Fediverse recently. Refreshed every hour."
-msgstr ""
+msgstr "Los más registrados en el Fediverso últimamente. Se actualiza cada hora."
 
 #: common/models/game_platform.py:30
 msgctxt "platform"
@@ -4693,7 +4691,7 @@ msgstr ""
 
 #: common/views_manage.py:523
 msgid "Minimum public marks an item needs before similarity rows are built for it."
-msgstr ""
+msgstr "Número mínimo de registros públicos que necesita un elemento para que se generen las filas de similitud."
 
 #: common/views_manage.py:529
 msgid "Target item mark threshold"
@@ -4701,7 +4699,7 @@ msgstr ""
 
 #: common/views_manage.py:531
 msgid "Minimum public marks an item needs to be eligible as a recommendation target."
-msgstr ""
+msgstr "Número mínimo de registros públicos que necesita un elemento para poder ser candidato a recomendación."
 
 #: common/views_manage.py:537
 msgid "Top-K similar items per source"
@@ -4781,7 +4779,7 @@ msgstr "Peso de la puntuación"
 
 #: common/views_manage.py:604
 msgid "How much a rating above or below the user's own average raises or lowers the weight of a mark. 0 ignores ratings."
-msgstr ""
+msgstr "Cuánto aumenta o reduce el peso de un registro una puntuación situada por encima o por debajo de la media del propio usuario. 0 ignora las puntuaciones."
 
 #: common/views_manage.py:611
 msgid "Review boost"
@@ -4789,7 +4787,7 @@ msgstr "Impulso de reseñas"
 
 #: common/views_manage.py:613
 msgid "Extra weight for a mark when its owner also wrote a public review of the item."
-msgstr ""
+msgstr "Peso adicional para un registro cuando su autor también ha escrito una reseña pública del elemento."
 
 #: common/views_manage.py:620
 msgid "Comment and note boost"
@@ -4808,20 +4806,16 @@ msgid "Tags, collections and credits shared by more items than this are too broa
 msgstr ""
 
 #: common/views_manage.py:653
-#, fuzzy
-#| msgid "Featured tag"
 msgid "Feature shrinkage"
-msgstr "Etiqueta destacada"
+msgstr "Atenuación de características"
 
 #: common/views_manage.py:655
 msgid "Items sharing fewer tags, collections or credits than this score lower. 0 turns it off. Applies from the next similarity build."
 msgstr ""
 
 #: common/views_manage.py:662
-#, fuzzy
-#| msgid "Collection weight"
 msgid "Collection item cap"
-msgstr "Peso de las colecciones"
+msgstr "Máximo de elementos por colección"
 
 #: common/views_manage.py:664
 msgid "Collections with more items than this are too broad to link items and are ignored. 0 uses the feature item cap."
@@ -4841,7 +4835,7 @@ msgstr "Peso de las colecciones"
 
 #: common/views_manage.py:648
 msgid "Weight of shared public collections in similar items, relative to shared marks at 1."
-msgstr ""
+msgstr "Peso de las colecciones públicas compartidas al calcular elementos similares, tomando como 1 el de los registros compartidos."
 
 #: common/views_manage.py:654
 msgid "Credit weight"
@@ -4860,10 +4854,8 @@ msgid "A mark rated this far below the user's own average counts against its sim
 msgstr ""
 
 #: common/views_manage.py:684
-#, fuzzy
-#| msgid "Rating weight"
 msgid "Negative signal weight"
-msgstr "Peso de la puntuación"
+msgstr "Peso de la señal negativa"
 
 #: common/views_manage.py:686
 msgid "How strongly items similar to low-rated, dropped or dismissed items are pushed down. 0 turns it off."
@@ -4878,10 +4870,8 @@ msgid "A mark this old counts half as much as a new one, and never less than a q
 msgstr ""
 
 #: common/views_manage.py:700
-#, fuzzy
-#| msgid "Recommendations"
 msgid "Recommendations per seed"
-msgstr "Recomendaciones"
+msgstr "Recomendaciones por elemento de partida"
 
 #: common/views_manage.py:702
 msgid "At most this many recommendations led by the same mark come before the rest. 0 turns it off."
@@ -4896,10 +4886,8 @@ msgid "Recommend one edition of a work and one season of a show, and count marks
 msgstr ""
 
 #: common/views_manage.py:733
-#, fuzzy
-#| msgid "Divehi"
 msgid "Diversity"
-msgstr "Maldivo"
+msgstr "Diversidad"
 
 #: common/views_manage.py:735
 msgid "How strongly a recommendation similar to a better one in the same category is pushed down, so that the list varies more. 0 turns it off."
@@ -4914,20 +4902,16 @@ msgid "Each further mark that leads to the same recommendation adds this share o
 msgstr ""
 
 #: common/views_manage.py:752
-#, fuzzy
-#| msgid "Rating weight"
 msgid "Cap negative signals"
-msgstr "Peso de la puntuación"
+msgstr "Tope de señales negativas"
 
 #: common/views_manage.py:754
 msgid "Count only the strongest low-rated, dropped or dismissed items against each recommendation, as many as count for it."
 msgstr ""
 
 #: common/views_manage.py:759
-#, fuzzy
-#| msgid "Rating weight"
 msgid "Dismissal weight"
-msgstr "Peso de la puntuación"
+msgstr "Peso del descarte"
 
 #: common/views_manage.py:761
 msgid "How strongly items similar to dismissed items are pushed down. -1 uses the negative signal weight."
@@ -6870,8 +6854,8 @@ msgstr "Feed RSS"
 #, python-format
 msgid "%(counter)s min read"
 msgid_plural "%(counter)s min read"
-msgstr[0] "%(counter)s min de lectura"
-msgstr[1] "%(counter)s min de lectura"
+msgstr[0] "%(counter)s minuto de lectura"
+msgstr[1] "%(counter)s minutos de lectura"
 
 #: journal/templates/user_article_list.html:120
 msgid "Write an article"
@@ -7385,8 +7369,8 @@ msgstr ""
 #, python-format
 msgid "marked %(counter)s item"
 msgid_plural "marked %(counter)s items"
-msgstr[0] "marcó %(counter)s elemento"
-msgstr[1] "marcó %(counter)s elementos"
+msgstr[0] "registró %(counter)s elemento"
+msgstr[1] "registró %(counter)s elementos"
 
 #: social/templates/_event_post.html:20
 msgid "boosted"
@@ -8613,7 +8597,7 @@ msgstr ""
 
 #: users/templates/users/import/neodb.html:14
 msgid "Marks, ratings, comments, tags, reviews and notes. An NDJSON archive also has collections, articles, and your display name and bio."
-msgstr ""
+msgstr "Registros, puntuaciones, comentarios, etiquetas, reseñas y notas. Un archivo NDJSON incluye además colecciones, artículos, tu nombre visible y tu biografía."
 
 #: users/templates/users/import/neodb.html:15
 msgid "Posts."
@@ -8681,7 +8665,7 @@ msgstr ""
 
 #: users/templates/users/data.html:500
 msgid "Your articles are exchanged as WordPress posts in the WXR format, which WordPress and most blogging tools can read and write. Marks, reviews and notes are not included: use the NeoDB archive above for those."
-msgstr ""
+msgstr "Tus artículos se intercambian como entradas de WordPress en formato WXR, que WordPress y la mayoría de las herramientas de blogs pueden leer y escribir. Los registros, reseñas y notas no se incluyen: para eso, usa el archivo de NeoDB de arriba."
 
 #: users/templates/users/data.html:503
 msgid "Article title, body, excerpt, tags, dates and featured image are exchanged. Comments and custom fields are ignored."
@@ -9053,7 +9037,7 @@ msgstr ""
 
 #: users/templates/users/preferences.html:175
 msgid "When start to read/watch/play/... an item in these categories, a bookmark will be created automatically. Bookmarks can be viewed and managed in most <a href=\"https://joinmastodon.org/apps\" target=\"_blank\">Mastodon compatible apps</a>; your replies to these posts will automatically become notes for the item."
-msgstr ""
+msgstr "Cuando empieces a leer/ver/jugar/... un elemento de estas categorías, se creará un marcador automáticamente. Los marcadores se pueden ver y gestionar en la mayoría de <a href=\"https://joinmastodon.org/apps\" target=\"_blank\">aplicaciones compatibles con Mastodon</a>; tus respuestas a estas publicaciones se convertirán automáticamente en notas del elemento."
 
 #: users/templates/users/preferences.html:183
 msgid "Turn replies to my own catalog item posts into notes for the item"
@@ -9287,7 +9271,7 @@ msgstr ""
 
 #: users/templates/users/steam_import.html:68
 msgid "Import marks with these estimated status"
-msgstr ""
+msgstr "Importar los registros con estos estados estimados"
 
 #: users/templates/users/steam_import.html:74
 msgid "Launched in playing threshold"
@@ -9376,7 +9360,7 @@ msgstr ""
 
 #: users/templates/users/user_task_status.html:33
 msgid "Failed links, you may have to mark them manually"
-msgstr ""
+msgstr "Enlaces fallidos, es posible que tengas que registrarlos manualmente"
 
 #: users/templates/users/verify.html:22
 msgid "Please enter the verification code you received."
@@ -9440,10 +9424,8 @@ msgid "Email addresses from this domain are not accepted."
 msgstr ""
 
 #: users/views/account.py:244
-#, fuzzy
-#| msgid "Registration captcha for email only"
 msgid "Registration with email is not available"
-msgstr "Captcha de registro solo para correo electrónico"
+msgstr "El registro con email no está disponible"
 
 #: users/views/account.py:246
 msgid "Only accounts that already have this email address linked can log in with it. Please use a different login method."
@@ -9667,10 +9649,8 @@ msgstr "El nombre es obligatorio"
 #: social/templates/conversation.html:18
 #: social/templates/conversation_new.html:17
 #: social/templates/conversations.html:9 social/templates/conversations.html:17
-#, fuzzy
-#| msgid "pages"
 msgid "Messages"
-msgstr "páginas"
+msgstr "Mensajes"
 
 #: social/conversations.py:105
 #, python-brace-format
@@ -9688,42 +9668,32 @@ msgid "You cannot send messages to @{handle}."
 msgstr ""
 
 #: social/conversations.py:133
-#, fuzzy
-#| msgid "Category not found"
 msgid "Conversation not found"
-msgstr "Categoría no encontrada"
+msgstr "Conversación no encontrada"
 
 #: social/conversations.py:171 social/conversations.py:232
-#, fuzzy
-#| msgid "Content cannot be empty."
 msgid "Message cannot be empty."
-msgstr "El contenido no puede estar vacío."
+msgstr "El mensaje no puede estar vacío."
 
 #: social/conversations.py:173
 msgid "Add at least one recipient."
 msgstr ""
 
 #: social/templates/conversation.html:32
-#, fuzzy
-#| msgid "Mark all as read"
 msgid "Mark as unread"
-msgstr "marcar todo como leído"
+msgstr "Marcar como no leído"
 
 #: social/templates/conversation.html:41
-#, fuzzy
-#| msgid "Remove item"
 msgid "Remove from list"
-msgstr "eliminar elemento"
+msgstr "Quitar de la lista"
 
 #: social/templates/conversation.html:50
 msgid "Earlier messages"
 msgstr ""
 
 #: social/templates/conversation.html:101
-#, fuzzy
-#| msgid "Write a review"
 msgid "Write a message"
-msgstr "Escribir una reseña"
+msgstr "Escribir un mensaje"
 
 #: social/templates/conversation.html:102
 #: social/templates/conversation_new.html:45
@@ -9761,16 +9731,12 @@ msgid "You:"
 msgstr ""
 
 #: social/templates/conversations.html:53
-#, fuzzy
-#| msgid "read"
 msgid "Unread"
-msgstr "leído"
+msgstr "Sin leer"
 
 #: social/templates/conversations.html:63
-#, fuzzy
-#| msgid "Other editions"
 msgid "Older conversations"
-msgstr "otras ediciones"
+msgstr "Conversaciones antiguas"
 
 #: social/templates/conversations.html:68
 msgid "No messages yet. Only the people in a conversation can see its messages, but messages are not end-to-end encrypted."
@@ -9781,37 +9747,27 @@ msgid "sent you a message"
 msgstr ""
 
 #: social/templates/event/mentioned.html:4
-#, fuzzy
-#| msgid "Operational"
 msgid "Open conversation"
-msgstr "Operación"
+msgstr "Conversación abierta"
 
 #: social/conversations.py:254 social/templates/conversation.html:123
-#, fuzzy
-#| msgid "You may not be able to undo this operation."
 msgid "You cannot send messages in this conversation."
-msgstr "Es posible que no puedas deshacer esta operación."
+msgstr "No puedes enviar mensajes en esta conversación."
 
 #: common/templates/_sidebar.html:80 common/templates/_sidebar.html:85
-#, fuzzy, python-format
-#| msgid "%(counter)s item"
-#| msgid_plural "%(counter)s items"
+#, python-format
 msgid "%(counter)s follower"
 msgid_plural "%(counter)s followers"
-msgstr[0] "%(counter)s elemento"
-msgstr[1] "%(counter)s elementos"
+msgstr[0] "%(counter)s seguidor"
+msgstr[1] "%(counter)s seguidores"
 
 #: catalog/templates/search_header.html:11
-#, fuzzy
-#| msgid "All categories"
 msgid "Search categories"
-msgstr "Todas las categorías"
+msgstr "Categorías de búsqueda"
 
 #: journal/forms.py:117
-#, fuzzy
-#| msgid "Review boost"
 msgid "Review date"
-msgstr "Impulso de reseñas"
+msgstr "Fecha de la reseña"
 
 #: journal/forms.py:152
 msgid "Please choose a review date."
@@ -9828,40 +9784,28 @@ msgid "Articles by %(name)s"
 msgstr ""
 
 #: journal/templates/_article_reading.html:52
-#, fuzzy
-#| msgid "Content"
 msgid "Contents"
-msgstr "Contenido"
+msgstr "Contenidos"
 
 #: journal/templates/_article_reading.html:79
-#, fuzzy
-#| msgid "Link to parent item"
 msgid "Link copied"
-msgstr "Enlace al elemento superior"
+msgstr "Enlace copiado"
 
 #: journal/templates/_article_reading.html:79
-#, fuzzy
-#| msgid "Update link"
 msgid "Copy link"
-msgstr "Actualizar el enlace"
+msgstr "Copiar enlace"
 
 #: journal/templates/_article_reading.html:83
-#, fuzzy
-#| msgid "My review"
 msgid "More reviews"
-msgstr "mi reseña"
+msgstr "Más reseñas"
 
 #: journal/templates/_article_reading.html:85
-#, fuzzy
-#| msgid "Compose article"
 msgid "More articles"
-msgstr "Redactar artículo"
+msgstr "Más artículos"
 
 #: journal/templates/_article_tag_picker.html:4
-#, fuzzy
-#| msgid "Remove item"
 msgid "Remove tag"
-msgstr "eliminar elemento"
+msgstr "Quitar etiqueta"
 
 #: journal/templates/_article_tag_picker.html:5
 msgid "Too many tags or too much text. Remove a tag to continue."
@@ -9876,16 +9820,12 @@ msgid "Choose a tag below, or type a new one and press Enter."
 msgstr ""
 
 #: journal/templates/article_edit.html:20
-#, fuzzy
-#| msgid "Edit article"
 msgid "My articles"
-msgstr "Editar artículo"
+msgstr "Mis artículos"
 
 #: journal/templates/article_edit.html:25 journal/templates/review_edit.html:24
-#, fuzzy
-#| msgid "publisher"
 msgid "Not published"
-msgstr "editor"
+msgstr "No publicado"
 
 #: journal/templates/article_edit.html:32 journal/templates/review_edit.html:31
 msgid "Write"
@@ -9894,10 +9834,8 @@ msgstr ""
 #: journal/templates/article_edit.html:33
 #: journal/templates/article_edit.html:35 journal/templates/review_edit.html:32
 #: journal/templates/review_edit.html:34
-#, fuzzy
-#| msgid "review"
 msgid "Preview"
-msgstr "crítica"
+msgstr "Previsualizar"
 
 #: journal/templates/article_edit.html:39
 #: journal/templates/article_edit.html:82 journal/templates/review_edit.html:38
@@ -9910,95 +9848,69 @@ msgid "Continue to publish"
 msgstr ""
 
 #: journal/templates/article_edit.html:49
-#, fuzzy
-#| msgid "Featured tag"
 msgid "Featured image"
-msgstr "Etiqueta destacada"
+msgstr "Imagen destacada"
 
 #: journal/templates/article_edit.html:51
-#, fuzzy
-#| msgid "Add image"
 msgid "Add a cover image"
-msgstr "Añadir imagen"
+msgstr "Añadir una imagen de portada"
 
 #: journal/templates/article_edit.html:63
 msgid "Markdown supported. Add images using the toolbar or paste them into your article."
 msgstr ""
 
 #: journal/templates/article_edit.html:68 journal/templates/review_edit.html:54
-#, fuzzy
-#| msgid "Publishing House"
 msgid "Publishing settings"
-msgstr "Editorial"
+msgstr "Configuración de publicación"
 
 #: journal/templates/article_edit.html:78 journal/templates/review_edit.html:63
-#, fuzzy
-#| msgid "Poll options"
 msgid "More options"
-msgstr "Opciones de la encuesta"
+msgstr "Más opciones"
 
 #: journal/templates/article_edit.html:84
-#, fuzzy
-#| msgid "Edit article"
 msgid "Publish article"
-msgstr "Editar artículo"
+msgstr "Publicar artículo"
 
 #: journal/templates/profile_articles.html:9
-#, fuzzy
-#| msgid "See all"
 msgid "View all"
 msgstr "Ver todo"
 
 #: journal/templates/review_edit.html:22
-#, fuzzy
-#| msgid "Write a review"
 msgid "Edit review"
-msgstr "Escribir una reseña"
+msgstr "Editar reseña"
 
 #: journal/templates/review_edit.html:49
 msgid "Markdown supported. Add images using the toolbar or paste them into your review."
 msgstr ""
 
 #: journal/templates/review_edit.html:76
-#, fuzzy
-#| msgid "Publisher"
 msgid "Publish review"
-msgstr "Editor"
+msgstr "Publicar reseña"
 
 #: journal/templates/user_article_list.html:43
 msgid "Browse by tag"
 msgstr ""
 
 #: journal/templates/user_article_list.html:45
-#, fuzzy
-#| msgid "All items"
 msgid "All tags"
-msgstr "Todas las obras"
+msgstr "Todas las etiquetas"
 
 #: journal/templates/user_article_list.html:56
-#, fuzzy
-#| msgid "All categories"
 msgid "All articles"
-msgstr "Todas las categorías"
+msgstr "Todos los artículos"
 
 #: journal/templates/user_article_list.html:59
-#, fuzzy
-#| msgid "Search filters"
 msgid "Clear filters"
-msgstr "Filtros de búsqueda"
+msgstr "Limpiar filtros"
 
 #: journal/templates/user_article_list.html:63
 #: journal/templates/user_article_list.html:66
-#, fuzzy
-#| msgid "All items"
 msgid "All dates"
-msgstr "Todas las obras"
+msgstr "Todas las fechas"
 
 #: journal/templates/user_article_list.html:64
-#, fuzzy
-#| msgid "release date"
 msgid "Browse by date"
-msgstr "fecha de publicación"
+msgstr "Explorar por fecha"
 
 #: journal/templates/user_article_list.html:72
 #, python-format
@@ -10010,20 +9922,16 @@ msgid "Months"
 msgstr ""
 
 #: journal/templates/user_article_list.html:95
-#, fuzzy
-#| msgid "Edit article"
 msgid "Latest article"
-msgstr "Editar artículo"
+msgstr "Último artículo"
 
 #: journal/templates/user_article_list.html:125
 msgid "No articles match these filters."
 msgstr ""
 
 #: journal/templates/user_article_list.html:126
-#, fuzzy
-#| msgid "Write an article"
 msgid "View all articles"
-msgstr "Escribir un artículo"
+msgstr "Ver todos los artículos"
 
 #: journal/templates/user_article_list.html:128
 msgid "A home for your words"
