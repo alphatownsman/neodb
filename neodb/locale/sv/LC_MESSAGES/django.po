@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-03 13:46-0400\n"
-"PO-Revision-Date: 2026-12-28 14:16+0000\n"
+"PO-Revision-Date: 2026-12-28 14:19+0000\n"
 "Last-Translator: Daniel Nylander <yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/neodb/neodb/sv/>\n"
 "Language: sv\n"
@@ -2958,157 +2958,157 @@ msgstr "Strategi"
 #: common/models/genre.py:86
 msgctxt "genre"
 msgid "Simulation"
-msgstr ""
+msgstr "Simulering"
 
 #: common/models/genre.py:87
 msgctxt "genre"
 msgid "Racing"
-msgstr ""
+msgstr "Racing"
 
 #: common/models/genre.py:88
 msgctxt "genre"
 msgid "Puzzle"
-msgstr ""
+msgstr "Pussel"
 
 #: common/models/genre.py:89
 msgctxt "genre"
 msgid "Platformer"
-msgstr ""
+msgstr "Plattformsspel"
 
 #: common/models/genre.py:90
 msgctxt "genre"
 msgid "Shooter"
-msgstr ""
+msgstr "Skjutspel"
 
 #: common/models/genre.py:91
 msgctxt "genre"
 msgid "Fighting"
-msgstr ""
+msgstr "Kampspel"
 
 #: common/models/genre.py:92
 msgctxt "genre"
 msgid "Survival"
-msgstr ""
+msgstr "Överlevnad"
 
 #: common/models/genre.py:93
 msgctxt "genre"
 msgid "Sandbox"
-msgstr ""
+msgstr "Sandlåda"
 
 #: common/models/genre.py:94
 msgctxt "genre"
 msgid "Roguelike"
-msgstr ""
+msgstr "Roguelike"
 
 #: common/models/genre.py:95
 msgctxt "genre"
 msgid "Visual Novel"
-msgstr ""
+msgstr "Visuell roman"
 
 #: common/models/genre.py:96
 msgctxt "genre"
 msgid "Card Game"
-msgstr ""
+msgstr "Kortspel"
 
 #: common/models/genre.py:97
 msgctxt "genre"
 msgid "Board Game"
-msgstr ""
+msgstr "Brädspel"
 
 #: common/models/genre.py:98
 msgctxt "genre"
 msgid "Arcade"
-msgstr ""
+msgstr "Arkadspel"
 
 #: common/models/genre.py:99
 msgctxt "genre"
 msgid "MMO"
-msgstr ""
+msgstr "MMO"
 
 #: common/models/genre.py:100
 msgctxt "genre"
 msgid "MOBA"
-msgstr ""
+msgstr "MOBA"
 
 #: common/models/genre.py:101
 msgctxt "genre"
 msgid "Pinball"
-msgstr ""
+msgstr "Flipperspel"
 
 #: common/models/genre.py:102
 msgctxt "genre"
 msgid "Point-and-Click"
-msgstr ""
+msgstr "Peka och klicka"
 
 #: common/models/genre.py:103
 msgctxt "genre"
 msgid "Casual"
-msgstr ""
+msgstr "Avslappnat"
 
 #: common/models/genre.py:105
 msgctxt "genre"
 msgid "Opera"
-msgstr ""
+msgstr "Opera"
 
 #: common/models/genre.py:106
 msgctxt "genre"
 msgid "Ballet"
-msgstr ""
+msgstr "Balett"
 
 #: common/models/genre.py:107
 msgctxt "genre"
 msgid "Play"
-msgstr ""
+msgstr "Teaterpjäs"
 
 #: common/models/genre.py:108
 msgctxt "genre"
 msgid "Huaju"
-msgstr ""
+msgstr "Huaju"
 
 #: common/models/genre.py:109
 msgctxt "genre"
 msgid "Xiqu"
-msgstr ""
+msgstr "Xiqu"
 
 #: common/models/genre.py:111
 msgctxt "genre"
 msgid "True Crime"
-msgstr ""
+msgstr "Verkliga brott"
 
 #: common/models/genre.py:112
 msgctxt "genre"
 msgid "Self-Help"
-msgstr ""
+msgstr "Självhjälp"
 
 #: common/models/genre.py:113
 msgctxt "genre"
 msgid "Business"
-msgstr ""
+msgstr "Företagande"
 
 #: common/models/genre.py:114
 msgctxt "genre"
 msgid "Technology"
-msgstr ""
+msgstr "Teknik"
 
 #: common/models/genre.py:115
 msgctxt "genre"
 msgid "Education"
-msgstr ""
+msgstr "Utbildning"
 
 #: common/models/genre.py:116
 msgctxt "genre"
 msgid "Religion"
-msgstr ""
+msgstr "Religion"
 
 #: common/models/genre.py:117
 msgctxt "genre"
 msgid "Leisure"
-msgstr ""
+msgstr "Fritid"
 
 #: common/models/genre.py:118
 msgctxt "genre"
 msgid "Health"
-msgstr ""
+msgstr "Hälsa"
 
 #: common/models/lang.py:56
 msgid "Afar"
@@ -4429,7 +4429,7 @@ msgstr "Inställningarna kommer från miljövariabler och kan inte ändras här.
 
 #: common/templates/manage/environment.html:23
 msgid "(empty)"
-msgstr ""
+msgstr "(tomt)"
 
 #: common/templates/manage/environment.html:26
 msgid "Default"
@@ -5926,16 +5926,16 @@ msgstr "AVBRUTEN"
 
 #: journal/models/shelf.py:52
 msgid "Books to read"
-msgstr ""
+msgstr "Böcker att läsa"
 
 #: journal/models/shelf.py:53
 msgid "want to read"
-msgstr ""
+msgstr "vill läsa"
 
 #: journal/models/shelf.py:54
 #, python-brace-format
 msgid "wants to read {item}"
-msgstr ""
+msgstr "vill läsa {item}"
 
 #: journal/models/shelf.py:55
 msgid "to read"
@@ -5943,16 +5943,16 @@ msgstr "att läsa"
 
 #: journal/models/shelf.py:60
 msgid "Books reading"
-msgstr ""
+msgstr "Böcker som läses"
 
 #: journal/models/shelf.py:61
 msgid "start reading"
-msgstr ""
+msgstr "börja läsa"
 
 #: journal/models/shelf.py:62
 #, python-brace-format
 msgid "started reading {item}"
-msgstr ""
+msgstr "började läsa {item}"
 
 #: journal/models/shelf.py:63
 msgid "reading"
@@ -5960,16 +5960,16 @@ msgstr "läser"
 
 #: journal/models/shelf.py:68
 msgid "Books completed"
-msgstr ""
+msgstr "Lästa böcker"
 
 #: journal/models/shelf.py:69
 msgid "finish reading"
-msgstr ""
+msgstr "läsa klart"
 
 #: journal/models/shelf.py:70
 #, python-brace-format
 msgid "finished reading {item}"
-msgstr ""
+msgstr "läste klart {item}"
 
 #: journal/models/shelf.py:71
 msgid "read"
@@ -5977,7 +5977,7 @@ msgstr "läst"
 
 #: journal/models/shelf.py:76
 msgid "Books dropped"
-msgstr ""
+msgstr "Avbrutna böcker"
 
 #: journal/models/shelf.py:77
 msgid "stop reading"
