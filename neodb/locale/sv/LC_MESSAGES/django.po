@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-03 13:46-0400\n"
-"PO-Revision-Date: 2026-12-28 14:02+0000\n"
+"PO-Revision-Date: 2026-12-28 14:03+0000\n"
 "Last-Translator: Daniel Nylander <yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/neodb/neodb/sv/>\n"
 "Language: sv\n"
@@ -4437,482 +4437,482 @@ msgstr "Standard"
 
 #: common/templatetags/duration.py:59
 msgid "just now"
-msgstr ""
+msgstr "nyss"
 
 #: common/templatetags/mastodon.py:46
 msgid "mutual followed"
-msgstr ""
+msgstr "följer varandra"
 
 #: common/templatetags/mastodon.py:48
 msgid "followed"
-msgstr ""
+msgstr "följs"
 
 #: common/templatetags/mastodon.py:50
 msgid "following you"
-msgstr ""
+msgstr "följer dig"
 
 #: common/templatetags/mastodon.py:53 social/templates/_event_post.html:91
 msgid "you"
-msgstr ""
+msgstr "du"
 
 #: common/templatetags/mastodon.py:56
 msgid "unavailable"
-msgstr ""
+msgstr "otillgänglig"
 
 #: common/utils.py:221 common/utils.py:262 users/views/actions.py:133
 msgid "User no longer exists"
-msgstr ""
+msgstr "Användaren finns inte längre"
 
 #: common/utils.py:228 common/utils.py:230 common/utils.py:233
 #: common/utils.py:269 common/utils.py:273 journal/views/profile.py:535
 msgid "Access denied"
-msgstr ""
+msgstr "Åtkomst nekad"
 
 #: common/utils.py:236 common/utils.py:238 journal/views/article.py:211
 #: journal/views/profile.py:576 journal/views/review.py:200
 msgid "Login required"
-msgstr ""
+msgstr "Inloggning krävs"
 
 #: common/views_manage.py:34 common/views_manage.py:374
 msgid "Branding"
-msgstr ""
+msgstr "Profilering"
 
 #: common/views_manage.py:37
 msgid "Recommendations"
-msgstr ""
+msgstr "Rekommendationer"
 
 #: common/views_manage.py:38
 msgid "Access"
-msgstr ""
+msgstr "Åtkomst"
 
 #: common/views_manage.py:39 common/views_manage.py:878
 msgid "Federation"
-msgstr ""
+msgstr "Federation"
 
 #: common/views_manage.py:40
 msgid "Catalog"
-msgstr ""
+msgstr "Katalog"
 
 #: common/views_manage.py:41
 msgid "API keys"
-msgstr ""
+msgstr "API-nycklar"
 
 #: common/views_manage.py:42
 msgid "Downloader"
-msgstr ""
+msgstr "Hämtare"
 
 #: common/views_manage.py:43 common/views_manage.py:382
 #: users/templates/users/steam_import.html:113
 msgid "Advanced"
-msgstr ""
+msgstr "Avancerat"
 
 #: common/views_manage.py:44
 msgid "Environment"
-msgstr ""
+msgstr "Miljö"
 
 #: common/views_manage.py:281
 msgid "Invalid value."
-msgstr ""
+msgstr "Ogiltigt värde."
 
 #: common/views_manage.py:285
 msgid "Invalid configuration. Please check your input."
-msgstr ""
+msgstr "Ogiltig konfiguration. Kontrollera dina uppgifter."
 
 #: common/views_manage.py:290
 msgid "Settings have been saved."
-msgstr ""
+msgstr "Inställningarna har sparats."
 
 #: common/views_manage.py:310
 msgid "Site name"
-msgstr ""
+msgstr "Webbplatsens namn"
 
 #: common/views_manage.py:313
 msgid "Site description"
-msgstr ""
+msgstr "Webbplatsens beskrivning"
 
 #: common/views_manage.py:314
 msgid "Short description shown in metadata and about page."
-msgstr ""
+msgstr "Kort beskrivning som visas i metadata och på sidan Om."
 
 #: common/views_manage.py:317
 msgid "Site logo URL"
-msgstr ""
+msgstr "Webbadress till webbplatsens logotyp"
 
 #: common/views_manage.py:318
 msgid "URL path to the site logo image."
-msgstr ""
+msgstr "Sökväg till webbplatsens logotypbild."
 
 #: common/views_manage.py:321
 msgid "Site icon URL"
-msgstr ""
+msgstr "Webbadress till webbplatsens ikon"
 
 #: common/views_manage.py:322
 msgid "URL path to the site icon/favicon."
-msgstr ""
+msgstr "Sökväg till webbplatsens ikon eller favicon."
 
 #: common/views_manage.py:325
 msgid "Default user avatar URL"
-msgstr ""
+msgstr "Webbadress till standardavataren"
 
 #: common/views_manage.py:326
 msgid "URL path to the default user avatar."
-msgstr ""
+msgstr "Sökväg till användarnas standardavatar."
 
 #: common/views_manage.py:329
 msgid "Site color theme"
-msgstr ""
+msgstr "Webbplatsens färgtema"
 
 #: common/views_manage.py:330
 msgid "PicoCSS color theme."
-msgstr ""
+msgstr "PicoCSS-färgtema."
 
 #: common/views_manage.py:355
 msgid "Site introduction"
-msgstr ""
+msgstr "Introduktion till webbplatsen"
 
 #: common/views_manage.py:356
 msgid "URL path for the intro/welcome sidebar page."
-msgstr ""
+msgstr "Webbadress till sidofältets introduktions- och välkomstsida."
 
 #: common/views_manage.py:359
 msgid "Custom HTML head"
-msgstr ""
+msgstr "Anpassat HTML-huvud"
 
 #: common/views_manage.py:360
 msgid "Extra HTML injected into the <head> of all pages."
-msgstr ""
+msgstr "Extra HTML som infogas i <head> på alla sidor."
 
 #: common/views_manage.py:364
 msgid "Footer links"
-msgstr ""
+msgstr "Länkar i sidfoten"
 
 #: common/views_manage.py:365
 msgid "Link title mapped to URL."
-msgstr ""
+msgstr "Länktitel kopplad till webbadress."
 
 #: common/views_manage.py:394
 msgid "Minimum marks for Discover"
-msgstr ""
+msgstr "Minsta antal markeringar för Upptäck"
 
 #: common/views_manage.py:396
 msgid "Number of marks required for an item to appear in discover."
-msgstr ""
+msgstr "Antal markeringar som krävs för att ett objekt ska visas under Upptäck."
 
 #: common/views_manage.py:401
 msgid "Spotlight window (days)"
-msgstr ""
+msgstr "Period för utvalt innehåll (dagar)"
 
 #: common/views_manage.py:403
 msgid "How many days of marks the spotlight ranks items by, and the number each spotlight card shows."
-msgstr ""
+msgstr "Hur många dagars markeringar som används för rankningen och hur många markeringar varje utvalt kort visar."
 
 #: common/views_manage.py:409
 msgid "Update interval (minutes)"
-msgstr ""
+msgstr "Uppdateringsintervall (minuter)"
 
 #: common/views_manage.py:410
 msgid "How often to refresh the popular items list."
-msgstr ""
+msgstr "Hur ofta listan över populära objekt ska uppdateras."
 
 #: common/views_manage.py:414
 msgid "Filter by preferred languages"
-msgstr ""
+msgstr "Filtrera efter önskade språk"
 
 #: common/views_manage.py:415
 msgid "Only show items with titles in the preferred languages."
-msgstr ""
+msgstr "Visa bara objekt med titlar på de önskade språken."
 
 #: common/views_manage.py:418
 msgid "Filter by member languages"
-msgstr ""
+msgstr "Filtrera efter medlemmarnas språk"
 
 #: common/views_manage.py:420
 msgid "Let members pick catalog languages in their preferences. Trending, spotlight and For you then show them only items with a title or an original language in those languages. More like this, items from people they follow, and items without a known language are not filtered. With the option above also on, trending and spotlight hold only the preferred languages to begin with."
-msgstr ""
+msgstr "Låt medlemmar välja katalogspråk i sina inställningar. Populärt, Utvalt och För dig visar då bara objekt med en titel eller ett originalspråk på något av dessa språk. Mer som detta, objekt från personer de följer och objekt utan känt språk filtreras inte. Om även alternativet ovan är aktiverat begränsas Populärt och Utvalt till de önskade språken från början."
 
 #: common/views_manage.py:418
 msgid "Show local only"
-msgstr ""
+msgstr "Visa bara lokalt"
 
 #: common/views_manage.py:420
 msgid "Only show items marked by local users, not the entire network."
-msgstr ""
+msgstr "Visa bara objekt som lokala användare har markerat, inte hela nätverkets."
 
 #: common/views_manage.py:424
 msgid "Show popular posts"
-msgstr ""
+msgstr "Visa populära inlägg"
 
 #: common/views_manage.py:425
 msgid "Show popular public posts instead of recent ones."
-msgstr ""
+msgstr "Visa populära offentliga inlägg i stället för de senaste."
 
 #: common/views_manage.py:428
 msgid "Show popular tags"
-msgstr ""
+msgstr "Visa populära taggar"
 
 #: common/views_manage.py:429
 msgid "Show popular public tags on the discover page."
-msgstr ""
+msgstr "Visa populära offentliga taggar på upptäcktssidan."
 
 #: common/views_manage.py:432
 msgid "Show verified podcasts"
-msgstr ""
+msgstr "Visa verifierade poddar"
 
 #: common/views_manage.py:434
 msgid "Show a shelf of recent episodes from podcasts with a verified creator on the discover page."
-msgstr ""
+msgstr "Visa en hylla med senaste avsnitten från poddar med verifierad skapare på upptäcktssidan."
 
 #: common/views_manage.py:439
 msgid "Include fediverse posts in trends"
-msgstr ""
+msgstr "Inkludera inlägg från fediversum i trender"
 
 #: common/views_manage.py:441
 msgid "Add popular public posts from this and other servers to the trending posts API, ranked by recent likes and boosts seen by this site."
-msgstr ""
+msgstr "Lägg till populära offentliga inlägg från den här och andra servrar i trend-API:t, rankade efter nya gilla- och delningsmarkeringar som webbplatsen ser."
 
 #: common/views_manage.py:447
 msgid "Exclude posts from"
-msgstr ""
+msgstr "Uteslut inlägg från"
 
 #: common/views_manage.py:449
 msgid "Accounts (@user@domain) or domains, one per line. Their posts never appear in popular posts or trends, and their marks and collections are left out of discover and recommendations."
-msgstr ""
+msgstr "Konton (@user@domain) eller domäner, ett per rad. Deras inlägg visas aldrig bland populära inlägg eller trender. Deras markeringar och samlingar undantas från Upptäck och rekommendationer."
 
 #: common/views_manage.py:474
 msgid "Show world timeline"
-msgstr ""
+msgstr "Visa världens tidslinje"
 
 #: common/views_manage.py:476
 msgid "Offer a tab with public posts from this site and every server it federates with."
-msgstr ""
+msgstr "Erbjud en flik med offentliga inlägg från den här och alla servrar som federerar med den."
 
 #: common/views_manage.py:481
 msgid "Show local timeline"
-msgstr ""
+msgstr "Visa lokal tidslinje"
 
 #: common/views_manage.py:482
 msgid "Offer a tab with public posts from this site only."
-msgstr ""
+msgstr "Erbjud en flik med offentliga inlägg enbart från den här webbplatsen."
 
 #: common/views_manage.py:486
 msgid "Timelines"
-msgstr ""
+msgstr "Tidslinjer"
 
 #: common/views_manage.py:514
 msgid "Enable recommendations"
-msgstr ""
+msgstr "Aktivera rekommendationer"
 
 #: common/views_manage.py:516
 msgid "Master switch. When off, all recommendation surfaces are hidden and the cron jobs are not scheduled."
-msgstr ""
+msgstr "Huvudreglage. När det är avstängt döljs alla rekommendationer och cron-jobben schemaläggs inte."
 
 #: common/views_manage.py:521
 msgid "Source item mark threshold"
-msgstr ""
+msgstr "Tröskel för källobjektets markeringar"
 
 #: common/views_manage.py:523
 msgid "Minimum public marks an item needs before similarity rows are built for it."
-msgstr ""
+msgstr "Minsta antal offentliga markeringar som krävs innan likhetsrader skapas för ett objekt."
 
 #: common/views_manage.py:529
 msgid "Target item mark threshold"
-msgstr ""
+msgstr "Tröskel för målobjektets markeringar"
 
 #: common/views_manage.py:531
 msgid "Minimum public marks an item needs to be eligible as a recommendation target."
-msgstr ""
+msgstr "Minsta antal offentliga markeringar som krävs för att ett objekt ska kunna rekommenderas."
 
 #: common/views_manage.py:537
 msgid "Top-K similar items per source"
-msgstr ""
+msgstr "Topp K liknande objekt per källa"
 
 #: common/views_manage.py:538
 msgid "Number of similar items stored per source item."
-msgstr ""
+msgstr "Antal liknande objekt som lagras per källobjekt."
 
 #: common/views_manage.py:542
 msgid "Top-N recommendations per user"
-msgstr ""
+msgstr "Topp N rekommendationer per användare"
 
 #: common/views_manage.py:543
 msgid "Number of personalised rows stored per user."
-msgstr ""
+msgstr "Antal personliga rader som lagras per användare."
 
 #: common/views_manage.py:547
 msgid "Dampen heavy shelvers"
-msgstr ""
+msgstr "Dämpa användare med stora hyllor"
 
 #: common/views_manage.py:549
 msgid "Weight each user's contribution by 1/sqrt(n_marks) to neutralise mega-shelvers in similarity scoring."
-msgstr ""
+msgstr "Vikta varje användares bidrag med 1/sqrt(n_marks) för att minska inflytandet från mycket stora hyllor vid likhetsberäkningen."
 
 #: common/views_manage.py:554
 msgid "Per-user mark cap (training)"
-msgstr ""
+msgstr "Tak för markeringar per användare (träning)"
 
 #: common/views_manage.py:556
 msgid "Truncate each user's contribution to their N most recent marks when building the similarity matrix."
-msgstr ""
+msgstr "Begränsa varje användares bidrag till personens N senaste markeringar när likhetsmatrisen byggs."
 
 #: common/views_manage.py:562
 msgid "Active-user window (days)"
-msgstr ""
+msgstr "Period för aktiva användare (dagar)"
 
 #: common/views_manage.py:578
 msgid "Refresh personalised recommendations for users with at least one mark in the last N days."
-msgstr ""
+msgstr "Uppdatera personliga rekommendationer för användare med minst en markering de senaste N dagarna."
 
 #: common/views_manage.py:570
 msgid "Per-user seed cap (serving)"
-msgstr ""
+msgstr "Tak för källmarkeringar per användare (visning)"
 
 #: common/views_manage.py:572
 msgid "Number of recent marks used as seeds when scoring personalised recommendations for one user."
-msgstr ""
+msgstr "Antal nya markeringar som används som underlag för personliga rekommendationer till en användare."
 
 #: common/views_manage.py:578
 msgid "Lazy refresh TTL (days)"
-msgstr ""
+msgstr "Giltighetstid för cachade rekommendationer (dagar)"
 
 #: common/views_manage.py:580
 msgid "How long cached on-demand recommendations are valid before the next request triggers a refresh."
-msgstr ""
+msgstr "Hur länge cachade rekommendationer på begäran är giltiga innan nästa förfrågan utlöser en uppdatering."
 
 #: common/views_manage.py:586
 msgid "Circles window (days)"
-msgstr ""
+msgstr "Period för följda användare (dagar)"
 
 #: common/views_manage.py:588
 msgid "Look back N days when finding items recently marked by people the viewer follows."
-msgstr ""
+msgstr "Sök N dagar bakåt efter objekt som nyligen markerats av personer som betraktaren följer."
 
 #: common/views_manage.py:594
 msgid "Similarity shrinkage"
-msgstr ""
+msgstr "Dämpning av likhet"
 
 #: common/views_manage.py:596
 msgid "Item pairs shared by fewer users than this score lower. 0 turns it off."
-msgstr ""
+msgstr "Objektpar som delas av färre användare än detta får lägre poäng. 0 stänger av funktionen."
 
 #: common/views_manage.py:602
 msgid "Rating weight"
-msgstr ""
+msgstr "Betygsvikt"
 
 #: common/views_manage.py:604
 msgid "How much a rating above or below the user's own average raises or lowers the weight of a mark. 0 ignores ratings."
-msgstr ""
+msgstr "Hur mycket ett betyg över eller under användarens eget medelvärde höjer eller sänker en markerings vikt. 0 ignorerar betyg."
 
 #: common/views_manage.py:611
 msgid "Review boost"
-msgstr ""
+msgstr "Recensionsbonus"
 
 #: common/views_manage.py:613
 msgid "Extra weight for a mark when its owner also wrote a public review of the item."
-msgstr ""
+msgstr "Extra vikt för en markering när ägaren också har skrivit en offentlig recension av objektet."
 
 #: common/views_manage.py:620
 msgid "Comment and note boost"
-msgstr ""
+msgstr "Bonus för kommentarer och anteckningar"
 
 #: common/views_manage.py:622
 msgid "Extra weight for a mark for each of a public comment and a public note by its owner on the item. A mark weighs at most twice a plain mark."
-msgstr ""
+msgstr "Extra vikt för varje offentlig kommentar och offentlig anteckning som markeringens ägare har gjort om objektet. En markering väger högst dubbelt så mycket som en vanlig markering."
 
 #: common/views_manage.py:630
 msgid "Feature item cap"
-msgstr ""
+msgstr "Tak för egenskapsobjekt"
 
 #: common/views_manage.py:632
 msgid "Tags, collections and credits shared by more items than this are too broad to link items and are ignored."
-msgstr ""
+msgstr "Taggar, samlingar och medverkande som delas av fler objekt än detta är för allmänna för att knyta objekt samman och ignoreras."
 
 #: common/views_manage.py:653
 msgid "Feature shrinkage"
-msgstr ""
+msgstr "Dämpning av egenskaper"
 
 #: common/views_manage.py:655
 msgid "Items sharing fewer tags, collections or credits than this score lower. 0 turns it off. Applies from the next similarity build."
-msgstr ""
+msgstr "Objekt som delar färre taggar, samlingar eller medverkande än detta får lägre poäng. 0 stänger av funktionen. Gäller från nästa likhetsberäkning."
 
 #: common/views_manage.py:662
 msgid "Collection item cap"
-msgstr ""
+msgstr "Tak för objekt i en samling"
 
 #: common/views_manage.py:664
 msgid "Collections with more items than this are too broad to link items and are ignored. 0 uses the feature item cap."
-msgstr ""
+msgstr "Samlingar med fler objekt än detta är för allmänna för att knyta objekt samman och ignoreras. 0 använder taket för egenskapsobjekt."
 
 #: common/views_manage.py:638
 msgid "Tag weight"
-msgstr ""
+msgstr "Taggvikt"
 
 #: common/views_manage.py:640
 msgid "Weight of shared public tags in similar items, relative to shared marks at 1."
-msgstr ""
+msgstr "Vikten för gemensamma offentliga taggar hos liknande objekt, relativt gemensamma markeringar med vikten 1."
 
 #: common/views_manage.py:646
 msgid "Collection weight"
-msgstr ""
+msgstr "Samlingsvikt"
 
 #: common/views_manage.py:648
 msgid "Weight of shared public collections in similar items, relative to shared marks at 1."
-msgstr ""
+msgstr "Vikten för gemensamma offentliga samlingar hos liknande objekt, relativt gemensamma markeringar med vikten 1."
 
 #: common/views_manage.py:654
 msgid "Credit weight"
-msgstr ""
+msgstr "Vikt för medverkande"
 
 #: common/views_manage.py:656
 msgid "Weight of shared creators, such as authors, directors and actors, in similar items, relative to shared marks at 1."
-msgstr ""
+msgstr "Vikten för gemensamma skapare, som författare, regissörer och skådespelare, hos liknande objekt, relativt gemensamma markeringar med vikten 1."
 
 #: common/views_manage.py:676
 msgid "Low rating gap"
-msgstr ""
+msgstr "Avstånd för lågt betyg"
 
 #: common/views_manage.py:678
 msgid "A mark rated this far below the user's own average counts against its similar items instead of for them."
-msgstr ""
+msgstr "En markering med ett betyg så här långt under användarens eget medelvärde räknas emot liknande objekt i stället för till deras fördel."
 
 #: common/views_manage.py:684
 msgid "Negative signal weight"
-msgstr ""
+msgstr "Vikt för negativa signaler"
 
 #: common/views_manage.py:686
 msgid "How strongly items similar to low-rated, dropped or dismissed items are pushed down. 0 turns it off."
-msgstr ""
+msgstr "Hur starkt objekt som liknar lågt betygsatta, avbrutna eller avfärdade objekt prioriteras ned. 0 stänger av funktionen."
 
 #: common/views_manage.py:692
 msgid "Seed half-life (days)"
-msgstr ""
+msgstr "Halveringstid för underlag (dagar)"
 
 #: common/views_manage.py:694
 msgid "A mark this old counts half as much as a new one, and never less than a quarter. 0 turns it off."
-msgstr ""
+msgstr "En så gammal markering räknas hälften så mycket som en ny och aldrig mindre än en fjärdedel. 0 stänger av funktionen."
 
 #: common/views_manage.py:700
 msgid "Recommendations per seed"
-msgstr ""
+msgstr "Rekommendationer per underlag"
 
 #: common/views_manage.py:702
 msgid "At most this many recommendations led by the same mark come before the rest. 0 turns it off."
-msgstr ""
+msgstr "Högst så här många rekommendationer från samma markering visas före resten. 0 stänger av funktionen."
 
 #: common/views_manage.py:726
 msgid "Group editions and seasons"
-msgstr ""
+msgstr "Gruppera utgåvor och säsonger"
 
 #: common/views_manage.py:728
 msgid "Recommend one edition of a work and one season of a show, and count marks on several of them as one."
-msgstr ""
+msgstr "Rekommendera en utgåva per verk och en säsong per serie, och räkna markeringar på flera av dem som en."
 
 #: common/views_manage.py:733
 msgid "Diversity"
-msgstr ""
+msgstr "Mångfald"
 
 #: common/views_manage.py:735
 msgid "How strongly a recommendation similar to a better one in the same category is pushed down, so that the list varies more. 0 turns it off."
-msgstr ""
+msgstr "Hur starkt en rekommendation som liknar en bättre i samma kategori prioriteras ned för att ge större variation i listan. 0 stänger av funktionen."
 
 #: common/views_manage.py:743
 msgid "Extra seed decay"
