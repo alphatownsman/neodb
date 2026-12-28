@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-03 13:46-0400\n"
-"PO-Revision-Date: 2026-12-28 14:03+0000\n"
+"PO-Revision-Date: 2026-12-28 14:05+0000\n"
 "Last-Translator: Daniel Nylander <yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/neodb/neodb/sv/>\n"
 "Language: sv\n"
@@ -4916,195 +4916,195 @@ msgstr "Hur starkt en rekommendation som liknar en bättre i samma kategori prio
 
 #: common/views_manage.py:743
 msgid "Extra seed decay"
-msgstr ""
+msgstr "Extra avtagande för underlag"
 
 #: common/views_manage.py:745
 msgid "Each further mark that leads to the same recommendation adds this share of the previous one. 1 adds them in full."
-msgstr ""
+msgstr "Varje ytterligare markering som leder till samma rekommendation bidrar med den här andelen av föregående markering. 1 ger fullt bidrag."
 
 #: common/views_manage.py:752
 msgid "Cap negative signals"
-msgstr ""
+msgstr "Begränsa negativa signaler"
 
 #: common/views_manage.py:754
 msgid "Count only the strongest low-rated, dropped or dismissed items against each recommendation, as many as count for it."
-msgstr ""
+msgstr "Räkna bara de starkaste lågt betygsatta, avbrutna eller avfärdade objekten mot varje rekommendation, lika många som räknas till dess fördel."
 
 #: common/views_manage.py:759
 msgid "Dismissal weight"
-msgstr ""
+msgstr "Vikt för avfärdanden"
 
 #: common/views_manage.py:761
 msgid "How strongly items similar to dismissed items are pushed down. -1 uses the negative signal weight."
-msgstr ""
+msgstr "Hur starkt objekt som liknar avfärdade objekt prioriteras ned. -1 använder vikten för negativa signaler."
 
 #: common/views_manage.py:767
 msgid "Best rated seeds"
-msgstr ""
+msgstr "Högst betygsatta underlag"
 
 #: common/views_manage.py:769
 msgid "Of the seed marks, this many are the user's best rated marks older than the recent ones. 0 uses only recent marks."
-msgstr ""
+msgstr "Så många av underlagsmarkeringarna är användarens högst betygsatta markeringar som är äldre än de senaste. 0 använder bara de senaste."
 
 #: common/views_manage.py:775
 msgid "Cold start seeds"
-msgstr ""
+msgstr "Underlag vid kallstart"
 
 #: common/views_manage.py:777
 msgid "A user with fewer marks than this, editions of a work or seasons of a show counting once, gets popular items after the recommendations within each mark's limit and before the rest. 0 turns it off."
-msgstr ""
+msgstr "En användare med färre markeringar än detta, där utgåvor av samma verk eller säsonger av samma serie räknas en gång, får populära objekt efter rekommendationerna inom varje markerings gräns och före resten. 0 stänger av funktionen."
 
 #: common/views_manage.py:785
 msgid "Wishlist seed weight"
-msgstr ""
+msgstr "Vikt för önskelistan som underlag"
 
 #: common/views_manage.py:787
 msgid "Weight of a wishlist mark as a seed, relative to a mark in progress or complete at 1."
-msgstr ""
+msgstr "Vikten för en önskelistemarkering som underlag, relativt en pågående eller slutförd markering med vikten 1."
 
 #: common/views_manage.py:663
 msgid "Master switch"
-msgstr ""
+msgstr "Huvudreglage"
 
 #: common/views_manage.py:666
 msgid "Similarity builder"
-msgstr ""
+msgstr "Skapare av likhetsmatris"
 
 #: common/views_manage.py:675
 msgid "Mark weights"
-msgstr ""
+msgstr "Markeringsvikter"
 
 #: common/views_manage.py:680
 msgid "Signal blend"
-msgstr ""
+msgstr "Kombination av signaler"
 
 #: common/views_manage.py:685
 msgid "Personalisation"
-msgstr ""
+msgstr "Personalisering"
 
 #: common/views_manage.py:703
 msgid "Require an invite token to register. Invite tokens can be generated with neodb-manage invite --create."
-msgstr ""
+msgstr "Kräv en inbjudningstoken för registrering. Token kan skapas med neodb-manage invite --create."
 
 #: common/views_manage.py:708
 msgid "Enable local-only posting"
-msgstr ""
+msgstr "Aktivera lokala inlägg"
 
 #: common/views_manage.py:709
 msgid "Allow users to create posts visible only to local users."
-msgstr ""
+msgstr "Låt användare skapa inlägg som bara lokala användare kan se."
 
 #: common/views_manage.py:712
 msgid "Mastodon login whitelist"
-msgstr ""
+msgstr "Tillåtna Mastodon-domäner"
 
 #: common/views_manage.py:713
 msgid "One domain per line. Leave empty to allow any instance."
-msgstr ""
+msgstr "En domän per rad. Lämna tomt för att tillåta alla instanser."
 
 #: common/views_manage.py:716
 msgid "Email domain blocklist"
-msgstr ""
+msgstr "Blocklista för e-postdomäner"
 
 #: common/views_manage.py:718
 msgid "One domain per line. A new account or a new email link is refused when the address is on one of these domains or on a subdomain of one. Addresses that are already linked keep working."
-msgstr ""
+msgstr "En domän per rad. Nya konton och nya e-postlänkar nekas om adressen tillhör någon av domänerna eller en underdomän till dem. Redan länkade adresser fortsätter fungera."
 
 #: common/views_manage.py:725
 msgid "Registration captcha items"
-msgstr ""
+msgstr "Antal objekt i registreringens captcha"
 
 #: common/views_manage.py:729
 msgid "Number of item covers a new user must sort into two category rows before choosing a username. 0 disables the captcha; 5-6 is recommended. The covers carry no title text, so this cannot be solved with a screen reader: if you enable it, keep another way in, such as an invite link."
-msgstr ""
+msgstr "Antal objektomslag som en ny användare måste sortera i två kategorirader innan användarnamnet väljs. 0 stänger av kontrollen. 5–6 rekommenderas. Omslagen saknar titeltext, så uppgiften kan inte lösas med skärmläsare: behåll därför en annan väg in, till exempel en inbjudningslänk."
 
 #: common/views_manage.py:737
 msgid "Registration captcha minimum marks"
-msgstr ""
+msgstr "Minsta antal markeringar för registreringskontrollen"
 
 #: common/views_manage.py:740
 msgid "Marks an item needs before the captcha treats it as well known enough to be recognizable. Categories with too few such items fall back to any item."
-msgstr ""
+msgstr "Antal markeringar som krävs för att ett objekt ska räknas som tillräckligt känt för att kännas igen. Kategorier med för få sådana objekt använder valfritt objekt i stället."
 
 #: common/views_manage.py:746
 msgid "Registration captcha for email only"
-msgstr ""
+msgstr "Registreringskontroll bara för e-post"
 
 #: common/views_manage.py:748
 msgid "Show the captcha only to people who register with an email address. Mastodon, Bluesky and Threads sign-ups already passed an external login and skip it. Has no effect while captcha items is 0."
-msgstr ""
+msgstr "Visa kontrollen bara för personer som registrerar sig med e-postadress. Registrering via Mastodon, Bluesky och Threads har redan genomgått extern inloggning och hoppar över den. Påverkar inget när antalet kontrollobjekt är 0."
 
 #: common/views_manage.py:806
 msgid "Enable email registration"
-msgstr ""
+msgstr "Aktivera e-postregistrering"
 
 #: common/views_manage.py:808
 msgid "Allow new accounts to be created with an email address. When off, email login keeps working for accounts that already have an email address linked, and other login methods can still register. Has no effect while email login is off, which happens when no email URL is set."
-msgstr ""
+msgstr "Tillåt nya konton med e-postadress. När detta är avstängt fungerar e-postinloggning fortfarande för konton med länkad adress, och andra inloggningsmetoder kan fortfarande registrera konton. Har ingen effekt när e-postinloggning är avstängd, vilket den är om ingen e-post-URL har angetts."
 
 #: common/views_manage.py:755
 msgid "Enable Mastodon login"
-msgstr ""
+msgstr "Aktivera Mastodon-inloggning"
 
 #: common/views_manage.py:758
 msgid "Enable Bluesky login"
-msgstr ""
+msgstr "Aktivera Bluesky-inloggning"
 
 #: common/views_manage.py:761
 msgid "Enable Threads login"
-msgstr ""
+msgstr "Aktivera Threads-inloggning"
 
 #: common/views_manage.py:764
 msgid "Email URL"
-msgstr ""
+msgstr "E-post-URL"
 
 #: common/views_manage.py:766
 msgid "Email backend URL for login codes, such as an SMTP or Anymail URL."
-msgstr ""
+msgstr "E-postbackendens URL för inloggningskoder, till exempel en SMTP- eller Anymail-URL."
 
 #: common/views_manage.py:770
 msgid "Email from"
-msgstr ""
+msgstr "Avsändare för e-post"
 
 #: common/views_manage.py:771
 msgid "Sender name and address for outgoing email."
-msgstr ""
+msgstr "Avsändarnamn och adress för utgående e-post."
 
 #: common/views_manage.py:774
 msgid "Enable Twitter / X archive import"
-msgstr ""
+msgstr "Aktivera import av Twitter/X-arkiv"
 
 #: common/views_manage.py:776
 msgid "Show the Twitter / X archive import on the data page. Imported tweets become local posts that are never federated."
-msgstr ""
+msgstr "Visa import av Twitter/X-arkiv på datasidan. Importerade tweetar blir lokala inlägg som aldrig federeras."
 
 #: common/views_manage.py:781
 msgid "Enable Mastodon archive import"
-msgstr ""
+msgstr "Aktivera import av Mastodon-arkiv"
 
 #: common/views_manage.py:783
 msgid "Show the Mastodon archive import on the data page. Imported posts become local posts that are never federated."
-msgstr ""
+msgstr "Visa import av Mastodon-arkiv på datasidan. Importerade inlägg blir lokala och federeras aldrig."
 
 #: common/views_manage.py:788
 msgid "Default language"
-msgstr ""
+msgstr "Standardspråk"
 
 #: common/views_manage.py:791
 msgid "Interface language for visitors and for users who have not chosen one themselves."
-msgstr ""
+msgstr "Gränssnittsspråk för besökare och användare som inte har valt ett eget."
 
 #: common/views_manage.py:798
 msgid "Language codes, one per line (e.g. en, zh, ja). First language is the default."
-msgstr ""
+msgstr "Språkkoder, en per rad (t.ex. en, zh, ja). Första språket är standard."
 
 #: common/views_manage.py:804
 msgid "Access control"
-msgstr ""
+msgstr "Åtkomstkontroll"
 
 #: common/views_manage.py:813
 msgid "Login methods"
-msgstr ""
+msgstr "Inloggningsmetoder"
 
 #: common/views_manage.py:818 mastodon/models/common.py:30
 #: users/templates/users/account.html:45 users/templates/users/account.html:55
@@ -5114,191 +5114,191 @@ msgstr "E-post"
 
 #: common/views_manage.py:822
 msgid "Data import"
-msgstr ""
+msgstr "Dataimport"
 
 #: common/views_manage.py:826
 msgid "Localization"
-msgstr ""
+msgstr "Lokalisering"
 
 #: common/views_manage.py:837
 msgid "Disable default relay"
-msgstr ""
+msgstr "Inaktivera standardreläet"
 
 #: common/views_manage.py:839
 msgid "Disable relay.neodb.net federation for sharing public ratings across instances."
-msgstr ""
+msgstr "Inaktivera federeringen via relay.neodb.net för delning av offentliga betyg mellan instanser."
 
 #: common/views_manage.py:844
 msgid "Fanout limit (days)"
-msgstr ""
+msgstr "Spridningsgräns (dagar)"
 
 #: common/views_manage.py:845
 msgid "Posts older than this many days will not be fanned out."
-msgstr ""
+msgstr "Inlägg äldre än så här många dagar sprids inte vidare."
 
 #: common/views_manage.py:849
 msgid "Remote prune horizon (days)"
-msgstr ""
+msgstr "Tidsgräns för rensning av fjärrprofiler (dagar)"
 
 #: common/views_manage.py:851
 msgid "Remote profiles inactive for this many days will be pruned."
-msgstr ""
+msgstr "Fjärrprofiler som varit inaktiva så här många dagar rensas bort."
 
 #: common/views_manage.py:856
 msgid "Search sites"
-msgstr ""
+msgstr "Sökwebbplatser"
 
 #: common/views_manage.py:857
 msgid "External search sites to include, one per line."
-msgstr ""
+msgstr "Externa sökwebbplatser som ska ingå, en per rad."
 
 #: common/views_manage.py:860
 msgid "Federated search peers"
-msgstr ""
+msgstr "Instanser för federerad sökning"
 
 #: common/views_manage.py:861
 msgid "NeoDB peer instances for federated search, one per line."
-msgstr ""
+msgstr "Andra NeoDB-instanser för federerad sökning, en per rad."
 
 #: common/views_manage.py:864
 msgid "Hidden categories"
-msgstr ""
+msgstr "Dolda kategorier"
 
 #: common/views_manage.py:865
 msgid "Category values to hide from the catalog, one per line."
-msgstr ""
+msgstr "Kategorivärden som ska döljas i katalogen, ett per rad."
 
 #: common/views_manage.py:868
 msgid "Guest search page limit"
-msgstr ""
+msgstr "Sidgräns för gästers sökning"
 
 #: common/views_manage.py:870
 msgid "Visitors who are not logged in cannot open search result pages beyond this one. Lower it to keep crawlers out of deep pagination, which is expensive to serve."
-msgstr ""
+msgstr "Besökare som inte är inloggade kan inte öppna sökresultat efter den här sidan. Sänk värdet för att hindra sökrobotar från att gå långt in i de resurskrävande resultatsidorna."
 
 #: common/views_manage.py:896
 msgid "Spotify API key"
-msgstr ""
+msgstr "Spotify API-nyckel"
 
 #: common/views_manage.py:897
 msgid "https://developer.spotify.com/"
-msgstr ""
+msgstr "https://developer.spotify.com/"
 
 #: common/views_manage.py:900
 msgid "TMDB API key"
-msgstr ""
+msgstr "TMDB API-nyckel"
 
 #: common/views_manage.py:901
 msgid "https://developer.themoviedb.org/"
-msgstr ""
+msgstr "https://developer.themoviedb.org/"
 
 #: common/views_manage.py:904
 msgid "Google Books API key"
-msgstr ""
+msgstr "Google Books API-nyckel"
 
 #: common/views_manage.py:905
 msgid "https://developers.google.com/books/"
-msgstr ""
+msgstr "https://developers.google.com/books/"
 
 #: common/views_manage.py:908
 msgid "Discogs API key"
-msgstr ""
+msgstr "Discogs API-nyckel"
 
 #: common/views_manage.py:910
 msgid "Personal access token from https://www.discogs.com/settings/developers"
-msgstr ""
+msgstr "Personlig åtkomsttoken från https://www.discogs.com/settings/developers"
 
 #: common/views_manage.py:914
 msgid "IGDB client ID"
-msgstr ""
+msgstr "IGDB-klient-id"
 
 #: common/views_manage.py:915
 msgid "https://api-docs.igdb.com/"
-msgstr ""
+msgstr "https://api-docs.igdb.com/"
 
 #: common/views_manage.py:918
 msgid "IGDB client secret"
-msgstr ""
+msgstr "IGDB-klienthemlighet"
 
 #: common/views_manage.py:921
 msgid "BoardGameGeek API token"
-msgstr ""
+msgstr "BoardGameGeek API-token"
 
 #: common/views_manage.py:923
 msgid "Bearer token from https://boardgamegeek.com/applications (see https://boardgamegeek.com/using_the_xml_api#toc9)."
-msgstr ""
+msgstr "Bearer-token från https://boardgamegeek.com/applications (se https://boardgamegeek.com/using_the_xml_api#toc9)."
 
 #: common/views_manage.py:928
 msgid "MyAnimeList client ID"
-msgstr ""
+msgstr "MyAnimeList klient-id"
 
 #: common/views_manage.py:930
 msgid "Client ID of an app registered at https://myanimelist.net/apiconfig. MyAnimeList is disabled when empty."
-msgstr ""
+msgstr "Klient-id för en app registrerad på https://myanimelist.net/apiconfig. MyAnimeList är avstängt om fältet är tomt."
 
 #: common/views_manage.py:935
 msgid "TheTVDB API key"
-msgstr ""
+msgstr "TheTVDB API-nyckel"
 
 #: common/views_manage.py:937
 msgid "Project API key from https://thetvdb.com/api-information. TheTVDB is disabled when empty."
-msgstr ""
+msgstr "Projektets API-nyckel från https://thetvdb.com/api-information. TheTVDB är avstängt om fältet är tomt."
 
 #: common/views_manage.py:942 users/templates/users/steam_import.html:26
 msgid "Steam API key"
-msgstr ""
+msgstr "Steam API-nyckel"
 
 #: common/views_manage.py:944
 msgid "https://steamcommunity.com/dev - fallback key for Steam importer. Users can provide their own key when importing."
-msgstr ""
+msgstr "https://steamcommunity.com/dev - reservnyckel för Steam-importen. Användare kan ange en egen nyckel vid import."
 
 #: common/views_manage.py:949
 msgid "DeepL API key"
-msgstr ""
+msgstr "DeepL API-nyckel"
 
 #: common/views_manage.py:950
 msgid "For translation features."
-msgstr ""
+msgstr "För översättningsfunktioner."
 
 #: common/views_manage.py:953
 msgid "LibreTranslate API URL"
-msgstr ""
+msgstr "LibreTranslate API-adress"
 
 #: common/views_manage.py:956
 msgid "LibreTranslate API key"
-msgstr ""
+msgstr "LibreTranslate API-nyckel"
 
 #: common/views_manage.py:959
 msgid "Threads app ID"
-msgstr ""
+msgstr "Threads app-id"
 
 #: common/views_manage.py:960
 msgid "OAuth app ID for Threads login."
-msgstr ""
+msgstr "OAuth-app-id för Threads-inloggning."
 
 #: common/views_manage.py:963
 msgid "Threads app secret"
-msgstr ""
+msgstr "Threads apphemlighet"
 
 #: common/views_manage.py:966
 msgid "Discord webhooks"
-msgstr ""
+msgstr "Discord-webhooks"
 
 #: common/views_manage.py:968
 msgid "Webhook URLs keyed by channel (default, report, audit, suggest, system). All channels must be Discord forum or media channels (thread mode) because notifications are posted as threads."
-msgstr ""
+msgstr "Webhook-adresser per kanal (default, report, audit, suggest, system). Alla kanaler måste vara forum- eller mediekanaler i Discord (trådläge) eftersom aviseringar publiceras som trådar."
 
 #: common/views_manage.py:985
 msgid "Catalog APIs"
-msgstr ""
+msgstr "Katalog-API:er"
 
 #: common/views_manage.py:997
 msgid "Translation"
-msgstr ""
+msgstr "Översättning"
 
 #: common/views_manage.py:1002
 msgid "Third-party login"
-msgstr ""
+msgstr "Tredjepartsinloggning"
 
 #: common/views_manage.py:1006 social/templates/feed.html:23
 #: social/templates/notification.html:11 social/templates/notification.html:19
@@ -5308,95 +5308,95 @@ msgstr "Aviseringar"
 
 #: common/views_manage.py:1016
 msgid "Scraping providers"
-msgstr ""
+msgstr "Hämtningsleverantörer"
 
 #: common/views_manage.py:1017
 msgid "Comma-separated list of providers to try in order."
-msgstr ""
+msgstr "Kommaseparerad lista över leverantörer att prova i ordning."
 
 #: common/views_manage.py:1020
 msgid "Proxy list"
-msgstr ""
+msgstr "Proxylista"
 
 #: common/views_manage.py:1021
 msgid "One per line, format: http://server?url=__URL__"
-msgstr ""
+msgstr "En per rad, format: http://server?url=__URL__"
 
 #: common/views_manage.py:1024
 msgid "Backup proxy"
-msgstr ""
+msgstr "Reservproxy"
 
 #: common/views_manage.py:1027
 msgid "Scrapfly API key"
-msgstr ""
+msgstr "Scrapfly API-nyckel"
 
 #: common/views_manage.py:1030
 msgid "Decodo base64 auth token"
-msgstr ""
+msgstr "Decodo-token för base64-autentisering"
 
 #: common/views_manage.py:1033
 msgid "ScraperAPI key"
-msgstr ""
+msgstr "ScraperAPI-nyckel"
 
 #: common/views_manage.py:1036
 msgid "ScrapingBee API key"
-msgstr ""
+msgstr "ScrapingBee API-nyckel"
 
 #: common/views_manage.py:1039
 msgid "Custom scraper URL"
-msgstr ""
+msgstr "Anpassad hämtningsadress"
 
 #: common/views_manage.py:1040
 msgid "URL with __URL__ and __SELECTOR__ placeholders."
-msgstr ""
+msgstr "Webbadress med platshållarna __URL__ och __SELECTOR__."
 
 #: common/views_manage.py:1043
 msgid "Request timeout (seconds)"
-msgstr ""
+msgstr "Tidsgräns för förfrågan (sekunder)"
 
 #: common/views_manage.py:1047
 msgid "Cache timeout (seconds)"
-msgstr ""
+msgstr "Tidsgräns för cache (sekunder)"
 
 #: common/views_manage.py:1051
 msgid "Retries"
-msgstr ""
+msgstr "Nya försök"
 
 #: common/views_manage.py:1056
 msgid "Providers"
-msgstr ""
+msgstr "Leverantörer"
 
 #: common/views_manage.py:1061
 msgid "Provider keys"
-msgstr ""
+msgstr "Leverantörsnycklar"
 
 #: common/views_manage.py:1068
 msgid "Timeouts"
-msgstr ""
+msgstr "Tidsgränser"
 
 #: common/views_manage.py:1080
 msgid "Alternative domains"
-msgstr ""
+msgstr "Alternativa domäner"
 
 #: common/views_manage.py:1081
 msgid "One domain per line."
-msgstr ""
+msgstr "En domän per rad."
 
 #: common/views_manage.py:1084
 msgid "Mastodon client scope"
-msgstr ""
+msgstr "Klientbehörigheter för Mastodon"
 
 #: common/views_manage.py:1085
 msgid "OAuth scope when creating Mastodon apps."
-msgstr ""
+msgstr "OAuth-behörigheter när Mastodon-appar skapas."
 
 #: common/views_manage.py:1088
 msgid "Mastodon API timeout (seconds)"
-msgstr ""
+msgstr "Tidsgräns för Mastodon API (sekunder)"
 
 #: common/views_manage.py:1090
 msgid "Timeout for requests to Mastodon instances and remote fediverse servers."
-msgstr ""
+msgstr "Tidsgräns för förfrågningar till Mastodon-instanser och fjärrservrar på fediversum."
 
 #: common/views_manage.py:1096
 msgid "Disable cron jobs"
