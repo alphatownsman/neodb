@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-03 13:46-0400\n"
-"PO-Revision-Date: 2026-12-28 14:07+0000\n"
+"PO-Revision-Date: 2026-12-28 14:08+0000\n"
 "Last-Translator: Daniel Nylander <yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/neodb/neodb/sv/>\n"
 "Language: sv\n"
@@ -6496,196 +6496,196 @@ msgstr "Gilla"
 
 #: journal/templates/action_mark_item.html:9
 msgid "Add mark"
-msgstr ""
+msgstr "Lägg till markering"
 
 #: journal/templates/action_mark_item.html:17
 msgid "Update mark"
-msgstr ""
+msgstr "Uppdatera markering"
 
 #: journal/templates/action_open_post.html:7
 msgid "Quiet Public"
-msgstr ""
+msgstr "Tyst offentligt"
 
 #: journal/templates/action_open_post.html:11
 msgid "Private Mention"
-msgstr ""
+msgstr "Privat omnämnande"
 
 #: journal/templates/action_open_post.html:13
 msgid "Local Public"
-msgstr ""
+msgstr "Lokalt offentligt"
 
 #: journal/templates/action_pin_post.html:8
 msgid "Would you like to pin this to your profile?"
-msgstr ""
+msgstr "Vill du fästa det här på din profil?"
 
 #: journal/templates/action_pin_post.html:9
 #: journal/templates/action_pin_post.html:11 journal/templates/tag_edit.html:32
 msgid "Pin"
-msgstr ""
+msgstr "Fäst"
 
 #: journal/templates/action_post_timestamp.html:4
 msgid "View post"
-msgstr ""
+msgstr "Visa inlägg"
 
 #: journal/templates/action_quote_post.html:3
 #: journal/templates/article.html:181 journal/templates/collection.html:147
 msgid "Quote"
-msgstr ""
+msgstr "Citera"
 
 #: journal/templates/action_reply_piece.html:3
 #: journal/templates/action_reply_post.html:3
 #: journal/templates/article.html:172 journal/templates/collection.html:138
 msgid "Reply"
-msgstr ""
+msgstr "Svara"
 
 #: journal/templates/add_to_collection.html:16
 msgid "Add to collection"
-msgstr ""
+msgstr "Lägg till i samling"
 
 #: journal/templates/add_to_collection.html:35
 #: journal/templates/collection_edit.html:22
 msgid "Create a new collection"
-msgstr ""
+msgstr "Skapa en ny samling"
 
 #: journal/templates/article.html:97 social/templates/_event_post.html:79
 msgid "wrote a review"
-msgstr ""
+msgstr "skrev en recension"
 
 #: journal/templates/article.html:99 social/templates/_event_post.html:81
 msgid "wrote an article"
-msgstr ""
+msgstr "skrev en artikel"
 
 #: journal/templates/article.html:128
 msgid "This article may contain sensitive content. Click to reveal."
-msgstr ""
+msgstr "Artikeln kan innehålla känsligt innehåll. Klicka för att visa."
 
 #: journal/templates/article.html:144
 msgid "The author has set it to be viewable only by logged-in users."
-msgstr ""
+msgstr "Författaren har valt att bara inloggade användare får se den."
 
 #: journal/templates/article_edit.html:13
 msgid "Edit article"
-msgstr ""
+msgstr "Redigera artikel"
 
 #: journal/templates/article_edit.html:15
 #: journal/templates/profile_articles.html:12
 msgid "Compose article"
-msgstr ""
+msgstr "Skriv artikel"
 
 #: journal/templates/calendar_data.html:8
 msgid "JAN"
-msgstr ""
+msgstr "JAN"
 
 #: journal/templates/calendar_data.html:8
 msgid "FEB"
-msgstr ""
+msgstr "FEB"
 
 #: journal/templates/calendar_data.html:8
 msgid "MAR"
-msgstr ""
+msgstr "MAR"
 
 #: journal/templates/calendar_data.html:8
 msgid "APR"
-msgstr ""
+msgstr "APR"
 
 #: journal/templates/calendar_data.html:8
 msgid "MAY"
-msgstr ""
+msgstr "MAJ"
 
 #: journal/templates/calendar_data.html:8
 msgid "JUN"
-msgstr ""
+msgstr "JUN"
 
 #: journal/templates/calendar_data.html:8
 msgid "JUL"
-msgstr ""
+msgstr "JUL"
 
 #: journal/templates/calendar_data.html:8
 msgid "AUG"
-msgstr ""
+msgstr "AUG"
 
 #: journal/templates/calendar_data.html:8
 msgid "SEP"
-msgstr ""
+msgstr "SEP"
 
 #: journal/templates/calendar_data.html:8
 msgid "OCT"
-msgstr ""
+msgstr "OKT"
 
 #: journal/templates/calendar_data.html:8
 msgid "NOV"
-msgstr ""
+msgstr "NOV"
 
 #: journal/templates/calendar_data.html:8
 msgid "DEC"
-msgstr ""
+msgstr "DEC"
 
 #: journal/templates/collection.html:72
 #: journal/templates/collection_share.html:12
 #: journal/templates/collection_share.html:66 journal/templates/wrapped.html:36
 #: journal/templates/wrapped_share.html:57
 msgid "Share"
-msgstr ""
+msgstr "Dela"
 
 #: journal/templates/collection.html:87
 msgid "created a collection"
-msgstr ""
+msgstr "skapade en samling"
 
 #: journal/templates/collection.html:154
 msgid "Query"
-msgstr ""
+msgstr "Fråga"
 
 #: journal/templates/collection_edit.html:27
 msgid "Title and description"
-msgstr ""
+msgstr "Titel och beskrivning"
 
 #: journal/templates/collection_edit.html:40
 msgid "Items"
-msgstr ""
+msgstr "Objekt"
 
 #: journal/templates/collection_edit.html:63
 msgid "Add an item to this collection"
-msgstr ""
+msgstr "Lägg till ett objekt i samlingen"
 
 #: journal/templates/collection_edit.html:85
 msgid "Drag and drop to change the order order and click here to save"
-msgstr ""
+msgstr "Dra och släpp för att ändra ordningen och klicka här för att spara"
 
 #: journal/templates/collection_share.html:24
 msgid "for the sharing post only, not visibility of the collection"
-msgstr ""
+msgstr "bara för delningsinlägget, inte för samlingens synlighet"
 
 #: journal/templates/comment.html:47
 msgid "Share with playback position"
-msgstr ""
+msgstr "Dela med uppspelningsposition"
 
 #: journal/templates/mark.html:17
 msgid "Mark"
-msgstr ""
+msgstr "Markera"
 
 #: journal/templates/mark.html:49
 msgid "Not rated"
-msgstr ""
+msgstr "Inte betygsatt"
 
 #: journal/templates/mark.html:69
 msgid "Add a tag and press Enter"
-msgstr ""
+msgstr "Lägg till en tagg och tryck på Enter"
 
 #: journal/templates/mark.html:121
 msgid "Change mark date"
-msgstr ""
+msgstr "Ändra markeringsdatum"
 
 #: journal/templates/mark.html:101
 msgid "Mark date"
-msgstr ""
+msgstr "Markeringsdatum"
 
 #: journal/templates/mark.html:152
 msgid "Sure to delete mark, comment and tags for this item?"
-msgstr ""
+msgstr "Vill du verkligen ta bort markeringen, kommentaren och taggarna för objektet?"
 
 #: journal/templates/markdown_editor.html:9
 msgid "Markdown format references"
-msgstr ""
+msgstr "Referens för Markdown-format"
 
 #: journal/templates/markdown_editor.html:12
 msgid ""
@@ -6725,69 +6725,104 @@ msgid ""
 "Paste or upload an image ![](https://upload.wikimedia.org/wikipedia/en/8/80/Wikipedia-logo-v2.svg)\n"
 "\n"
 msgstr ""
+"\n"
+"## Underrubrik\n"
+"\n"
+"  Stycken behöver skiljas åt med en tom rad\n"
+"\n"
+"[Länk](https://zh.wikipedia.org/wiki/Markdown)\n"
+"\n"
+"**Fetstil**  *Kursiv* ~~Genomstruken~~\n"
+"\n"
+"==Markera==  ^Super^skript ~Index~text\n"
+"\n"
+"> Citat\n"
+">> Citat på flera nivåer\n"
+"\n"
+"Inline >! spoilervarning !<\n"
+"\n"
+">! Flera rader\n"
+">! Spoiler\n"
+"\n"
+"---\n"
+"\n"
+"- Punkt\n"
+"- Punkter\n"
+"\n"
+"```\n"
+"kod\n"
+"```\n"
+"\n"
+"Tabellrubrik  | Andra rubriken\n"
+"------------- | --------------\n"
+"Cellinnehåll  | Cellinnehåll\n"
+"Cellinnehåll  | Cellinnehåll\n"
+"\n"
+"Klistra in eller ladda upp en bild ![](https://upload.wikimedia.org/wikipedia/en/8/80/Wikipedia-logo-v2.svg)\n"
+"\n"
 
 #: journal/templates/note.html:19 journal/views/note.py:22
 msgid "Note"
-msgstr ""
+msgstr "Anteckning"
 
 #: journal/templates/note.html:21
 msgid "Note and progress"
-msgstr ""
+msgstr "Anteckning och framsteg"
 
 #: journal/templates/note.html:29
 msgid "Note with empty content will be deleted, sure to continue?"
-msgstr ""
+msgstr "En anteckning utan innehåll tas bort. Vill du fortsätta?"
 
 #: journal/templates/note.html:72 journal/templates/note.html:73
 msgid "Clear progress"
-msgstr ""
+msgstr "Rensa framsteg"
 
 #: journal/templates/note.html:79
 msgid "Are you sure to delete this note?"
-msgstr ""
+msgstr "Vill du verkligen ta bort anteckningen?"
 
 #: journal/templates/piece_delete.html:20
 msgid "Are you sure to delete this entire content?"
-msgstr ""
+msgstr "Vill du verkligen ta bort hela innehållet?"
 
 #: journal/templates/piece_delete.html:21
 msgid "By deleting it, you will also lose track of others' comments and feedbacks to your content."
-msgstr ""
+msgstr "Om du tar bort det förlorar du också andras kommentarer och återkoppling på ditt innehåll."
 
 #: journal/templates/piece_delete.html:22
 #: journal/templates/piece_delete.html:29
 msgid "Deletion cannot be undone, are you sure to continue?"
-msgstr ""
+msgstr "Borttagningen går inte att ångra. Vill du fortsätta?"
 
 #: journal/templates/post_compose.html:18
 #, python-format
 msgid " Note to %(reply_to_name)s "
-msgstr ""
+msgstr " Anteckning till %(reply_to_name)s "
 
 #: journal/templates/post_compose.html:20 journal/templates/profile.html:43
 #: social/templates/_compose_menu.html:5
 msgid "Compose"
-msgstr ""
+msgstr "Skriv"
 
 #: journal/templates/post_compose.html:35
 msgid "Content"
-msgstr ""
+msgstr "Innehåll"
 
 #: journal/templates/post_compose.html:94
 msgid "Content warning"
-msgstr ""
+msgstr "Innehållsvarning"
 
 #: journal/templates/post_compose.html:103
 msgid "Publish"
-msgstr ""
+msgstr "Publicera"
 
 #: journal/templates/post_compose.html:115
 msgid "Add image"
-msgstr ""
+msgstr "Lägg till bild"
 
 #: journal/templates/post_compose.html:149
 msgid "Select image"
-msgstr ""
+msgstr "Välj bild"
 
 #: journal/templates/post_compose.html:160
 #: journal/templates/post_compose.html:170
@@ -6796,124 +6831,124 @@ msgstr "Ingen fil har valts"
 
 #: journal/templates/post_compose.html:178
 msgid "Alt text"
-msgstr ""
+msgstr "Alternativtext"
 
 #: journal/templates/post_quotes.html:5
 msgid "Quoted."
-msgstr ""
+msgstr "Citerat."
 
 #: journal/templates/post_quotes.html:12
 msgid "Add a quote"
-msgstr ""
+msgstr "Lägg till citat"
 
 #: journal/templates/post_quotes.html:60
 msgid "Quotes"
-msgstr ""
+msgstr "Citat"
 
 #: journal/templates/profile.html:65 journal/templates/profile.html:67
 msgid "Calendar"
-msgstr ""
+msgstr "Kalender"
 
 #: journal/templates/profile.html:71 journal/templates/wrapped.html:15
 #: journal/templates/wrapped.html:43
 msgid "annual summary"
-msgstr ""
+msgstr "årssammanfattning"
 
 #: journal/templates/profile.html:142 journal/templates/profile.html:148
 #: journal/templates/user_article_list.html:14
 #: journal/templates/user_article_list.html:23 journal/views/profile.py:515
 msgid "Articles"
-msgstr ""
+msgstr "Artiklar"
 
 #: journal/templates/profile.html:178 journal/templates/profile.html:183
 #: journal/views/profile.py:477
 msgid "Liked collection"
-msgstr ""
+msgstr "Gilla en samling"
 
 #: journal/templates/profile.html:214 journal/templates/profile.html:219
 #: journal/views/profile.py:652
 msgid "Organizations"
-msgstr ""
+msgstr "Organisationer"
 
 #: journal/templates/profile_items.html:10
 msgid "Create collection"
-msgstr ""
+msgstr "Skapa samling"
 
 #: journal/templates/replies.html:8
 msgid "Replies"
-msgstr ""
+msgstr "Svar"
 
 #: journal/templates/replies.html:69
 msgid "No replies so far."
-msgstr ""
+msgstr "Inga svar än."
 
 #: journal/templates/replies.html:78
 msgid "Add a reply"
-msgstr ""
+msgstr "Lägg till ett svar"
 
 #: journal/templates/review_edit.html:41
 msgid "Change review date"
-msgstr ""
+msgstr "Ändra recensionsdatum"
 
 #: journal/templates/tag_edit.html:49
 msgid "Personal"
-msgstr ""
+msgstr "Personlig"
 
 #: journal/templates/tag_edit.html:52
 msgid "Personal tags are not included in public index. However, if you use this tag when marking an item publicly, it might still be visible to others."
-msgstr ""
+msgstr "Personliga taggar ingår inte i det offentliga indexet. Om du använder en sådan tagg när du markerar ett objekt offentligt kan den ändå bli synlig för andra."
 
 #: journal/templates/tag_edit.html:55
 msgid "Delete this tag"
-msgstr ""
+msgstr "Ta bort den här taggen"
 
 #: journal/templates/user_article_list.html:39
 msgid "RSS feed"
-msgstr ""
+msgstr "RSS-flöde"
 
 #: journal/templates/user_article_list.html:74
 #, python-format
 msgid "%(counter)s min read"
 msgid_plural "%(counter)s min read"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(counter)s min läsning"
+msgstr[1] "%(counter)s minuters läsning"
 
 #: journal/templates/user_article_list.html:120
 msgid "Write an article"
-msgstr ""
+msgstr "Skriv en artikel"
 
 #: journal/templates/user_article_list.html:125
 #, python-format
 msgid "%(name)s has no articles yet."
-msgstr ""
+msgstr "%(name)s har inga artiklar än."
 
 #: journal/templates/user_collection_list.html:16
 #: journal/templates/user_collection_list.html:30
 msgid "Liked collections"
-msgstr ""
+msgstr "Gillade samlingar"
 
 #: journal/templates/user_follow_list.html:23 journal/views/profile.py:543
 #: social/templates/feed.html:38 social/templates/feed.html:40
 #: users/templates/users/account.html:454
 msgid "Following"
-msgstr ""
+msgstr "Följer"
 
 #: journal/templates/user_follow_list.html:28 journal/views/profile.py:547
 #: users/templates/users/account.html:463
 msgid "Followers"
-msgstr ""
+msgstr "Följare"
 
 #: journal/templates/user_follow_list.html:32 journal/views/profile.py:551
 msgid "Mutuals"
-msgstr ""
+msgstr "Ömsesidiga följare"
 
 #: journal/templates/user_tag_list.html:21
 msgid "Tag list"
-msgstr ""
+msgstr "Tagglista"
 
 #: journal/templates/wrapped.html:30
 msgid "Another style"
-msgstr ""
+msgstr "En annan stil"
 
 #: journal/templates/wrapped.html:40
 msgid "Download"
@@ -6921,88 +6956,88 @@ msgstr "Hämta"
 
 #: journal/templates/wrapped_share.html:16
 msgid "Share annual summary"
-msgstr ""
+msgstr "Dela årssammanfattning"
 
 #: journal/templates/wrapped_share.html:29
 #, python-format
 msgid "#%(year)s_report"
-msgstr ""
+msgstr "#%(year)s_report"
 
 #: journal/views/article.py:191 journal/views/review.py:180
 msgid "User not local"
-msgstr ""
+msgstr "Användaren är inte lokal"
 
 #: journal/views/article.py:199 journal/views/article.py:213
 #, python-brace-format
 msgid "Articles by {0}"
-msgstr ""
+msgstr "Artiklar av {0}"
 
 #: journal/views/article.py:201 journal/views/article.py:209
 #: journal/views/review.py:190 journal/views/review.py:198
 msgid "Link invalid"
-msgstr ""
+msgstr "Ogiltig länk"
 
 #: journal/views/collection.py:66 journal/views/collection.py:98
 #, python-brace-format
 msgid "Collection by {0}"
-msgstr ""
+msgstr "Samling av {0}"
 
 #: journal/views/collection.py:400
 msgid "Unable to crosspost to Fediverse instance."
-msgstr ""
+msgstr "Det gick inte att korspublicera på instansen i fediversum."
 
 #: journal/views/collection.py:411
 msgid "Unable to share to Bluesky."
-msgstr ""
+msgstr "Det gick inte att dela på Bluesky."
 
 #: journal/views/collection.py:423
 msgid "shared my collection"
-msgstr ""
+msgstr "delade min samling"
 
 #: journal/views/collection.py:431
 #, python-brace-format
 msgid "shared {username}'s collection"
-msgstr ""
+msgstr "delade {username}s samling"
 
 #: journal/views/collection.py:556 journal/views/collection.py:595
 #: journal/views/collection.py:607 journal/views/collection.py:633
 msgid "Dynamic collection is not editable"
-msgstr ""
+msgstr "Dynamiska samlingar kan inte redigeras"
 
 #: journal/views/collection.py:572
 msgid "The item is already in the collection."
-msgstr ""
+msgstr "Objektet finns redan i samlingen."
 
 #: journal/views/collection.py:574
 msgid "Unable to find the item, please use item url from this site."
-msgstr ""
+msgstr "Objektet hittades inte. Använd objektets adress från den här webbplatsen."
 
 #: journal/views/collection.py:620
 msgid "Saved."
-msgstr ""
+msgstr "Sparat."
 
 #: journal/views/common.py:135 journal/views/mark.py:273
 #: journal/views/mark.py:315 journal/views/note.py:167
 #: journal/views/profile.py:42 journal/views/review.py:59
 #: journal/views/review.py:79
 msgid "Content not found"
-msgstr ""
+msgstr "Innehållet hittades inte"
 
 #: journal/views/common.py:183 journal/views/mark.py:210
 msgid "Data saved but unable to crosspost to Fediverse instance."
-msgstr ""
+msgstr "Uppgifterna sparades men kunde inte korspubliceras på instansen i fediversum."
 
 #: journal/views/common.py:199
 msgid "Redirecting to your Fediverse instance now to re-authenticate."
-msgstr ""
+msgstr "Omdirigerar till din instans i fediversum för ny autentisering."
 
 #: journal/views/common.py:206
 msgid "List not found."
-msgstr ""
+msgstr "Listan hittades inte."
 
 #: journal/views/mark.py:206
 msgid "Content too long for your Fediverse instance."
-msgstr ""
+msgstr "Innehållet är för långt för din instans i fediversum."
 
 #: journal/views/mark.py:224 journal/views/mark.py:226
 #: journal/views/mark.py:280
@@ -7011,39 +7046,39 @@ msgstr "Ogiltig inmatning"
 
 #: journal/views/note.py:22
 msgid "Progress"
-msgstr ""
+msgstr "Framsteg"
 
 #: journal/views/note.py:27
 msgid "Update progress"
-msgstr ""
+msgstr "Uppdatera framsteg"
 
 #: journal/views/note.py:58
 msgid "Progress (optional)"
-msgstr ""
+msgstr "Framsteg (valfritt)"
 
 #: journal/views/note.py:60
 msgid "Note content"
-msgstr ""
+msgstr "Anteckningens innehåll"
 
 #: journal/views/note.py:62
 msgid "Content warning (optional)"
-msgstr ""
+msgstr "Innehållsvarning (valfritt)"
 
 #: journal/views/note.py:84
 msgid "Progress type (optional)"
-msgstr ""
+msgstr "Typ av framsteg (valfritt)"
 
 #: journal/views/note.py:115 journal/views/note.py:175
 msgid "Only in-progress items can have progress."
-msgstr ""
+msgstr "Bara pågående objekt kan ha framsteg."
 
 #: journal/views/post.py:100 journal/views/post.py:388
 msgid "Post not found"
-msgstr ""
+msgstr "Inlägget hittades inte"
 
 #: journal/views/post.py:191
 msgid "Visibility too high for quoting this post"
-msgstr ""
+msgstr "Synligheten är för hög för att citera det här inlägget"
 
 #: journal/views/post.py:339 journal/views/post.py:414
 msgid "Content cannot be empty."
