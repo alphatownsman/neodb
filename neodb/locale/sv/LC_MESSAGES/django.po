@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-03 13:46-0400\n"
-"PO-Revision-Date: 2026-12-28 14:01+0000\n"
+"PO-Revision-Date: 2026-12-28 14:02+0000\n"
 "Last-Translator: Daniel Nylander <yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/neodb/neodb/sv/>\n"
 "Language: sv\n"
@@ -2713,7 +2713,7 @@ msgstr "Familj"
 #: common/models/genre.py:34
 msgctxt "genre"
 msgid "History"
-msgstr "Historik"
+msgstr "Historia"
 
 #: common/models/genre.py:35
 msgctxt "genre"
