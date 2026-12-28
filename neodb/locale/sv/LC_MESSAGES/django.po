@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-03 13:46-0400\n"
-"PO-Revision-Date: 2026-12-28 13:55+0000\n"
+"PO-Revision-Date: 2026-12-28 13:57+0000\n"
 "Last-Translator: Daniel Nylander <yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/neodb/neodb/sv/>\n"
 "Language: sv\n"
@@ -1818,35 +1818,35 @@ msgstr "Försök igen"
 
 #: catalog/templates/_verify_status.html:57
 msgid "Start verification"
-msgstr ""
+msgstr "Starta verifiering"
 
 #: catalog/templates/_wikipedia_pages.html:10
 msgid "Wikipedia pages"
-msgstr ""
+msgstr "Wikipedia-sidor"
 
 #: catalog/templates/_wikipedia_pages.html:22
 msgid "View on Wikidata"
-msgstr ""
+msgstr "Visa på Wikidata"
 
 #: catalog/templates/album.html:22
 msgid "duration"
-msgstr ""
+msgstr "varaktighet"
 
 #: catalog/templates/album.html:28
 msgid "barcode"
-msgstr ""
+msgstr "streckkod"
 
 #: catalog/templates/album.html:42
 msgid "album media"
-msgstr ""
+msgstr "albummedium"
 
 #: catalog/templates/album.html:58
 msgid "Tracks"
-msgstr ""
+msgstr "Spår"
 
 #: catalog/templates/album.html:62
 msgid "Play this album"
-msgstr ""
+msgstr "Spela upp albumet"
 
 #: catalog/templates/catalog_confirm.html:55 common/views_manage.py:140
 msgid "Yes"
@@ -1866,94 +1866,94 @@ msgstr "Avbryt"
 
 #: catalog/templates/catalog_edit.html:80
 msgid "Open linked people page"
-msgstr ""
+msgstr "Öppna den länkade personsidan"
 
 #: catalog/templates/catalog_verify.html:21
 msgid "If you are a creator of this podcast, you may verify the ownership, so that only you (and other verified creators) can edit its metadata on this site."
-msgstr ""
+msgstr "Om du har skapat podden kan du verifiera ägarskapet så att bara du och andra verifierade skapare kan redigera dess metadata på webbplatsen."
 
 #: catalog/templates/catalog_verify.html:22
 msgid "Your recent episodes may also occasionally be featured in discovery."
-msgstr ""
+msgstr "Dina senaste avsnitt kan också ibland lyftas fram bland upptäcktsförslagen."
 
 #: catalog/templates/catalog_verify.html:24
 msgid "To verify, prove you control one of the following identifiers of your account (click to copy):"
-msgstr ""
+msgstr "Visa att du styr över en av följande identifierare för ditt konto för att verifiera det (klicka för att kopiera):"
 
 #: catalog/templates/catalog_verify.html:30
 #: catalog/templates/catalog_verify.html:48
 #: catalog/templates/catalog_verify.html:54
 #: catalog/templates/catalog_verify.html:62
 msgid "Copied"
-msgstr ""
+msgstr "Kopierat"
 
 #: catalog/templates/catalog_verify.html:35
 msgid "You can prove this in a few ways, then start verification: add one of the identifiers above to the podcast feed's description; add a <code>rel=\"me\"</code> link back to one of them on the web page your feed links to (the link verification Mastodon uses); or point your feed's website at your Bluesky handle's own domain."
-msgstr ""
+msgstr "Du kan visa det på några sätt och sedan starta verifieringen: lägg till en av identifierarna ovan i poddflödets beskrivning, lägg till en <code>rel=\"me\"</code>-länk till en av dem på webbsidan som flödet länkar till (samma länkverifiering som Mastodon använder), eller låt flödets webbplats använda samma domän som ditt Bluesky-konto."
 
 #: catalog/templates/catalog_verify.html:44
 msgid "For example, add this rel=me link to the web page your feed links to (click to copy):"
-msgstr ""
+msgstr "Lägg till exempel den här rel=me-länken på webbsidan som flödet länkar till (klicka för att kopiera):"
 
 #: catalog/templates/catalog_verify.html:50
 msgid "Or, in the page's head:"
-msgstr ""
+msgstr "Eller i sidans head-element:"
 
 #: catalog/templates/catalog_verify.html:57
 msgid "Can't edit the website? Just add a line like this to your feed's description instead (click to copy):"
-msgstr ""
+msgstr "Kan du inte redigera webbplatsen? Lägg i stället till en sådan här rad i flödets beskrivning (klicka för att kopiera):"
 
 #: catalog/templates/catalog_verify.html:62
 msgid "Welcome to follow me on the Fediverse:"
-msgstr ""
+msgstr "Följ mig gärna på fediversum:"
 
 #: catalog/templates/catalog_verify.html:66
 msgid "NeoDB does not re-check this periodically at the moment, but we recommend you keep it so that your audience can discover and connect with you in distributed social media."
-msgstr ""
+msgstr "NeoDB kontrollerar inte detta regelbundet just nu, men vi rekommenderar att du behåller det så att din publik kan hitta och kontakta dig i distribuerade sociala medier."
 
 #: catalog/templates/catalog_verify.html:72
 msgid "Verified creators"
-msgstr ""
+msgstr "Verifierade skapare"
 
 #: catalog/templates/catalog_verify.html:82
 msgid "Sure to remove this creator verification?"
-msgstr ""
+msgstr "Vill du verkligen ta bort den här skaparverifieringen?"
 
 #: catalog/templates/catalog_verify.html:95
 msgid "Manually verify a creator"
-msgstr ""
+msgstr "Verifiera en skapare manuellt"
 
 #: catalog/templates/catalog_verify.html:102
 msgid "User handle, e.g. @user or @user@instance"
-msgstr ""
+msgstr "Användaridentitet, t.ex. @user eller @user@instance"
 
 #: catalog/templates/catalog_verify.html:103
 msgid "Verify"
-msgstr ""
+msgstr "Verifiera"
 
 #: catalog/templates/catalog_verify.html:108
 msgid "Send feedback"
-msgstr ""
+msgstr "Skicka återkoppling"
 
 #: catalog/templates/catalog_verify.html:115
 msgid "Questions or issues with creator verification? Let the site moderators know."
-msgstr ""
+msgstr "Frågor eller problem med skaparverifieringen? Meddela webbplatsens moderatorer."
 
 #: catalog/templates/discover.html:29 common/templates/common/about.html:32
 #: common/templates/common/about.html:37 common/views_manage.py:35
 #: common/views_manage.py:455 social/templates/feed_events.html:37
 #: users/templates/users/preferences.html:34
 msgid "Discover"
-msgstr ""
+msgstr "Upptäck"
 
 #: catalog/templates/discover.html:42 common/templates/_sidebar.html:13
 msgid "Unread announcements"
-msgstr ""
+msgstr "Olästa meddelanden"
 
 #: catalog/templates/discover.html:50 common/templates/_sidebar.html:19
 #: social/templates/notification.html:31
 msgid "Mark all as read"
-msgstr ""
+msgstr "Markera alla som lästa"
 
 #: catalog/templates/discover.html:58
 #: common/templates/_sidebar_anonymous.html:42
@@ -1961,56 +1961,56 @@ msgstr ""
 #: users/templates/users/announcements.html:12
 #: users/templates/users/announcements.html:18
 msgid "Announcements"
-msgstr ""
+msgstr "Meddelanden"
 
 #: catalog/templates/discover.html:74
 msgid "Free, open and federated"
-msgstr ""
+msgstr "Gratis, öppet och federerat"
 
 #: catalog/templates/discover.html:75
 msgid "Keep every book, film, album, game and podcast you love on one shelf."
-msgstr ""
+msgstr "Samla alla böcker, filmer, album, spel och poddar du älskar på en hylla."
 
 #: catalog/templates/discover.html:77
 msgid "Mark what you read, watch, play and hear. Rate it, review it, put it in a collection, and share it with friends across the Fediverse and Bluesky."
-msgstr ""
+msgstr "Markera det du läser, tittar på, spelar och lyssnar på. Betygsätt, recensera, lägg i en samling och dela med vänner på fediversum och Bluesky."
 
 #: catalog/templates/discover.html:82 common/templates/common/about.html:34
 msgid "Get started"
-msgstr ""
+msgstr "Kom igång"
 
 #: catalog/templates/discover.html:85
 #, python-format
 msgid "About %(site_name)s"
-msgstr ""
+msgstr "Om %(site_name)s"
 
 #: catalog/templates/discover.html:87 common/templates/common/about.html:41
 msgid "Sign in with a Fediverse account, a Bluesky account, or an email address."
-msgstr ""
+msgstr "Logga in med ett konto på fediversum, ett Bluesky-konto eller en e-postadress."
 
 #: catalog/templates/discover.html:92
 msgid "On this server"
-msgstr ""
+msgstr "På den här servern"
 
 #: catalog/templates/discover.html:97
 msgid "members"
-msgstr ""
+msgstr "medlemmar"
 
 #: catalog/templates/discover.html:114
 msgid "Welcome. Let us fill your shelf."
-msgstr ""
+msgstr "Välkommen. Nu fyller vi din hylla."
 
 #: catalog/templates/discover.html:115
 msgid "Three short steps unlock recommendations and a feed worth reading."
-msgstr ""
+msgstr "Tre korta steg ger dig rekommendationer och ett flöde värt att läsa."
 
 #: catalog/templates/discover.html:121
 msgid "Mark three things you know"
-msgstr ""
+msgstr "Markera tre saker du känner till"
 
 #: catalog/templates/discover.html:122
 msgid "Pick from the row below or search for anything. Marks seed your recommendations."
-msgstr ""
+msgstr "Välj från raden nedan eller sök efter vad som helst. Markeringarna ligger till grund för dina rekommendationer."
 
 #: catalog/templates/discover.html:123 common/templates/common/scan.html:35
 #: common/views_manage.py:883 social/templates/feed_events.html:40
@@ -2019,31 +2019,31 @@ msgstr "Sök"
 
 #: catalog/templates/discover.html:129
 msgid "Follow a few people"
-msgstr ""
+msgstr "Följ några personer"
 
 #: catalog/templates/discover.html:130
 msgid "Scroll down to what people are saying and follow the voices you like."
-msgstr ""
+msgstr "Bläddra ned till vad folk skriver och följ dem du vill höra mer från."
 
 #: catalog/templates/discover.html:131
 msgid "See posts"
-msgstr ""
+msgstr "Visa inlägg"
 
 #: catalog/templates/discover.html:137
 msgid "Bring your history"
-msgstr ""
+msgstr "Ta med din historik"
 
 #: catalog/templates/discover.html:138
 msgid "Import from Douban, Goodreads, Letterboxd, Steam, Trakt or a podcast OPML file."
-msgstr ""
+msgstr "Importera från Douban, Goodreads, Letterboxd, Steam, Trakt eller en OPML-fil med poddar."
 
 #: catalog/templates/discover.html:139
 msgid "Open importers"
-msgstr ""
+msgstr "Öppna importverktygen"
 
 #: catalog/templates/discover.html:146
 msgid "Sections"
-msgstr ""
+msgstr "Avsnitt"
 
 #: catalog/templates/discover.html:149 catalog/templates/people_works.html:58
 #: catalog/templates/search_header.html:13
@@ -2059,45 +2059,45 @@ msgstr "Alla"
 #: catalog/templates/discover.html:189 catalog/templates/discover.html:246
 #: catalog/views/view.py:1003
 msgid "For you"
-msgstr ""
+msgstr "För dig"
 
 #: catalog/templates/discover.html:165 common/templates/_header.html:64
 #: journal/templates/user_post_list.html:10
 #: journal/templates/user_post_list.html:21
 msgid "Posts"
-msgstr ""
+msgstr "Inlägg"
 
 #: catalog/templates/discover.html:175
 msgid "Originals"
-msgstr ""
+msgstr "Original"
 
 #: catalog/templates/discover.html:190 catalog/views/view.py:1003
 msgid "Because of what is on your shelf."
-msgstr ""
+msgstr "Utifrån det som finns på din hylla."
 
 #: catalog/templates/discover.html:218 catalog/views/view.py:1007
 msgid "From people you follow"
-msgstr ""
+msgstr "Från personer du följer"
 
 #: catalog/templates/discover.html:219 catalog/views/view.py:1008
 msgid "Marked recently by people you follow."
-msgstr ""
+msgstr "Nyligen markerat av personer du följer."
 
 #: catalog/templates/discover.html:247
 msgid "Recommendations appear here once you mark a few things or follow people."
-msgstr ""
+msgstr "Rekommendationer visas här när du har markerat några saker eller börjat följa personer."
 
 #: catalog/templates/discover.html:256 catalog/templates/discover.html:259
 msgid "What people are saying"
-msgstr ""
+msgstr "Vad folk säger"
 
 #: catalog/templates/discover.html:260
 msgid "Public marks, comments and reviews from around the Fediverse."
-msgstr ""
+msgstr "Offentliga markeringar, kommentarer och recensioner från hela fediversum."
 
 #: catalog/templates/discover.html:264
 msgid "Open the feed"
-msgstr ""
+msgstr "Öppna flödet"
 
 #: catalog/templates/discover_list.html:29
 #: catalog/templates/discover_original_podcasts.html:25
@@ -2121,32 +2121,32 @@ msgstr ""
 #: social/templates/events.html:40 users/templates/users/announcements.html:32
 #: users/templates/users/relationship_list.html:10
 msgid "Nothing so far."
-msgstr ""
+msgstr "Inget än."
 
 #: catalog/templates/discover_original_podcasts.html:10
 #: catalog/templates/discover_original_podcasts.html:18
 msgid "Original podcasts"
-msgstr ""
+msgstr "Originalpoddar"
 
 #: catalog/templates/edition.html:38
 msgid "publication date"
-msgstr ""
+msgstr "utgivningsdatum"
 
 #: catalog/templates/edition.html:55
 msgid "number of pages"
-msgstr ""
+msgstr "antal sidor"
 
 #: catalog/templates/edition.html:79
 msgid "Other editions"
-msgstr ""
+msgstr "Andra utgåvor"
 
 #: catalog/templates/edition.html:119
 msgid "Borrow or buy"
-msgstr ""
+msgstr "Låna eller köp"
 
 #: catalog/templates/external_search_results.html:10
 msgid "Some items were found from other websites and instances, click their title to save them locally."
-msgstr ""
+msgstr "Vissa objekt hittades på andra webbplatser och instanser. Klicka på deras titel för att spara dem lokalt."
 
 #: catalog/templates/fetch_confirm.html:13
 #: catalog/templates/fetch_pending.html:13
@@ -2157,66 +2157,66 @@ msgstr "Sökresultat"
 
 #: catalog/templates/fetch_confirm.html:21
 msgid "This link is not in the catalog yet."
-msgstr ""
+msgstr "Länken finns inte i katalogen än."
 
 #: catalog/templates/fetch_confirm.html:26
 #, python-format
 msgid "Get the data from %(site_label)s and add it to the catalog?"
-msgstr ""
+msgstr "Hämta uppgifterna från %(site_label)s och lägg till dem i katalogen?"
 
 #: catalog/templates/fetch_confirm.html:31
 msgid "Fetch"
-msgstr ""
+msgstr "Hämta"
 
 #: catalog/templates/fetch_pending.html:22
 #, python-format
 msgid "Fetching from %(site_label)s"
-msgstr ""
+msgstr "Hämtar från %(site_label)s"
 
 #: catalog/templates/fetch_pending.html:29
 #: users/templates/users/fetch_identity_pending.html:29
 msgid "System busy, please try again in a minute."
-msgstr ""
+msgstr "Systemet är upptaget. Försök igen om en minut."
 
 #: catalog/templates/item_base.html:80
 msgid "Select one of the seasons to comment"
-msgstr ""
+msgstr "Välj en av säsongerna för att kommentera"
 
 #: catalog/templates/item_base.html:116
 msgid "Mark, comment and collect"
-msgstr ""
+msgstr "Markera, kommentera och samla"
 
 #: catalog/templates/item_base.html:129
 msgid "Login or register to review or add this item to your collection."
-msgstr ""
+msgstr "Logga in eller registrera dig för att recensera eller lägga till objektet i din samling."
 
 #: catalog/templates/item_base.html:138
 msgid "Related collections"
-msgstr ""
+msgstr "Relaterade samlingar"
 
 #: catalog/templates/item_base.html:153
 msgid "Unsupported item type."
-msgstr ""
+msgstr "Objekttypen stöds inte."
 
 #: catalog/templates/item_base.html:163
 msgid "Edit this item"
-msgstr ""
+msgstr "Redigera objektet"
 
 #: catalog/templates/item_base.html:174
 msgid "Last edited"
-msgstr ""
+msgstr "Senast redigerad"
 
 #: catalog/templates/item_base.html:217
 msgid "Not enough ratings"
-msgstr ""
+msgstr "För få betyg"
 
 #: catalog/templates/item_base.html:258
 msgid "Overview"
-msgstr ""
+msgstr "Översikt"
 
 #: catalog/templates/item_base.html:288
 msgid "Comments"
-msgstr ""
+msgstr "Kommentarer"
 
 #: catalog/templates/item_base.html:291
 #: catalog/templates/item_mark_list.html:13
@@ -2226,14 +2226,14 @@ msgstr ""
 #: journal/templates/user_mark_list.html:4
 #: journal/templates/user_mark_list.html:7
 msgid "Marks"
-msgstr ""
+msgstr "Markeringar"
 
 #: catalog/templates/item_base.html:292
 #: catalog/templates/item_mark_list.html:23
 #: catalog/templates/item_mark_list.html:26
 #: catalog/templates/item_review_list.html:22
 msgid "Marks from people you follow"
-msgstr ""
+msgstr "Markeringar från personer du följer"
 
 #: catalog/templates/item_base.html:306
 #: catalog/templates/item_mark_list.html:28
@@ -2241,142 +2241,142 @@ msgstr ""
 #: catalog/templates/item_review_list.html:23
 #: journal/templates/user_review_list.html:4
 msgid "Reviews"
-msgstr ""
+msgstr "Recensioner"
 
 #: catalog/templates/item_base.html:316
 msgid "Notes"
-msgstr ""
+msgstr "Anteckningar"
 
 #: catalog/templates/movie.html:26
 msgid "Number of seasons"
-msgstr ""
+msgstr "Antal säsonger"
 
 #: catalog/templates/movie.html:31
 msgid "Number of episodes"
-msgstr ""
+msgstr "Antal avsnitt"
 
 #: catalog/templates/people.html:13 common/templates/_sidebar.html:74
 #: common/templates/_sidebar.html:81 journal/models/shelf.py:329
 msgid "following"
-msgstr ""
+msgstr "följer"
 
 #: catalog/templates/people.html:16 journal/models/shelf.py:327
 msgid "follow"
-msgstr ""
+msgstr "följ"
 
 #: catalog/templates/people.html:31
 msgid "born"
-msgstr ""
+msgstr "född"
 
 #: catalog/templates/people.html:33
 msgid "died"
-msgstr ""
+msgstr "avliden"
 
 #: catalog/templates/people_works.html:56
 msgid "complete"
-msgstr ""
+msgstr "slutförd"
 
 #: catalog/templates/people_works.html:60
 #: journal/templates/_sidebar_collection_filter.html:17
 msgid "Wishlist"
-msgstr ""
+msgstr "Önskelista"
 
 #: catalog/templates/people_works.html:62
 #: journal/templates/_sidebar_collection_filter.html:18
 msgid "In progress"
-msgstr ""
+msgstr "Pågående"
 
 #: catalog/templates/podcast.html:13 common/templates/_sidebar.html:51
 msgid "verified creator"
-msgstr ""
+msgstr "verifierad skapare"
 
 #: catalog/templates/podcast.html:28
 msgid "Recent episodes"
-msgstr ""
+msgstr "Senaste avsnitt"
 
 #: catalog/templates/podcast.html:39
 msgid "Subscribe in apps"
-msgstr ""
+msgstr "Prenumerera i appar"
 
 #: catalog/templates/podcast_episode_data.html:26
 msgid "Original website"
-msgstr ""
+msgstr "Ursprunglig webbplats"
 
 #: catalog/templates/search_header.html:20
 #: catalog/templates/search_header.html:22
 msgid "Books"
-msgstr ""
+msgstr "Böcker"
 
 #: catalog/templates/search_header.html:29
 #: catalog/templates/search_header.html:31 common/templates/_header.html:41
 msgid "Movie & TV"
-msgstr ""
+msgstr "Film och TV"
 
 #: catalog/templates/search_header.html:40
 #: catalog/templates/search_header.html:42
 msgid "Podcasts"
-msgstr ""
+msgstr "Poddar"
 
 #: catalog/templates/search_header.html:58
 #: catalog/templates/search_header.html:60
 msgid "Games"
-msgstr ""
+msgstr "Spel"
 
 #: catalog/templates/search_header.html:67
 #: catalog/templates/search_header.html:69
 msgid "Performances"
-msgstr ""
+msgstr "Scenframföranden"
 
 #: catalog/templates/search_header.html:75
 #: catalog/templates/search_header.html:77 common/templates/_header.html:60
 msgid "People & organizations"
-msgstr ""
+msgstr "Personer och organisationer"
 
 #: catalog/templates/search_header.html:82
 #: catalog/templates/search_header.html:84
 msgid "Your journal"
-msgstr ""
+msgstr "Din dagbok"
 
 #: catalog/templates/search_header.html:88
 #: catalog/templates/search_header.html:90
 msgid "Your timeline"
-msgstr ""
+msgstr "Din tidslinje"
 
 #: catalog/templates/search_header.html:97
 #: journal/templates/add_to_collection.html:14
 msgid "Save as dynamic collection"
-msgstr ""
+msgstr "Spara som dynamisk samling"
 
 #: catalog/templates/search_results.html:26
 msgid "Tag"
-msgstr ""
+msgstr "Tagg"
 
 #: catalog/templates/search_results.html:33
 #: journal/templates/search_journal.html:27
 msgid "No items matching your search query."
-msgstr ""
+msgstr "Inga objekt matchar din sökning."
 
 #: catalog/templates/search_results.html:34
 msgid "If you have URL from one of these sites, please put the full URL (e.g. <code>https://www.imdb.com/title/tt2513074/</code>) to the search box and press Enter."
-msgstr ""
+msgstr "Om du har en adress från någon av de här webbplatserna anger du hela adressen (t.ex. <code>https://www.imdb.com/title/tt2513074/</code>) i sökfältet och trycker på Enter."
 
 #: catalog/templates/search_results.html:48
 msgid "Searching from other sites"
-msgstr ""
+msgstr "Söker på andra webbplatser"
 
 #: catalog/templates/search_results.html:51
 msgid "Logged in user may see search results from other sites."
-msgstr ""
+msgstr "Inloggade användare kan se sökresultat från andra webbplatser."
 
 #: catalog/templates/search_results_people.html:12
 #: journal/templates/profile.html:196 journal/templates/profile.html:201
 #: journal/views/profile.py:650
 msgid "People"
-msgstr ""
+msgstr "Personer"
 
 #: catalog/templates/search_results_people.html:24
 msgid "Search is temporarily unavailable. Please try again later."
-msgstr ""
+msgstr "Sökningen är tillfälligt otillgänglig. Försök igen senare."
 
 #: catalog/templates/search_results_people.html:31
 msgid "No people matching your search query."
