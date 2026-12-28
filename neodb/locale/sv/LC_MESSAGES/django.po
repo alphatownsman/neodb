@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-03 13:46-0400\n"
-"PO-Revision-Date: 2026-12-28 13:54+0000\n"
+"PO-Revision-Date: 2026-12-28 13:55+0000\n"
 "Last-Translator: Daniel Nylander <yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/neodb/neodb/sv/>\n"
 "Language: sv\n"
@@ -1251,32 +1251,32 @@ msgstr "Det gick inte att hämta uppgifter från länken. Kontrollera den igen. 
 #: catalog/templates/_item_card_metadata_base.html:25
 #: catalog/templates/item_base.html:241
 msgid "part of"
-msgstr ""
+msgstr "del av"
 
 #: catalog/templates/_item_card_rating.html:5
 #: catalog/templates/item_base.html:188
 msgid "ratings"
-msgstr ""
+msgstr "betyg"
 
 #: catalog/templates/_item_comments.html:10
 #: catalog/templates/_item_comments_by_episode.html:13
 msgid "This season"
-msgstr ""
+msgstr "Den här säsongen"
 
 #: catalog/templates/_item_comments.html:25
 msgid "Edit this item to fetch or add episode list here"
-msgstr ""
+msgstr "Redigera objektet för att hämta eller lägga till avsnittslistan här"
 
 #: catalog/templates/_item_comments.html:27
 msgid "Hide this tooltip"
-msgstr ""
+msgstr "Dölj det här verktygstipset"
 
 #: catalog/templates/_item_comments.html:58
 #: catalog/templates/item_mark_list.html:46
 #: journal/templates/action_translate_post.html:3
 #: journal/templates/article.html:76
 msgid "Translate"
-msgstr ""
+msgstr "Översätt"
 
 #: catalog/templates/_item_comments.html:90
 #: catalog/templates/_item_comments_by_episode.html:80
@@ -1284,7 +1284,7 @@ msgstr ""
 #: catalog/templates/_item_reviews.html:44 catalog/templates/item_base.html:268
 #: catalog/templates/podcast_episode_data.html:40
 msgid "Show more"
-msgstr ""
+msgstr "Visa mer"
 
 #: catalog/templates/_item_comments.html:96
 #: catalog/templates/_item_comments_by_episode.html:84
@@ -1296,39 +1296,39 @@ msgstr ""
 #: journal/templates/user_post_list_items.html:23
 #: social/templates/events.html:37 social/templates/feed_events.html:25
 msgid "Nothing more."
-msgstr ""
+msgstr "Inget mer."
 
 #: catalog/templates/_item_comments.html:101
 msgid "Add a comment"
-msgstr ""
+msgstr "Lägg till en kommentar"
 
 #: catalog/templates/_item_comments_by_episode.html:35
 #: catalog/templates/podcast_episode_data.html:20
 msgid "Comment this episode"
-msgstr ""
+msgstr "Kommentera avsnittet"
 
 #: catalog/templates/_item_cover_card_body.html:35
 #: catalog/templates/_item_user_pieces.html:77
 msgid "Set progress"
-msgstr ""
+msgstr "Ange framsteg"
 
 #: catalog/templates/_item_cover_card_body.html:56
 #: catalog/templates/_item_cover_card_body.html:57
 #: journal/templates/_list_item.html:36
 msgid "Not interested"
-msgstr ""
+msgstr "Inte intresserad"
 
 #: catalog/templates/_item_credits_list.html:9
 msgid "Linked to a person page"
-msgstr ""
+msgstr "Länkad till en persons sida"
 
 #: catalog/templates/_item_credits_list.html:15
 msgid "Click to edit character name"
-msgstr ""
+msgstr "Klicka för att redigera rollfigurens namn"
 
 #: catalog/templates/_item_credits_list.html:37
 msgid "Remove this credit?"
-msgstr ""
+msgstr "Ta bort den här medverkan?"
 
 #: catalog/templates/_item_credits_list.html:38
 #: catalog/templates/catalog_verify.html:85
@@ -1339,11 +1339,11 @@ msgstr "Ta bort"
 
 #: catalog/templates/_item_credits_list.html:44
 msgid "No credits yet."
-msgstr ""
+msgstr "Ingen medverkan angiven än."
 
 #: catalog/templates/_item_credits_list.html:56
 msgid "Name or /people/... URL"
-msgstr ""
+msgstr "Namn eller /people/…-adress"
 
 #: catalog/templates/_item_credits_list.html:60
 msgid "Add"
@@ -1351,47 +1351,47 @@ msgstr "Lägg till"
 
 #: catalog/templates/_item_notes.html:73 catalog/templates/_item_notes.html:84
 msgid "More notes from them"
-msgstr ""
+msgstr "Fler anteckningar från personen"
 
 #: catalog/templates/_item_notes.html:99
 msgid "Take some note or quote"
-msgstr ""
+msgstr "Gör en anteckning eller citera"
 
 #: catalog/templates/_item_reviews.html:52
 msgid "Write a review"
-msgstr ""
+msgstr "Skriv en recension"
 
 #: catalog/templates/_item_similar.html:13
 msgid "More like this"
-msgstr ""
+msgstr "Mer som detta"
 
 #: catalog/templates/_item_user_mark_history.html:25
 msgid "No history."
-msgstr ""
+msgstr "Ingen historik."
 
 #: catalog/templates/_item_user_mark_history.html:34
 msgid "Sure to clear mark history?"
-msgstr ""
+msgstr "Vill du verkligen rensa markeringshistoriken?"
 
 #: catalog/templates/_item_user_mark_history.html:34
 msgid "Clear mark history"
-msgstr ""
+msgstr "Rensa markeringshistorik"
 
 #: catalog/templates/_item_user_mark_history.html:36
 msgid "Clear history will not remove current mark"
-msgstr ""
+msgstr "Historiken rensas utan att den aktuella markeringen tas bort"
 
 #: catalog/templates/_item_user_pieces.html:5
 msgid "My comment and tags"
-msgstr ""
+msgstr "Min kommentar och mina taggar"
 
 #: catalog/templates/_item_user_pieces.html:61
 msgid "My notes and progress"
-msgstr ""
+msgstr "Mina anteckningar och framsteg"
 
 #: catalog/templates/_item_user_pieces.html:68
 msgid "Add note"
-msgstr ""
+msgstr "Lägg till anteckning"
 
 #: catalog/templates/_item_user_pieces.html:95
 #: catalog/templates/_sidebar_edit.html:8
@@ -1408,20 +1408,20 @@ msgstr "Redigera"
 
 #: catalog/templates/_item_user_pieces.html:136
 msgid "My review"
-msgstr ""
+msgstr "Min recension"
 
 #: catalog/templates/_item_user_pieces.html:170
 msgid "My collection"
-msgstr ""
+msgstr "Min samling"
 
 #: catalog/templates/_item_user_pieces.html:196
 msgid "Mark history"
-msgstr ""
+msgstr "Markeringshistorik"
 
 #: catalog/templates/_reco_dismissed_body.html:5
 #: catalog/templates/_reco_dismissed_row.html:12
 msgid "Hidden from recommendations."
-msgstr ""
+msgstr "Dold från rekommendationer."
 
 #: catalog/templates/_reco_dismissed_body.html:10
 #: catalog/templates/_reco_dismissed_row.html:8
@@ -1431,40 +1431,40 @@ msgstr "Ångra"
 #: catalog/templates/_reco_seeds.html:3
 #, python-format
 msgid "Because of <a href=\"%(url)s\">%(title)s</a>"
-msgstr ""
+msgstr "På grund av <a href=\"%(url)s\">%(title)s</a>"
 
 #: catalog/templates/_reco_seeds.html:7
 #, python-format
 msgid "and %(counter)s more"
 msgid_plural "and %(counter)s more"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "och %(counter)s till"
+msgstr[1] "och %(counter)s till"
 
 #: catalog/templates/_search_suggest.html:2
 msgid "Suggestions"
-msgstr ""
+msgstr "Förslag"
 
 #: catalog/templates/_sidebar_edit.html:12
 #: catalog/templates/catalog_history.html:10
 #: catalog/templates/catalog_history.html:30
 msgid "Revision history"
-msgstr ""
+msgstr "Ändringshistorik"
 
 #: catalog/templates/_sidebar_edit.html:16
 #: catalog/templates/catalog_verify.html:120
 msgid "Back to item"
-msgstr ""
+msgstr "Tillbaka till objektet"
 
 #: catalog/templates/_sidebar_edit.html:20
 #: catalog/templates/catalog_verify.html:11
 #: catalog/templates/catalog_verify.html:17
 #: catalog/templates/item_base.html:169
 msgid "Creator verification"
-msgstr ""
+msgstr "Verifiering av skapare"
 
 #: catalog/templates/_sidebar_edit.html:25
 msgid "Edit options"
-msgstr ""
+msgstr "Redigeringsalternativ"
 
 #: catalog/templates/_sidebar_edit.html:28 catalog/templates/item_base.html:165
 #: catalog/views/edit.py:158 catalog/views/edit.py:217
@@ -1477,69 +1477,69 @@ msgstr ""
 #: catalog/views/edit.py:778 catalog/views/edit.py:833
 #: catalog/views/edit.py:855 catalog/views/search.py:462
 msgid "Editing this item is restricted."
-msgstr ""
+msgstr "Redigering av det här objektet är begränsad."
 
 #: catalog/templates/_sidebar_edit.html:33
 msgid "This item is maintained by its verified creators."
-msgstr ""
+msgstr "Det här objektet underhålls av sina verifierade skapare."
 
 #: catalog/templates/_sidebar_edit.html:38
 msgid "This item has been deleted."
-msgstr ""
+msgstr "Objektet har tagits bort."
 
 #: catalog/templates/_sidebar_edit.html:43
 msgid "This item contains sub-items."
-msgstr ""
+msgstr "Objektet innehåller underordnade objekt."
 
 #: catalog/templates/_sidebar_edit.html:48
 msgid "This item has been merged to another item."
-msgstr ""
+msgstr "Objektet har slagits samman med ett annat objekt."
 
 #: catalog/templates/_sidebar_edit.html:53
 msgid "This item has been marked by users."
-msgstr ""
+msgstr "Objektet har markerats av användare."
 
 #: catalog/templates/_sidebar_edit.html:58
 msgid "The following items are merged into this item"
-msgstr ""
+msgstr "Följande objekt har slagits samman med det här objektet"
 
 #: catalog/templates/_sidebar_edit.html:70 catalog/views/edit.py:452
 msgid "External website"
-msgstr ""
+msgstr "Extern webbplats"
 
 #: catalog/templates/_sidebar_edit.html:81
 msgid "Fetch films and TV shows for this person from this external source"
-msgstr ""
+msgstr "Hämta filmer och tv-serier för personen från den här externa källan"
 
 #: catalog/templates/_sidebar_edit.html:82
 msgid "Pull works"
-msgstr ""
+msgstr "Hämta verk"
 
 #: catalog/templates/_sidebar_edit.html:88
 msgid "Existing metadata might get overwritten, sure to proceed?"
-msgstr ""
+msgstr "Befintliga metadata kan skrivas över. Vill du fortsätta?"
 
 #: catalog/templates/_sidebar_edit.html:92
 msgid "Fetch again"
-msgstr ""
+msgstr "Hämta igen"
 
 #: catalog/templates/_sidebar_edit.html:100
 msgid "Remove link to site"
-msgstr ""
+msgstr "Ta bort länken till webbplatsen"
 
 #: catalog/templates/_sidebar_edit.html:108
 msgid "Choose cover"
-msgstr ""
+msgstr "Välj omslag"
 
 #: catalog/templates/_sidebar_edit.html:117
 #: catalog/templates/_sidebar_edit.html:118
 #: catalog/templates/_sidebar_edit.html:120
 msgid "Current cover"
-msgstr ""
+msgstr "Nuvarande omslag"
 
 #: catalog/templates/_sidebar_edit.html:137
 msgid "Select an image to use as the cover of this item."
-msgstr ""
+msgstr "Välj en bild som omslag för objektet."
 
 #: catalog/templates/_sidebar_edit.html:138
 #: catalog/templates/catalog_edit.html:40
@@ -1559,7 +1559,7 @@ msgstr "Spara"
 
 #: catalog/templates/_sidebar_edit.html:145
 msgid "Edit sub-items"
-msgstr ""
+msgstr "Redigera underordnade objekt"
 
 #: catalog/templates/_sidebar_edit.html:158
 #: catalog/templates/catalog_edit.html:14
@@ -1569,62 +1569,62 @@ msgstr "Skapa"
 
 #: catalog/templates/_sidebar_edit.html:164
 msgid "Fetch all episodes"
-msgstr ""
+msgstr "Hämta alla avsnitt"
 
 #: catalog/templates/_sidebar_edit.html:169
 msgid "Fetch all"
-msgstr ""
+msgstr "Hämta alla"
 
 #: catalog/templates/_sidebar_edit.html:170
 msgid "Due to differences in how Douban, IMDB, and TMDB handle season data, a small number of TV shows and animations may not return correct results. Please manually verify and clean up after updating."
-msgstr ""
+msgstr "Douban, IMDb och TMDB hanterar säsongsdata olika. För ett litet antal tv-serier och animationer kan resultatet därför bli fel. Kontrollera och rätta det manuellt efter uppdateringen."
 
 #: catalog/templates/_sidebar_edit.html:171
 msgid "Up to 250 episodes will be fetched for a season."
-msgstr ""
+msgstr "Högst 250 avsnitt hämtas för en säsong."
 
 #: catalog/templates/_sidebar_edit.html:174
 msgid "To fetch all episodes, season numbers and IMDB information are required. If filling this out is inconvenient, you can also manually create sub-entries."
-msgstr ""
+msgstr "För att hämta alla avsnitt behövs säsongsnummer och IMDb-uppgifter. Du kan också skapa underordnade poster manuellt om det är enklare."
 
 #: catalog/templates/_sidebar_edit.html:180
 #: catalog/templates/_sidebar_edit.html:191
 #: catalog/templates/_sidebar_edit.html:208
 msgid "Switch category"
-msgstr ""
+msgstr "Byt kategori"
 
 #: catalog/templates/_sidebar_edit.html:185 catalog/views/edit.py:379
 msgid "TV show"
-msgstr ""
+msgstr "Tv-program"
 
 #: catalog/templates/_sidebar_edit.html:221
 msgid "Link to parent item"
-msgstr ""
+msgstr "Länka till överordnat objekt"
 
 #: catalog/templates/_sidebar_edit.html:230
 msgid "Update link"
-msgstr ""
+msgstr "Uppdatera länk"
 
 #: catalog/templates/_sidebar_edit.html:236
 msgid "Cleanup seasons"
-msgstr ""
+msgstr "Rensa säsonger"
 
 #: catalog/templates/_sidebar_edit.html:242
 msgid "Remove seasons not marked"
-msgstr ""
+msgstr "Ta bort omarkerade säsonger"
 
 #: catalog/templates/_sidebar_edit.html:248
 msgid "Merge"
-msgstr ""
+msgstr "Slå samman"
 
 #: catalog/templates/_sidebar_edit.html:254
 msgid "URL of target item, or empty if undo merge"
-msgstr ""
+msgstr "Målobjektets adress, eller tomt för att ångra sammanslagningen"
 
 #: catalog/templates/_sidebar_edit.html:260
 #: catalog/templates/_sidebar_edit.html:350
 msgid "Merge to another item"
-msgstr ""
+msgstr "Slå samman med ett annat objekt"
 
 #: catalog/templates/_sidebar_edit.html:265
 #: catalog/templates/_sidebar_edit.html:269
@@ -1640,181 +1640,181 @@ msgstr "Ta bort"
 #: catalog/templates/_sidebar_edit.html:275
 #: catalog/templates/_sidebar_edit.html:279
 msgid "Undo delete"
-msgstr ""
+msgstr "Ångra borttagning"
 
 #: catalog/templates/_sidebar_edit.html:280
 msgid "Links to external sites and parent item were removed on delete and will not be restored."
-msgstr ""
+msgstr "Länkar till externa webbplatser och det överordnade objektet togs bort och återställs inte."
 
 #: catalog/templates/_sidebar_edit.html:290
 msgid "This edition belongs to the following work"
-msgstr ""
+msgstr "Den här utgåvan tillhör följande verk"
 
 #: catalog/templates/_sidebar_edit.html:300
 msgid "Unlink from work"
-msgstr ""
+msgstr "Ta bort kopplingen till verket"
 
 #: catalog/templates/_sidebar_edit.html:306
 msgid "Link"
-msgstr ""
+msgstr "Länka"
 
 #: catalog/templates/_sidebar_edit.html:317
 msgid "Link to another edition from same work"
-msgstr ""
+msgstr "Länka till en annan utgåva av samma verk"
 
 #: catalog/templates/_sidebar_edit.html:326
 msgid "Restriction"
-msgstr ""
+msgstr "Begränsning"
 
 #: catalog/templates/_sidebar_edit.html:339
 #: journal/templates/collection_update_item_note.html:4
 msgid "Update"
-msgstr ""
+msgstr "Uppdatera"
 
 #: catalog/templates/_sidebar_edit.html:344
 msgid "Suggest edits"
-msgstr ""
+msgstr "Föreslå ändringar"
 
 #: catalog/templates/_sidebar_edit.html:349
 msgid "Proposed action"
-msgstr ""
+msgstr "Föreslagen åtgärd"
 
 #: catalog/templates/_sidebar_edit.html:351
 msgid "Link to another item"
-msgstr ""
+msgstr "Länka till ett annat objekt"
 
 #: catalog/templates/_sidebar_edit.html:352
 msgid "Change item category"
-msgstr ""
+msgstr "Ändra objektets kategori"
 
 #: catalog/templates/_sidebar_edit.html:353
 msgid "Change item metadata"
-msgstr ""
+msgstr "Ändra objektets metadata"
 
 #: catalog/templates/_sidebar_edit.html:354
 msgid "Remove item"
-msgstr ""
+msgstr "Ta bort objekt"
 
 #: catalog/templates/_sidebar_edit.html:355
 msgid "other"
-msgstr ""
+msgstr "annat"
 
 #: catalog/templates/_sidebar_edit.html:359
 msgid "To suggest merging or association, please include the URL of the target item"
-msgstr ""
+msgstr "Ange målobjektets adress om du föreslår en sammanslagning eller koppling"
 
 #: catalog/templates/_sidebar_edit.html:360
 #: catalog/templates/catalog_verify.html:116
 #: social/templates/post_question.html:23 users/templates/users/verify.html:42
 msgid "Submit"
-msgstr ""
+msgstr "Skicka"
 
 #: catalog/templates/_sidebar_edit.html:361
 msgid "As a user of this community, you may edit some metadata of items on this site. If you are unsure whether your edits are appropriate or are unable to make a certain change, you can make suggestions here. Moderators will consider each suggestion, although there is no guarantee that they will always be fully adopted; suggestions may also be viewed or discussed by other community users. If you have suggestions that are not related to a specific item, please contact us. Thank you for your support and contribution."
-msgstr ""
+msgstr "Som användare i den här gemenskapen kan du redigera vissa metadata för objekt på webbplatsen. Om du är osäker på om ändringarna är lämpliga eller inte kan göra en viss ändring kan du lämna förslag här. Moderatorerna bedömer varje förslag, men det finns ingen garanti för att det alltid antas i sin helhet. Andra användare kan också se och diskutera förslagen. Kontakta oss om du har förslag som inte gäller ett visst objekt. Tack för ditt stöd och ditt bidrag."
 
 #: catalog/templates/_sidebar_search.html:5
 #: journal/templates/_sidebar_search_journal.html:4
 msgid "Search filters"
-msgstr ""
+msgstr "Sökfilter"
 
 #: catalog/templates/_sidebar_search.html:7
 #: journal/templates/_sidebar_search_journal.html:18
 msgid "Filter by one of these categories"
-msgstr ""
+msgstr "Filtrera efter en av de här kategorierna"
 
 #: catalog/templates/_sidebar_search.html:10
 msgid "Filter by public tag"
-msgstr ""
+msgstr "Filtrera efter offentlig tagg"
 
 #: catalog/templates/_sidebar_search.html:13
 msgid "Filter by people (director, author, actor)"
-msgstr ""
+msgstr "Filtrera efter personer (regissör, författare, skådespelare)"
 
 #: catalog/templates/_sidebar_search.html:16
 msgid "Filter by company (publisher, troupe)"
-msgstr ""
+msgstr "Filtrera efter företag (förlag, ensemble)"
 
 #: catalog/templates/_sidebar_search.html:19
 msgid "Filter by specific year"
-msgstr ""
+msgstr "Filtrera efter ett visst år"
 
 #: catalog/templates/_sidebar_search.html:22
 msgid "Filter by year range"
-msgstr ""
+msgstr "Filtrera efter årsintervall"
 
 #: catalog/templates/_sidebar_search.html:27
 msgid "Not the result you are looking for?"
-msgstr ""
+msgstr "Är det här fel resultat?"
 
 #: catalog/templates/_sidebar_search.html:35
 msgid "Or you may create items manually"
-msgstr ""
+msgstr "Du kan också skapa objekt manuellt"
 
 #: catalog/templates/_sidebar_search.html:38
 msgid "Add books"
-msgstr ""
+msgstr "Lägg till böcker"
 
 #: catalog/templates/_sidebar_search.html:41
 msgid "Add movies"
-msgstr ""
+msgstr "Lägg till filmer"
 
 #: catalog/templates/_sidebar_search.html:44
 msgid "Add TV series"
-msgstr ""
+msgstr "Lägg till tv-serier"
 
 #: catalog/templates/_sidebar_search.html:47
 msgid "Add podcasts"
-msgstr ""
+msgstr "Lägg till poddar"
 
 #: catalog/templates/_sidebar_search.html:50
 msgid "Add albums"
-msgstr ""
+msgstr "Lägg till album"
 
 #: catalog/templates/_sidebar_search.html:53
 msgid "Add games"
-msgstr ""
+msgstr "Lägg till spel"
 
 #: catalog/templates/_sidebar_search.html:56
 msgid "Add performance or theater pieces"
-msgstr ""
+msgstr "Lägg till scenframförande eller teaterverk"
 
 #: catalog/templates/_sidebar_search.html:59
 msgid "Add a person or organization"
-msgstr ""
+msgstr "Lägg till en person eller organisation"
 
 #: catalog/templates/_verify_status.html:9
 msgid "Verification in progress, this may take a moment."
-msgstr ""
+msgstr "Verifiering pågår. Det kan ta en stund."
 
 #: catalog/templates/_verify_status.html:14
 msgid "You are a verified creator of this item."
-msgstr ""
+msgstr "Du är en verifierad skapare av det här objektet."
 
 #: catalog/templates/_verify_status.html:16
 msgid "Matched"
-msgstr ""
+msgstr "Matchade"
 
 #: catalog/templates/_verify_status.html:21
 msgid "Sure to remove your creator verification? Anyone will be able to edit this item again."
-msgstr ""
+msgstr "Vill du verkligen ta bort din skaparverifiering? Då kan alla redigera objektet igen."
 
 #: catalog/templates/_verify_status.html:26
 msgid "Remove my verification"
-msgstr ""
+msgstr "Ta bort min verifiering"
 
 #: catalog/templates/_verify_status.html:31 users/views/account.py:333
 msgid "Verification failed"
-msgstr ""
+msgstr "Verifieringen misslyckades"
 
 #: catalog/templates/_verify_status.html:39
 #: catalog/templates/_verify_status.html:53
 msgid "I have updated my feed's description or website as described above."
-msgstr ""
+msgstr "Jag har uppdaterat mitt flödes beskrivning eller webbplats enligt anvisningarna ovan."
 
 #: catalog/templates/_verify_status.html:43
 msgid "Try again"
-msgstr ""
+msgstr "Försök igen"
 
 #: catalog/templates/_verify_status.html:57
 msgid "Start verification"
