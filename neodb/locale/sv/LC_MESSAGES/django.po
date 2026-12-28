@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-03 13:46-0400\n"
-"PO-Revision-Date: 2026-12-28 13:57+0000\n"
+"PO-Revision-Date: 2026-12-28 13:58+0000\n"
 "Last-Translator: Daniel Nylander <yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/neodb/neodb/sv/>\n"
 "Language: sv\n"
@@ -2380,20 +2380,20 @@ msgstr "Sökningen är tillfälligt otillgänglig. Försök igen senare."
 
 #: catalog/templates/search_results_people.html:31
 msgid "No people matching your search query."
-msgstr ""
+msgstr "Inga personer matchar din sökning."
 
 #: catalog/templates/tvseason.html:16 catalog/templates/tvshow.html:22
 msgid "All seasons"
-msgstr ""
+msgstr "Alla säsonger"
 
 #: catalog/templates/user_verified_works.html:11
 #: catalog/templates/user_verified_works.html:18
 msgid "Verified works"
-msgstr ""
+msgstr "Verifierade verk"
 
 #: catalog/templates/work.html:17
 msgid "Editions"
-msgstr ""
+msgstr "Utgåvor"
 
 #: catalog/views/edit.py:289 catalog/views/edit.py:292
 #: catalog/views/edit.py:436 catalog/views/edit.py:439
@@ -2407,24 +2407,24 @@ msgstr ""
 #: journal/views/review.py:154 journal/views/review.py:158
 #: users/views/actions.py:178
 msgid "Invalid parameter"
-msgstr ""
+msgstr "Ogiltig parameter"
 
 #: catalog/views/edit.py:309
 msgid "Item in use."
-msgstr ""
+msgstr "Objektet används."
 
 #: catalog/views/edit.py:311
 msgid "Item cannot be deleted."
-msgstr ""
+msgstr "Objektet kan inte tas bort."
 
 #: catalog/views/edit.py:315 catalog/views/edit.py:511
 msgid "Are you sure to delete?"
-msgstr ""
+msgstr "Vill du verkligen ta bort det?"
 
 #: catalog/views/edit.py:319 catalog/views/edit.py:514
 #: catalog/views/edit.py:613
 msgid "This operation cannot be undone."
-msgstr ""
+msgstr "Det här går inte att ångra."
 
 #: catalog/views/edit.py:340 catalog/views/edit.py:433
 #: catalog/views/edit.py:599 catalog/views/edit.py:701
@@ -2444,151 +2444,151 @@ msgstr ""
 #: journal/views/review.py:64 journal/views/review.py:81
 #: journal/views/review.py:106
 msgid "Insufficient permission"
-msgstr ""
+msgstr "Otillräcklig behörighet"
 
 #: catalog/views/edit.py:342
 msgid "Item is not deleted"
-msgstr ""
+msgstr "Objektet har inte tagits bort"
 
 #: catalog/views/edit.py:385
 msgid "Switching may remove some metadata."
-msgstr ""
+msgstr "Bytet kan ta bort vissa metadata."
 
 #: catalog/views/edit.py:391
 msgid "The following seasons will be detached from this show"
-msgstr ""
+msgstr "Följande säsonger kopplas bort från serien"
 
 #: catalog/views/edit.py:396
 msgid "Links to IMDB and TMDB will be removed."
-msgstr ""
+msgstr "Länkar till IMDb och TMDB tas bort."
 
 #: catalog/views/edit.py:399
 msgid "Are you sure to switch category?"
-msgstr ""
+msgstr "Vill du verkligen byta kategori?"
 
 #: catalog/views/edit.py:447
 msgid "Are you sure to remove the link to this site?"
-msgstr ""
+msgstr "Vill du verkligen ta bort länken till den här webbplatsen?"
 
 #: catalog/views/edit.py:453
 msgid "You may not be able to undo this operation."
-msgstr ""
+msgstr "Det kanske inte går att ångra detta."
 
 #: catalog/views/edit.py:479
 msgid "Current parent item"
-msgstr ""
+msgstr "Nuvarande överordnat objekt"
 
 #: catalog/views/edit.py:483
 msgid "The link to the parent item will be removed."
-msgstr ""
+msgstr "Länken till det överordnade objektet tas bort."
 
 #: catalog/views/edit.py:486 catalog/views/edit.py:676
 msgid "Are you sure to link?"
-msgstr ""
+msgstr "Vill du verkligen länka?"
 
 #: catalog/views/edit.py:517
 msgid "The following seasons will be deleted"
-msgstr ""
+msgstr "Följande säsonger tas bort"
 
 #: catalog/views/edit.py:521
 msgid "The following seasons will be kept"
-msgstr ""
+msgstr "Följande säsonger behålls"
 
 #: catalog/views/edit.py:546
 msgid "TV season with IMDB id and season number required."
-msgstr ""
+msgstr "Tv-säsong med IMDb-id och säsongsnummer krävs."
 
 #: catalog/views/edit.py:552
 msgid "Updating episodes"
-msgstr ""
+msgstr "Uppdaterar avsnitt"
 
 #: catalog/views/edit.py:577
 msgid "This person has no supported source to fetch works from."
-msgstr ""
+msgstr "Det finns ingen källa som stöds för att hämta personens verk."
 
 #: catalog/views/edit.py:584
 msgid "Already pulling works for this person, try again later."
-msgstr ""
+msgstr "Verk för den här personen hämtas redan. Försök igen senare."
 
 #: catalog/views/edit.py:588
 msgid "Pulling works in background."
-msgstr ""
+msgstr "Hämtar verk i bakgrunden."
 
 #: catalog/views/edit.py:605
 msgid "Are you sure to merge?"
-msgstr ""
+msgstr "Vill du verkligen slå samman?"
 
 #: catalog/views/edit.py:607
 msgid "Are you sure to cancel merge?"
-msgstr ""
+msgstr "Vill du verkligen avbryta sammanslagningen?"
 
 #: catalog/views/edit.py:618
 msgid "Cannot be merged to an item already deleted or merged"
-msgstr ""
+msgstr "Det går inte att slå samman med ett objekt som redan tagits bort eller slagits samman"
 
 #: catalog/views/edit.py:623
 msgid "Cannot merge items in different categories"
-msgstr ""
+msgstr "Det går inte att slå samman objekt i olika kategorier"
 
 #: catalog/views/edit.py:627
 msgid "Cannot merge an item to itself"
-msgstr ""
+msgstr "Det går inte att slå samman ett objekt med sig självt"
 
 #: catalog/views/edit.py:668
 msgid "Cannot be linked to an item already deleted or merged"
-msgstr ""
+msgstr "Det går inte att länka till ett objekt som redan tagits bort eller slagits samman"
 
 #: catalog/views/edit.py:672
 msgid "Cannot link items other than editions"
-msgstr ""
+msgstr "Bara utgåvor kan länkas på det här sättet"
 
 #: catalog/views/edit.py:706
 msgid "Are you sure to unlink?"
-msgstr ""
+msgstr "Vill du verkligen ta bort kopplingen?"
 
 #: catalog/views/edit.py:711
 msgid "This edition will be unlinked from the following work"
-msgstr ""
+msgstr "Kopplingen mellan utgåvan och följande verk tas bort"
 
 #: catalog/views/recommendation.py:58
 msgid "Hidden recommendations"
-msgstr ""
+msgstr "Dolda rekommendationer"
 
 #: catalog/views/recommendation.py:59
 msgid "These items are not recommended to you. Restore one to let it come back."
-msgstr ""
+msgstr "De här objekten rekommenderas inte för dig. Återställ ett objekt för att få tillbaka det."
 
 #: catalog/views/search.py:113 catalog/views/search.py:205
 msgid "the internet"
-msgstr ""
+msgstr "internet"
 
 #: catalog/views/search.py:445 catalog/views/search.py:454
 msgid "Invalid URL"
-msgstr ""
+msgstr "Ogiltig webbadress"
 
 #: catalog/views/search.py:457
 msgid "Unsupported URL"
-msgstr ""
+msgstr "Webbadressen stöds inte"
 
 #: catalog/views/verify.py:42
 msgid "Creator verification is only available for podcasts for now."
-msgstr ""
+msgstr "Verifiering av skapare är än så länge bara tillgänglig för poddar."
 
 #: catalog/views/verify.py:110
 msgid "No feed url available for this item."
-msgstr ""
+msgstr "Ingen adress till flödet finns för objektet."
 
 #: catalog/views/verify.py:121
 msgid "You are already a verified creator."
-msgstr ""
+msgstr "Du är redan en verifierad skapare."
 
 #: catalog/views/verify.py:131
 msgid "Verification is already in progress."
-msgstr ""
+msgstr "Verifiering pågår redan."
 
 #: catalog/views/verify.py:139
 msgid "Please wait a moment before trying again."
-msgstr ""
+msgstr "Vänta en stund innan du försöker igen."
 
 #: catalog/views/verify.py:164 common/utils.py:217 common/utils.py:258
 #: journal/views/article.py:193 journal/views/review.py:182
@@ -2598,11 +2598,11 @@ msgstr "Användaren hittades inte"
 
 #: catalog/views/verify.py:186
 msgid "Creator verified."
-msgstr ""
+msgstr "Skaparen verifierades."
 
 #: catalog/views/verify.py:217
 msgid "Creator verification removed."
-msgstr ""
+msgstr "Skaparverifieringen togs bort."
 
 #: catalog/views/view.py:104 catalog/views/view.py:129
 msgid "Item not found"
@@ -2611,104 +2611,104 @@ msgstr "Objekt hittades inte"
 #: catalog/views/view.py:108 catalog/views/view.py:137
 #: catalog/views/view.py:220
 msgid "Item no longer exists"
-msgstr ""
+msgstr "Objektet finns inte längre"
 
 #: catalog/views/view.py:217
 msgid "Invalid role"
-msgstr ""
+msgstr "Ogiltig roll"
 
 #: catalog/views/view.py:989
 msgid "Category not found"
-msgstr ""
+msgstr "Kategorin hittades inte"
 
 #: catalog/views/view.py:993
 #, python-format
 msgid "Trending in %(category)s"
-msgstr ""
+msgstr "Populärt inom %(category)s"
 
 #: catalog/views/view.py:994
 msgid "Most marked across the Fediverse recently. Refreshed every hour."
-msgstr ""
+msgstr "Flest markeringar på fediversum på sistone. Uppdateras varje timme."
 
 #: common/models/game_platform.py:30
 msgctxt "platform"
 msgid "Web"
-msgstr ""
+msgstr "Webb"
 
 #: common/models/game_platform.py:63
 msgctxt "platform"
 msgid "Arcade"
-msgstr ""
+msgstr "Arkadspel"
 
 #: common/models/game_platform.py:64
 msgctxt "platform"
 msgid "Board Game"
-msgstr ""
+msgstr "Brädspel"
 
 #: common/models/genre.py:21
 msgctxt "genre"
 msgid "Action"
-msgstr ""
+msgstr "Action"
 
 #: common/models/genre.py:22
 msgctxt "genre"
 msgid "Adventure"
-msgstr ""
+msgstr "Äventyr"
 
 #: common/models/genre.py:23
 msgctxt "genre"
 msgid "Comedy"
-msgstr ""
+msgstr "Komedi"
 
 #: common/models/genre.py:24
 msgctxt "genre"
 msgid "Drama"
-msgstr ""
+msgstr "Drama"
 
 #: common/models/genre.py:25
 msgctxt "genre"
 msgid "Fantasy"
-msgstr ""
+msgstr "Fantasy"
 
 #: common/models/genre.py:26
 msgctxt "genre"
 msgid "Horror"
-msgstr ""
+msgstr "Skräck"
 
 #: common/models/genre.py:27
 msgctxt "genre"
 msgid "Mystery"
-msgstr ""
+msgstr "Mysterium"
 
 #: common/models/genre.py:28
 msgctxt "genre"
 msgid "Romance"
-msgstr ""
+msgstr "Romantik"
 
 #: common/models/genre.py:29
 msgctxt "genre"
 msgid "Sci-Fi"
-msgstr ""
+msgstr "Science fiction"
 
 #: common/models/genre.py:30
 msgctxt "genre"
 msgid "Thriller"
-msgstr ""
+msgstr "Thriller"
 
 #: common/models/genre.py:31
 msgctxt "genre"
 msgid "Animation"
-msgstr ""
+msgstr "Animation"
 
 #: common/models/genre.py:32
 msgctxt "genre"
 msgid "Documentary"
-msgstr ""
+msgstr "Dokumentär"
 
 #: common/models/genre.py:33
 msgctxt "genre"
 msgid "Family"
-msgstr ""
+msgstr "Familj"
 
 #: common/models/genre.py:34
 msgctxt "genre"
@@ -2718,242 +2718,242 @@ msgstr "Historik"
 #: common/models/genre.py:35
 msgctxt "genre"
 msgid "Biographical"
-msgstr ""
+msgstr "Biografisk"
 
 #: common/models/genre.py:36
 msgctxt "genre"
 msgid "War"
-msgstr ""
+msgstr "Krig"
 
 #: common/models/genre.py:37
 msgctxt "genre"
 msgid "Western"
-msgstr ""
+msgstr "Västern"
 
 #: common/models/genre.py:38
 msgctxt "genre"
 msgid "Crime"
-msgstr ""
+msgstr "Kriminalberättelse"
 
 #: common/models/genre.py:39
 msgctxt "genre"
 msgid "Sports"
-msgstr ""
+msgstr "Sport"
 
 #: common/models/genre.py:40
 msgctxt "genre"
 msgid "Music"
-msgstr ""
+msgstr "Musik"
 
 #: common/models/genre.py:42
 msgctxt "genre"
 msgid "Film Noir"
-msgstr ""
+msgstr "Film noir"
 
 #: common/models/genre.py:43
 msgctxt "genre"
 msgid "Musical"
-msgstr ""
+msgstr "Musikal"
 
 #: common/models/genre.py:44
 msgctxt "genre"
 msgid "Reality"
-msgstr ""
+msgstr "Reality"
 
 #: common/models/genre.py:45
 msgctxt "genre"
 msgid "Talk Show"
-msgstr ""
+msgstr "Pratshow"
 
 #: common/models/genre.py:46
 msgctxt "genre"
 msgid "News"
-msgstr ""
+msgstr "Nyheter"
 
 #: common/models/genre.py:47
 msgctxt "genre"
 msgid "Game Show"
-msgstr ""
+msgstr "Tävlingsprogram"
 
 #: common/models/genre.py:48
 msgctxt "genre"
 msgid "Martial Arts"
-msgstr ""
+msgstr "Kampsport"
 
 #: common/models/genre.py:49
 msgctxt "genre"
 msgid "Period Drama"
-msgstr ""
+msgstr "Historiskt drama"
 
 #: common/models/genre.py:50
 msgctxt "genre"
 msgid "Superhero"
-msgstr ""
+msgstr "Superhjälte"
 
 #: common/models/genre.py:51
 msgctxt "genre"
 msgid "Disaster"
-msgstr ""
+msgstr "Katastrof"
 
 #: common/models/genre.py:52
 msgctxt "genre"
 msgid "Erotic"
-msgstr ""
+msgstr "Erotik"
 
 #: common/models/genre.py:53
 msgctxt "genre"
 msgid "Short Film"
-msgstr ""
+msgstr "Kortfilm"
 
 #: common/models/genre.py:54
 msgctxt "genre"
 msgid "LGBTQ"
-msgstr ""
+msgstr "Hbtq"
 
 #: common/models/genre.py:55
 msgctxt "genre"
 msgid "TV Movie"
-msgstr ""
+msgstr "Tv-film"
 
 #: common/models/genre.py:57
 msgctxt "genre"
 msgid "Rock"
-msgstr ""
+msgstr "Rock"
 
 #: common/models/genre.py:58
 msgctxt "genre"
 msgid "Pop"
-msgstr ""
+msgstr "Pop"
 
 #: common/models/genre.py:59
 msgctxt "genre"
 msgid "Hip Hop"
-msgstr ""
+msgstr "Hiphop"
 
 #: common/models/genre.py:60
 msgctxt "genre"
 msgid "Electronic"
-msgstr ""
+msgstr "Elektronisk musik"
 
 #: common/models/genre.py:61
 msgctxt "genre"
 msgid "Jazz"
-msgstr ""
+msgstr "Jazz"
 
 #: common/models/genre.py:62
 msgctxt "genre"
 msgid "Classical"
-msgstr ""
+msgstr "Klassisk musik"
 
 #: common/models/genre.py:63
 msgctxt "genre"
 msgid "Blues"
-msgstr ""
+msgstr "Blues"
 
 #: common/models/genre.py:64
 msgctxt "genre"
 msgid "Country"
-msgstr ""
+msgstr "Country"
 
 #: common/models/genre.py:65
 msgctxt "genre"
 msgid "Folk"
-msgstr ""
+msgstr "Folkmusik"
 
 #: common/models/genre.py:66
 msgctxt "genre"
 msgid "R&B"
-msgstr ""
+msgstr "R&B"
 
 #: common/models/genre.py:67
 msgctxt "genre"
 msgid "Metal"
-msgstr ""
+msgstr "Metal"
 
 #: common/models/genre.py:68
 msgctxt "genre"
 msgid "Punk"
-msgstr ""
+msgstr "Punk"
 
 #: common/models/genre.py:69
 msgctxt "genre"
 msgid "Soul"
-msgstr ""
+msgstr "Soul"
 
 #: common/models/genre.py:70
 msgctxt "genre"
 msgid "Reggae"
-msgstr ""
+msgstr "Reggae"
 
 #: common/models/genre.py:71
 msgctxt "genre"
 msgid "Latin"
-msgstr ""
+msgstr "Latino"
 
 #: common/models/genre.py:72
 msgctxt "genre"
 msgid "World Music"
-msgstr ""
+msgstr "Världsmusik"
 
 #: common/models/genre.py:73
 msgctxt "genre"
 msgid "Ambient"
-msgstr ""
+msgstr "Ambient"
 
 #: common/models/genre.py:74
 msgctxt "genre"
 msgid "New Age"
-msgstr ""
+msgstr "New age"
 
 #: common/models/genre.py:75
 msgctxt "genre"
 msgid "Indie"
-msgstr ""
+msgstr "Indie"
 
 #: common/models/genre.py:76
 msgctxt "genre"
 msgid "Alternative"
-msgstr ""
+msgstr "Alternativ musik"
 
 #: common/models/genre.py:77
 msgctxt "genre"
 msgid "Dance"
-msgstr ""
+msgstr "Dansmusik"
 
 #: common/models/genre.py:78
 msgctxt "genre"
 msgid "Funk"
-msgstr ""
+msgstr "Funk"
 
 #: common/models/genre.py:79
 msgctxt "genre"
 msgid "Gospel"
-msgstr ""
+msgstr "Gospel"
 
 #: common/models/genre.py:80
 msgctxt "genre"
 msgid "Soundtrack"
-msgstr ""
+msgstr "Filmmusik"
 
 #: common/models/genre.py:81
 msgctxt "genre"
 msgid "K-Pop"
-msgstr ""
+msgstr "K-pop"
 
 #: common/models/genre.py:82
 msgctxt "genre"
 msgid "Easy Listening"
-msgstr ""
+msgstr "Easy listening"
 
 #: common/models/genre.py:84
 msgctxt "genre"
 msgid "RPG"
-msgstr ""
+msgstr "Rollspel"
 
 #: common/models/genre.py:85
 msgctxt "genre"
 msgid "Strategy"
-msgstr ""
+msgstr "Strategi"
 
 #: common/models/genre.py:86
 msgctxt "genre"
