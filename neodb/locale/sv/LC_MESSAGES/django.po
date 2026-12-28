@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-03 13:46-0400\n"
-"PO-Revision-Date: 2026-12-28 14:11+0000\n"
+"PO-Revision-Date: 2026-12-28 14:13+0000\n"
 "Last-Translator: Daniel Nylander <yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/neodb/neodb/sv/>\n"
 "Language: sv\n"
@@ -8249,267 +8249,267 @@ msgstr "Spara synkroniseringsinställningar"
 
 #: users/templates/users/account.html:296
 msgid "New follow, mute and blocks in the associated identity may be automatically imported; removal has to be done manually."
-msgstr ""
+msgstr "Nya följningar, tystningar och blockeringar från den kopplade identiteten kan importeras automatiskt. Borttagningar måste göras manuellt."
 
 #: users/templates/users/account.html:303
 msgid "Click button below to start sync now."
-msgstr ""
+msgstr "Klicka på knappen nedan för att synkronisera nu."
 
 #: users/templates/users/account.html:304
 msgid "Sync now"
-msgstr ""
+msgstr "Synkronisera nu"
 
 #: users/templates/users/account.html:316
 msgid "Users you are following"
-msgstr ""
+msgstr "Användare du följer"
 
 #: users/templates/users/account.html:325
 msgid "Users who follow you"
-msgstr ""
+msgstr "Användare som följer dig"
 
 #: users/templates/users/account.html:334
 msgid "Users who request to follow you"
-msgstr ""
+msgstr "Användare som vill följa dig"
 
 #: users/templates/users/account.html:343
 msgid "Users you are muting"
-msgstr ""
+msgstr "Användare du tystar"
 
 #: users/templates/users/account.html:352
 msgid "Users you are blocking"
-msgstr ""
+msgstr "Användare du blockerar"
 
 #: users/templates/users/account.html:361
 #: users/templates/users/account.html:370
 msgid "Log out everywhere"
-msgstr ""
+msgstr "Logga ut överallt"
 
 #: users/templates/users/account.html:364
 msgid "This will log you out of all browsers and devices (including the current one), and revoke all API tokens. Continue?"
-msgstr ""
+msgstr "Det här loggar ut dig från alla webbläsare och enheter, inklusive den här, och återkallar alla API-token. Vill du fortsätta?"
 
 #: users/templates/users/account.html:367
 msgid "If you notice any suspicious activity or have logged in on a shared computer, you can log out of all sessions and revoke all API tokens."
-msgstr ""
+msgstr "Om du märker misstänkt aktivitet eller har loggat in på en delad dator kan du avsluta alla sessioner och återkalla alla API-token."
 
 #: users/templates/users/account.html:377
 msgid "Authorized apps"
-msgstr ""
+msgstr "Auktoriserade appar"
 
 #: users/templates/users/account.html:382
 msgid "Application"
-msgstr ""
+msgstr "App"
 
 #: users/templates/users/account.html:383
 msgid "Scopes"
-msgstr ""
+msgstr "Behörigheter"
 
 #: users/templates/users/account.html:385
 msgid "Webhook"
-msgstr ""
+msgstr "Webhook"
 
 #: users/templates/users/account.html:399
 msgid "Disabled"
-msgstr ""
+msgstr "Inaktiverad"
 
 #: users/templates/users/account.html:401
 msgid "Active"
-msgstr ""
+msgstr "Aktiv"
 
 #: users/templates/users/account.html:409
 msgid "Revoke access for this application?"
-msgstr ""
+msgstr "Återkalla appens åtkomst?"
 
 #: users/templates/users/account.html:412
 msgid "Revoke"
-msgstr ""
+msgstr "Återkalla"
 
 #: users/templates/users/account.html:420
 msgid "No authorized applications."
-msgstr ""
+msgstr "Inga auktoriserade appar."
 
 #: users/templates/users/account.html:423
 #: users/templates/users/authorized_app_create.html:9
 #: users/templates/users/authorized_app_create.html:19
 msgid "Create personal token"
-msgstr ""
+msgstr "Skapa personlig token"
 
 #: users/templates/users/account.html:429
 msgid "Import/export social graph"
-msgstr ""
+msgstr "Importera/exportera sociala kontakter"
 
 #: users/templates/users/account.html:430
 msgid "Upload a CSV file exported from Mastodon or compatible services."
-msgstr ""
+msgstr "Ladda upp en CSV-fil som exporterats från Mastodon eller kompatibla tjänster."
 
 #: users/templates/users/account.html:436
 msgid "Import type"
-msgstr ""
+msgstr "Importtyp"
 
 #: users/templates/users/account.html:438
 msgid "Following list"
-msgstr ""
+msgstr "Lista över följda"
 
 #: users/templates/users/account.html:439
 msgid "Block list"
-msgstr ""
+msgstr "Blocklista"
 
 #: users/templates/users/account.html:440
 msgid "Mute list"
-msgstr ""
+msgstr "Lista över tystade"
 
 #: users/templates/users/account.html:444
 msgid "CSV file"
-msgstr ""
+msgstr "CSV-fil"
 
 #: users/templates/users/account.html:458
 #: users/templates/users/account.html:467
 #: users/templates/users/account.html:476
 #: users/templates/users/account.html:485
 msgid "Download CSV"
-msgstr ""
+msgstr "Hämta CSV"
 
 #: users/templates/users/account.html:472
 msgid "Blocks"
-msgstr ""
+msgstr "Blockeringar"
 
 #: users/templates/users/account.html:481
 msgid "Mutes"
-msgstr ""
+msgstr "Tystningar"
 
 #: users/templates/users/account.html:495
 msgid "Migrate Account"
-msgstr ""
+msgstr "Flytta konto"
 
 #: users/templates/users/account.html:499
 msgid "Linking an email to your account is highly recommended before migrating from another Fediverse instance."
-msgstr ""
+msgstr "Vi rekommenderar starkt att du länkar en e-postadress till kontot innan du flyttar från en annan instans i fediversum."
 
 #: users/templates/users/account.html:502
 msgid "Migrate another account here"
-msgstr ""
+msgstr "Flytta hit ett annat konto"
 
 #: users/templates/users/account.html:505
 msgid "Migrate to another account"
-msgstr ""
+msgstr "Flytta till ett annat konto"
 
 #: users/templates/users/account.html:512
 msgid "Delete Account"
-msgstr ""
+msgstr "Ta bort konto"
 
 #: users/templates/users/account.html:515
 msgid "Once deleted, account data cannot be recovered. Sure to proceed?"
-msgstr ""
+msgstr "När kontot har tagits bort kan uppgifterna inte återställas. Vill du fortsätta?"
 
 #: users/templates/users/account.html:518
 msgid "Enter your full handle, e.g. <code>username@instance.social</code>, <code>email@domain.com</code> or <code>username.bsky.social</code>, to confirm deletion."
-msgstr ""
+msgstr "Ange din fullständiga identitet, t.ex. <code>username@instance.social</code>, <code>email@domain.com</code> eller <code>username.bsky.social</code>, för att bekräfta borttagningen."
 
 #: users/templates/users/account.html:528
 msgid "Once deleted, account data cannot be recovered."
-msgstr ""
+msgstr "När kontot har tagits bort kan uppgifterna inte återställas."
 
 #: users/templates/users/account.html:531 users/views/account.py:548
 msgid "Task in progress, can't delete now."
-msgstr ""
+msgstr "En uppgift pågår. Det går inte att ta bort kontot nu."
 
 #: users/templates/users/account.html:535
 msgid "Permanently delete"
-msgstr ""
+msgstr "Ta bort permanent"
 
 #: users/templates/users/account.html:576
 msgid "Delete this passkey?"
-msgstr ""
+msgstr "Ta bort den här inloggningsnyckeln?"
 
 #: users/templates/users/account.html:596
 msgid "Rename passkey:"
-msgstr ""
+msgstr "Byt namn på inloggningsnyckeln:"
 
 #: users/templates/users/authorized_app_create.html:30
 msgid "Identifies this app in your app list"
-msgstr ""
+msgstr "Identifierar appen i din applista"
 
 #: users/templates/users/authorized_app_create.html:33
 msgid "Access level"
-msgstr ""
+msgstr "Åtkomstnivå"
 
 #: users/templates/users/authorized_app_create.html:36
 msgid "Read-only access"
-msgstr ""
+msgstr "Skrivskyddad åtkomst"
 
 #: users/templates/users/authorized_app_create.html:40
 msgid "Full access"
-msgstr ""
+msgstr "Full åtkomst"
 
 #: users/templates/users/authorized_app_create.html:49
 #: users/templates/users/authorized_app_created.html:39
 msgid "Back to Account"
-msgstr ""
+msgstr "Tillbaka till konto"
 
 #: users/templates/users/authorized_app_created.html:9
 #: users/templates/users/authorized_app_created.html:19
 msgid "Token created"
-msgstr ""
+msgstr "Token skapad"
 
 #: users/templates/users/authorized_app_created.html:22
 msgid "Your new personal access token has been created. Copy it now -- you will not be able to see it again."
-msgstr ""
+msgstr "Din nya personliga åtkomsttoken har skapats. Kopiera den nu. Den visas inte igen."
 
 #: users/templates/users/authorized_app_created.html:25
 msgid "Token"
-msgstr ""
+msgstr "Token"
 
 #: users/templates/users/captcha.html:4
 msgid "Sort every cover to continue."
-msgstr ""
+msgstr "Sortera alla omslag för att fortsätta."
 
 #: users/templates/users/captcha.html:5
 msgid "All sorted. Select Confirm."
-msgstr ""
+msgstr "Allt är sorterat. Välj Bekräfta."
 
 #: users/templates/users/captcha.html:6
 msgid "Cover selected. Now choose a row."
-msgstr ""
+msgstr "Omslag valt. Välj nu en rad."
 
 #: users/templates/users/captcha.html:7
 msgid "Time is up. Reload to try again."
-msgstr ""
+msgstr "Tiden är ute. Ladda om för att försöka igen."
 
 #: users/templates/users/captcha.html:23
 msgid "One quick check"
-msgstr ""
+msgstr "En snabb kontroll"
 
 #: users/templates/users/captcha.html:25
 msgid "Put every cover into the row it belongs to. Drag it, or select a cover and then select a row."
-msgstr ""
+msgstr "Placera varje omslag på rätt rad. Dra det dit eller välj ett omslag och sedan en rad."
 
 #: users/templates/users/captcha.html:38 users/templates/users/captcha.html:40
 msgid "Item cover"
-msgstr ""
+msgstr "Objektomslag"
 
 #: users/templates/users/captcha.html:56
 #, python-format
 msgid "Move selected cover to %(label)s"
-msgstr ""
+msgstr "Flytta valt omslag till %(label)s"
 
 #: users/templates/users/captcha.html:74
 msgid "Confirm"
-msgstr ""
+msgstr "Bekräfta"
 
 #: users/templates/users/captcha.html:81
 #, python-format
 msgid "Show me another set (%(counter)s left)"
 msgid_plural "Show me another set (%(counter)s left)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Visa en annan uppsättning (%(counter)s kvar)"
+msgstr[1] "Visa en annan uppsättning (%(counter)s kvar)"
 
 #: users/templates/users/captcha_solved.html:27
 msgid "Nicely sorted"
-msgstr ""
+msgstr "Rätt sorterat"
 
 #: users/templates/users/captcha_solved.html:28
 msgid "That is all we needed. Let's get you a username."
-msgstr ""
+msgstr "Det var allt vi behövde. Nu väljer vi ett användarnamn."
 
 #: users/templates/users/captcha_solved.html:29
 #: users/templates/users/login.html:47
@@ -8521,56 +8521,56 @@ msgstr "Fortsätt"
 #: users/templates/users/crossposts.html:9
 #: users/templates/users/crossposts.html:39
 msgid "Failed crossposts"
-msgstr ""
+msgstr "Misslyckade korspubliceringar"
 
 #: users/templates/users/crossposts.html:19
 msgid "Secure your account with a passkey for quick sign-in."
-msgstr ""
+msgstr "Skydda kontot med en inloggningsnyckel för snabb inloggning."
 
 #: users/templates/users/crossposts.html:20
 msgid "Set up"
-msgstr ""
+msgstr "Konfigurera"
 
 #: users/templates/users/crossposts.html:40
 msgid "These posts could not be crossposted to your linked social accounts. Re-authorize the account if needed, then retry. In rare cases retrying may create a duplicate post."
-msgstr ""
+msgstr "De här inläggen kunde inte korspubliceras på dina länkade sociala konton. Auktorisera kontot på nytt vid behov och försök sedan igen. I sällsynta fall kan ett nytt försök skapa ett dubbelt inlägg."
 
 #: users/templates/users/crossposts.html:50
 msgid "No failed crossposts."
-msgstr ""
+msgstr "Inga misslyckade korspubliceringar."
 
 #: users/templates/users/data.html:11
 msgid "Data management"
-msgstr ""
+msgstr "Datahantering"
 
 #: users/templates/users/data.html:19
 msgid "Recent activity"
-msgstr ""
+msgstr "Senaste aktivitet"
 
 #: users/templates/users/data.html:39
 msgid "Import marks and reviews from Doufen / NiceDB"
-msgstr ""
+msgstr "Importera markeringar och recensioner från Doufen/NiceDB"
 
 #: users/views/data.py:278
 msgid "Import articles from WordPress"
-msgstr ""
+msgstr "Importera artiklar från WordPress"
 
 #: users/templates/users/data.html:43
 msgid "Select <code>.xlsx</code> exported from <a href=\"https://doufen.org\" target=\"_blank\" rel=\"noopener\">Doufen</a>"
-msgstr ""
+msgstr "Välj <code>.xlsx</code> som exporterats från <a href=\"https://doufen.org\" target=\"_blank\" rel=\"noopener\">Doufen</a>"
 
 #: users/templates/users/import/douban.html:11
 #, python-format
 msgid "A Douban archive exported by <a href=\"https://doubak.com\" target=\"_blank\" rel=\"noopener\">Doubak</a> is in NeoDB's own NDJSON format instead; upload it under <a href=\"%(neodb_url)s\">Import NeoDB archive</a>."
-msgstr ""
+msgstr "Ett Douban-arkiv som exporterats med <a href=\"https://doubak.com\" target=\"_blank\" rel=\"noopener\">Doubak</a> använder i stället NeoDB:s eget NDJSON-format. Ladda upp det under <a href=\"%(neodb_url)s\">Importera NeoDB-arkiv</a>."
 
 #: users/templates/users/import/douban.html:15
 msgid "Marks, ratings, tags, comments and reviews."
-msgstr ""
+msgstr "Markeringar, betyg, taggar, kommentarer och recensioner."
 
 #: users/templates/users/import/douban.html:16
 msgid "Depends on the import method below."
-msgstr ""
+msgstr "Beror på importmetoden nedan."
 
 #: users/templates/users/import/douban.html:17
 #: users/templates/users/import/goodreads.html:17
@@ -8581,179 +8581,179 @@ msgstr ""
 #: users/templates/users/import/trakt.html:16
 #: users/templates/users/import/wordpress.html:16
 msgid "Safe. Nothing is imported twice."
-msgstr ""
+msgstr "Säkert. Inget importeras två gånger."
 
 #: users/templates/users/data.html:49 users/templates/users/data.html:272
 msgid "Import method"
-msgstr ""
+msgstr "Importmetod"
 
 #: users/templates/users/data.html:52
 msgid "Merge: only update when status changes from wishlist to in-progress, or from in-progress to complete."
-msgstr ""
+msgstr "Slå samman: uppdatera bara när status ändras från önskelista till pågående eller från pågående till slutförd."
 
 #: users/templates/users/data.html:56
 msgid "Overwrite: update all imported status."
-msgstr ""
+msgstr "Skriv över: uppdatera all importerad status."
 
 #: users/templates/users/data.html:89
 msgid "Another import is in progress, starting a new import may cause issues, sure to import?"
-msgstr ""
+msgstr "En annan import pågår. En ny import kan orsaka problem. Vill du verkligen importera?"
 
 #: users/templates/users/data.html:89 users/views/data.py:1333
 msgid "Import in progress, please wait"
-msgstr ""
+msgstr "Import pågår. Vänta."
 
 #: users/templates/users/data.html:96
 msgid "Import from Goodreads"
-msgstr ""
+msgstr "Importera från Goodreads"
 
 #: users/templates/users/data.html:102
 msgid "On Goodreads, click <a href=\"https://www.goodreads.com/review/import\" target=\"_blank\" rel=\"noopener\"><b>Export Library</b></a> to download your library as a CSV file."
-msgstr ""
+msgstr "Klicka på <a href=\"https://www.goodreads.com/review/import\" target=\"_blank\" rel=\"noopener\"><b>Export Library</b></a> på Goodreads för att hämta biblioteket som en CSV-fil."
 
 #: users/templates/users/data.html:105
 msgid "Upload the downloaded <code>goodreads_library_export.csv</code> file below."
-msgstr ""
+msgstr "Ladda upp den hämtade filen <code>goodreads_library_export.csv</code> nedan."
 
 #: users/templates/users/data.html:108
 msgid "Want-to-read / currently-reading / read / did-not-finish books and their reviews will be imported."
-msgstr ""
+msgstr "Böcker du vill läsa, läser nu, har läst eller har avbrutit samt deras recensioner importeras."
 
 #: users/templates/users/import/goodreads.html:15
 msgid "Books on your own custom shelves."
-msgstr ""
+msgstr "Böcker på dina egna hyllor."
 
 #: users/templates/users/import/goodreads.html:16
 #: users/templates/users/import/hardcover.html:23
 #: users/templates/users/import/storygraph.html:20
 msgid "A status never moves back, for example from complete to wishlist. Changed comments and reviews are updated."
-msgstr ""
+msgstr "En status flyttas aldrig bakåt, till exempel från slutförd till önskelista. Ändrade kommentarer och recensioner uppdateras."
 
 #: users/templates/users/data.html:150
 msgid "Import from Letterboxd"
-msgstr ""
+msgstr "Importera från Letterboxd"
 
 #: users/templates/users/data.html:156
 msgid "On letterboxd.com, click <a href=\"https://letterboxd.com/settings/data/\" target=\"_blank\" rel=\"noopener\">DATA in Settings</a>; or in its app, tap Advanced Settings in Settings, tap EXPORT YOUR DATA"
-msgstr ""
+msgstr "På letterboxd.com klickar du på <a href=\"https://letterboxd.com/settings/data/\" target=\"_blank\" rel=\"noopener\">DATA i Settings</a>. I appen väljer du Advanced Settings i Settings och sedan EXPORT YOUR DATA."
 
 #: users/templates/users/data.html:159
 msgid "Download file with name like <code>letterboxd-username-2018-03-11-07-52-utc.zip</code>, do not unzip"
-msgstr ""
+msgstr "Hämta filen med ett namn som <code>letterboxd-username-2018-03-11-07-52-utc.zip</code>. Packa inte upp den."
 
 #: users/templates/users/data.html:162
 msgid "The following files in the zip file will be processed: <code>reviews.csv</code> <code>ratings.csv</code> <code>watched.csv</code> <code>watchlist.csv</code> <code>lists/*.csv</code>"
-msgstr ""
+msgstr "Följande filer i zip-filen behandlas: <code>reviews.csv</code> <code>ratings.csv</code> <code>watched.csv</code> <code>watchlist.csv</code> <code>lists/*.csv</code>"
 
 #: users/templates/users/import/letterboxd.html:15
 #: users/templates/users/import/trakt.html:15
 msgid "Only forward status changes are imported, for example from wishlist to complete. A mark that is already complete is not changed."
-msgstr ""
+msgstr "Bara statusändringar framåt importeras, till exempel från önskelista till slutförd. En redan slutförd markering ändras inte."
 
 #: users/templates/users/import/letterboxd.html:16
 msgid "Marks are safe, but the lists are created again as new collections."
-msgstr ""
+msgstr "Markeringarna är säkra, men listorna skapas igen som nya samlingar."
 
 #: users/templates/users/data.html:165
 msgid "Exported file does not indicate whether a list is private, unlisted or public, so all imported marks, reviews and collections will be created with the visibility selected below"
-msgstr ""
+msgstr "Den exporterade filen anger inte om en lista är privat, olistad eller offentlig. Alla importerade markeringar, recensioner och samlingar får därför synligheten du väljer nedan."
 
 #: users/templates/users/data.html:207
 msgid "Import from Trakt"
-msgstr ""
+msgstr "Importera från Trakt"
 
 #: users/templates/users/data.html:213
 msgid "On <a href=\"https://app.trakt.tv/settings/data\" target=\"_blank\" rel=\"noopener\">Trakt Settings - Data</a>, click <b>Export now</b> and wait for the download link to appear."
-msgstr ""
+msgstr "Klicka på <b>Export now</b> under <a href=\"https://app.trakt.tv/settings/data\" target=\"_blank\" rel=\"noopener\">Trakt Settings - Data</a> och vänta tills hämtningslänken visas."
 
 #: users/templates/users/data.html:216
 msgid "Upload the downloaded <code>.zip</code> file below, do not unzip."
-msgstr ""
+msgstr "Ladda upp den hämtade <code>.zip</code>-filen nedan utan att packa upp den."
 
 #: users/templates/users/data.html:218
 msgid "Ratings, watched movies/shows and watchlist will be imported."
-msgstr ""
+msgstr "Betyg, sedda filmer och serier samt bevakningslistan importeras."
 
 #: users/templates/users/data.html:259
 #: users/templates/users/steam_import.html:18
 msgid "Import from Steam wishlist / library"
-msgstr ""
+msgstr "Importera från Steams önskelista/bibliotek"
 
 #: users/templates/users/data.html:262
 msgid "Login with Steam"
-msgstr ""
+msgstr "Logga in med Steam"
 
 #: users/templates/users/data.html:268
 msgid "Import podcast subscriptions"
-msgstr ""
+msgstr "Importera poddprenumerationer"
 
 #: users/templates/users/data.html:279
 msgid "Mark as listening"
-msgstr ""
+msgstr "Markera som lyssnar"
 
 #: users/templates/users/data.html:283
 msgid "Import as a new collection"
-msgstr ""
+msgstr "Importera som en ny samling"
 
 #: users/templates/users/data.html:322
 msgid "Import NeoDB archive"
-msgstr ""
+msgstr "Importera NeoDB-arkiv"
 
 #: users/templates/users/data.html:328
 msgid "Upload a <code>.zip</code> file containing <code>.csv</code> or <code>.ndjson</code> files exported from NeoDB."
-msgstr ""
+msgstr "Ladda upp en <code>.zip</code>-fil med <code>.csv</code>- eller <code>.ndjson</code>-filer exporterade från NeoDB."
 
 #: users/templates/users/data.html:331
 msgid "A Douban archive exported by <a href=\"https://doubak.com\" target=\"_blank\" rel=\"noopener\">Doubak</a> is in the same format and is imported here."
-msgstr ""
+msgstr "Ett Douban-arkiv som exporterats med <a href=\"https://doubak.com\" target=\"_blank\" rel=\"noopener\">Doubak</a> har samma format och importeras här."
 
 #: users/templates/users/import/neodb.html:14
 msgid "Marks, ratings, comments, tags, reviews and notes. An NDJSON archive also has collections, articles, and your display name and bio."
-msgstr ""
+msgstr "Markeringar, betyg, kommentarer, taggar, recensioner och anteckningar. Ett NDJSON-arkiv innehåller också samlingar, artiklar, ditt visningsnamn och din biografi."
 
 #: users/templates/users/import/neodb.html:15
 msgid "Posts."
-msgstr ""
+msgstr "Inlägg."
 
 #: users/templates/users/import/neodb.html:16
 msgid "A record is updated only when the copy in the archive is newer than yours."
-msgstr ""
+msgstr "En post uppdateras bara när kopian i arkivet är nyare än din."
 
 #: users/templates/users/import/neodb.html:17
 msgid "Safe for records that did not change. A collection, article or review that was renamed after the export is imported again as a new entry."
-msgstr ""
+msgstr "Oförändrade poster påverkas inte. En samling, artikel eller recension som bytt namn efter exporten importeras igen som en ny post."
 
 #: users/templates/users/data.html:343
 msgid "Detected format"
-msgstr ""
+msgstr "Identifierat format"
 
 #: users/templates/users/data.html:404
 msgid "Detecting format..."
-msgstr ""
+msgstr "Identifierar format …"
 
 #: users/templates/users/data.html:430
 msgid "Unknown format"
-msgstr ""
+msgstr "Okänt format"
 
 #: users/templates/users/data.html:455
 msgid "Error detecting format"
-msgstr ""
+msgstr "Fel vid formatidentifiering"
 
 #: users/templates/users/import/opml.html:5
 msgid "Export your subscriptions from your podcast app as an OPML file."
-msgstr ""
+msgstr "Exportera prenumerationerna från poddappen som en OPML-fil."
 
 #: users/templates/users/import/opml.html:7
 msgid "Upload the <code>.opml</code> or <code>.xml</code> file below."
-msgstr ""
+msgstr "Ladda upp <code>.opml</code>- eller <code>.xml</code>-filen nedan."
 
 #: users/templates/users/import/opml.html:12
 msgid "Each podcast in the file, marked as listening or added to a new collection."
-msgstr ""
+msgstr "Varje podd i filen markeras som pågående eller läggs till i en ny samling."
 
 #: users/templates/users/import/opml.html:13
 msgid "Podcasts that you already marked are not changed."
-msgstr ""
+msgstr "Poddar som du redan har markerat ändras inte."
 
 #: users/templates/users/import/opml.html:14
 msgid "Safe when you mark as listening. Each import as a new collection creates another collection."
