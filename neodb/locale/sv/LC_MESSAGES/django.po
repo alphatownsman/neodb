@@ -8,43 +8,44 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-03 13:46-0400\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-28 12:19+0000\n"
+"Last-Translator: Daniel Nylander <yeagersthlm2@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/neodb/neodb/sv/>\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: boofilsic/settings.py:504 common/models/lang.py:232
 msgid "English"
-msgstr ""
+msgstr "Engelska"
 
 #: boofilsic/settings.py:505 common/models/lang.py:79
 msgid "Danish"
-msgstr ""
+msgstr "danska"
 
 #: boofilsic/settings.py:506 common/models/lang.py:80
 msgid "German"
-msgstr ""
+msgstr "tyska"
 
 #: boofilsic/settings.py:507 common/models/lang.py:185
 msgid "Spanish"
-msgstr ""
+msgstr "spanska"
 
 #: boofilsic/settings.py:508 common/models/lang.py:89
 msgid "French"
-msgstr ""
+msgstr "franska"
 
 #: boofilsic/settings.py:509 common/models/lang.py:114
 msgid "Italian"
-msgstr ""
+msgstr "italienska"
 
 #: boofilsic/settings.py:510 common/models/lang.py:168
 #: common/models/lang.py:307
 msgid "Portuguese"
-msgstr ""
+msgstr "portugisiska"
 
 #: boofilsic/settings.py:511
 msgid "Brazilian Portuguese"
@@ -52,11 +53,11 @@ msgstr ""
 
 #: boofilsic/settings.py:512 common/models/lang.py:318
 msgid "Simplified Chinese"
-msgstr ""
+msgstr "förenklad kinesiska"
 
 #: boofilsic/settings.py:513 common/models/lang.py:319
 msgid "Traditional Chinese"
-msgstr ""
+msgstr "traditionell kinesiska"
 
 #: catalog/forms.py:35 catalog/models/item.py:423
 msgid "Primary ID Type"
@@ -171,7 +172,7 @@ msgstr ""
 
 #: catalog/models/common.py:26 common/models/lang.py:258
 msgid "Unknown"
-msgstr ""
+msgstr "Okänd"
 
 #: catalog/models/common.py:27
 msgid "Douban"
@@ -1143,7 +1144,7 @@ msgstr ""
 
 #: catalog/templates/_catalog_edit_preview.html:45
 msgid "No changes detected."
-msgstr ""
+msgstr "Inga ändringar upptäcktes."
 
 #: catalog/templates/_catalog_edit_preview.html:54
 #: users/templates/users/register.html:100
@@ -1334,7 +1335,7 @@ msgstr ""
 #: journal/templates/post_compose.html:186
 #: users/templates/users/migrate_in.html:56
 msgid "Remove"
-msgstr ""
+msgstr "Ta bort"
 
 #: catalog/templates/_item_credits_list.html:44
 msgid "No credits yet."
@@ -1346,7 +1347,7 @@ msgstr ""
 
 #: catalog/templates/_item_credits_list.html:60
 msgid "Add"
-msgstr ""
+msgstr "Lägg till"
 
 #: catalog/templates/_item_notes.html:73 catalog/templates/_item_notes.html:84
 msgid "More notes from them"
@@ -1403,7 +1404,7 @@ msgstr ""
 #: journal/templates/post_compose.html:16 journal/templates/tag_edit.html:16
 #: social/templates/_post_action_menu.html:12
 msgid "Edit"
-msgstr ""
+msgstr "Redigera"
 
 #: catalog/templates/_item_user_pieces.html:136
 msgid "My review"
@@ -1425,7 +1426,7 @@ msgstr ""
 #: catalog/templates/_reco_dismissed_body.html:10
 #: catalog/templates/_reco_dismissed_row.html:8
 msgid "Undo"
-msgstr ""
+msgstr "Ångra"
 
 #: catalog/templates/_reco_seeds.html:3
 #, python-format
@@ -1554,7 +1555,7 @@ msgstr ""
 #: users/templates/users/account.html:38 users/templates/users/account.html:67
 #: users/templates/users/preferences.html:244
 msgid "Save"
-msgstr ""
+msgstr "Spara"
 
 #: catalog/templates/_sidebar_edit.html:145
 msgid "Edit sub-items"
@@ -1564,7 +1565,7 @@ msgstr ""
 #: catalog/templates/catalog_edit.html:14
 #: users/templates/users/authorized_app_create.html:43
 msgid "Create"
-msgstr ""
+msgstr "Skapa"
 
 #: catalog/templates/_sidebar_edit.html:164
 msgid "Fetch all episodes"
@@ -1634,7 +1635,7 @@ msgstr ""
 #: journal/templates/piece_delete.html:31
 #: users/templates/users/account.html:253
 msgid "Delete"
-msgstr ""
+msgstr "Ta bort"
 
 #: catalog/templates/_sidebar_edit.html:275
 #: catalog/templates/_sidebar_edit.html:279
@@ -1849,11 +1850,11 @@ msgstr ""
 
 #: catalog/templates/catalog_confirm.html:55 common/views_manage.py:140
 msgid "Yes"
-msgstr ""
+msgstr "Ja"
 
 #: catalog/templates/catalog_confirm.html:56 common/views_manage.py:140
 msgid "No"
-msgstr ""
+msgstr "Nej"
 
 #: catalog/templates/catalog_edit.html:43
 #: common/templates/_layout_editor.html:14
@@ -1861,7 +1862,7 @@ msgstr ""
 #: journal/templates/collection_update_item_note.html:9
 #: journal/templates/piece_delete.html:35
 msgid "Cancel"
-msgstr ""
+msgstr "Avbryt"
 
 #: catalog/templates/catalog_edit.html:80
 msgid "Open linked people page"
@@ -2014,7 +2015,7 @@ msgstr ""
 #: catalog/templates/discover.html:123 common/templates/common/scan.html:35
 #: common/views_manage.py:883 social/templates/feed_events.html:40
 msgid "Search"
-msgstr ""
+msgstr "Sök"
 
 #: catalog/templates/discover.html:129
 msgid "Follow a few people"
@@ -2052,7 +2053,7 @@ msgstr ""
 #: journal/templates/_sidebar_user_mark_list.html:56
 #: social/templates/notification.html:45 social/templates/notification.html:47
 msgid "All"
-msgstr ""
+msgstr "Alla"
 
 #: catalog/templates/discover.html:153 catalog/templates/discover.html:184
 #: catalog/templates/discover.html:189 catalog/templates/discover.html:246
@@ -2152,7 +2153,7 @@ msgstr ""
 #: catalog/templates/search_results.html:14
 #: journal/templates/search_journal.html:14
 msgid "Search results"
-msgstr ""
+msgstr "Sökresultat"
 
 #: catalog/templates/fetch_confirm.html:21
 msgid "This link is not in the catalog yet."
@@ -2593,7 +2594,7 @@ msgstr ""
 #: journal/views/article.py:193 journal/views/review.py:182
 #: users/views/actions.py:44 users/views/actions.py:130
 msgid "User not found"
-msgstr ""
+msgstr "Användaren hittades inte"
 
 #: catalog/views/verify.py:186
 msgid "Creator verified."
@@ -2605,7 +2606,7 @@ msgstr ""
 
 #: catalog/views/view.py:104 catalog/views/view.py:129
 msgid "Item not found"
-msgstr ""
+msgstr "Objekt hittades inte"
 
 #: catalog/views/view.py:108 catalog/views/view.py:137
 #: catalog/views/view.py:220
@@ -2712,7 +2713,7 @@ msgstr ""
 #: common/models/genre.py:34
 msgctxt "genre"
 msgid "History"
-msgstr ""
+msgstr "Historik"
 
 #: common/models/genre.py:35
 msgctxt "genre"
@@ -3111,759 +3112,759 @@ msgstr ""
 
 #: common/models/lang.py:56
 msgid "Afar"
-msgstr ""
+msgstr "afar"
 
 #: common/models/lang.py:57
 msgid "Afrikaans"
-msgstr ""
+msgstr "afrikaans"
 
 #: common/models/lang.py:58
 msgid "Akan"
-msgstr ""
+msgstr "akan"
 
 #: common/models/lang.py:59
 msgid "Aragonese"
-msgstr ""
+msgstr "aragonesiska"
 
 #: common/models/lang.py:60
 msgid "Assamese"
-msgstr ""
+msgstr "assamesiska"
 
 #: common/models/lang.py:61
 msgid "Avaric"
-msgstr ""
+msgstr "avariska"
 
 #: common/models/lang.py:62
 msgid "Avestan"
-msgstr ""
+msgstr "avestiska"
 
 #: common/models/lang.py:63
 msgid "Aymara"
-msgstr ""
+msgstr "aymara"
 
 #: common/models/lang.py:64
 msgid "Azerbaijani"
-msgstr ""
+msgstr "azerbajdzjanska"
 
 #: common/models/lang.py:65
 msgid "Bashkir"
-msgstr ""
+msgstr "basjkiriska"
 
 #: common/models/lang.py:66
 msgid "Bambara"
-msgstr ""
+msgstr "bambara"
 
 #: common/models/lang.py:67
 msgid "Bislama"
-msgstr ""
+msgstr "bislama"
 
 #: common/models/lang.py:68
 msgid "Tibetan"
-msgstr ""
+msgstr "tibetanska"
 
 #: common/models/lang.py:69
 msgid "Breton"
-msgstr ""
+msgstr "bretonska"
 
 #: common/models/lang.py:70
 msgid "Catalan"
-msgstr ""
+msgstr "katalanska"
 
 #: common/models/lang.py:71
 msgid "Czech"
-msgstr ""
+msgstr "tjeckiska"
 
 #: common/models/lang.py:72
 msgid "Chechen"
-msgstr ""
+msgstr "tjetjenska"
 
 #: common/models/lang.py:73
 msgid "Slavic"
-msgstr ""
+msgstr "slaviska språk"
 
 #: common/models/lang.py:74
 msgid "Chuvash"
-msgstr ""
+msgstr "tjuvasjiska"
 
 #: common/models/lang.py:75
 msgid "Cornish"
-msgstr ""
+msgstr "korniska"
 
 #: common/models/lang.py:76
 msgid "Corsican"
-msgstr ""
+msgstr "korsikanska"
 
 #: common/models/lang.py:77
 msgid "Cree"
-msgstr ""
+msgstr "cree"
 
 #: common/models/lang.py:78
 msgid "Welsh"
-msgstr ""
+msgstr "walesiska"
 
 #: common/models/lang.py:81
 msgid "Divehi"
-msgstr ""
+msgstr "divehi"
 
 #: common/models/lang.py:82
 msgid "Dzongkha"
-msgstr ""
+msgstr "dzongkha"
 
 #: common/models/lang.py:83
 msgid "Esperanto"
-msgstr ""
+msgstr "esperanto"
 
 #: common/models/lang.py:84
 msgid "Estonian"
-msgstr ""
+msgstr "estniska"
 
 #: common/models/lang.py:85
 msgid "Basque"
-msgstr ""
+msgstr "baskiska"
 
 #: common/models/lang.py:86
 msgid "Faroese"
-msgstr ""
+msgstr "färöiska"
 
 #: common/models/lang.py:87
 msgid "Fijian"
-msgstr ""
+msgstr "fijianska"
 
 #: common/models/lang.py:88
 msgid "Finnish"
-msgstr ""
+msgstr "finska"
 
 #: common/models/lang.py:90
 msgid "Frisian"
-msgstr ""
+msgstr "frisiska"
 
 #: common/models/lang.py:91
 msgid "Fulah"
-msgstr ""
+msgstr "fulani"
 
 #: common/models/lang.py:92
 msgid "Gaelic"
-msgstr ""
+msgstr "skotsk gaeliska"
 
 #: common/models/lang.py:93
 msgid "Irish"
-msgstr ""
+msgstr "iriska"
 
 #: common/models/lang.py:94
 msgid "Galician"
-msgstr ""
+msgstr "galiciska"
 
 #: common/models/lang.py:95
 msgid "Manx"
-msgstr ""
+msgstr "manx"
 
 #: common/models/lang.py:96
 msgid "Guarani"
-msgstr ""
+msgstr "guaraní"
 
 #: common/models/lang.py:97
 msgid "Gujarati"
-msgstr ""
+msgstr "gujarati"
 
 #: common/models/lang.py:98
 msgid "Haitian; Haitian Creole"
-msgstr ""
+msgstr "haitisk kreol"
 
 #: common/models/lang.py:99
 msgid "Hausa"
-msgstr ""
+msgstr "hausa"
 
 #: common/models/lang.py:100
 msgid "Serbo-Croatian"
-msgstr ""
+msgstr "serbokroatiska"
 
 #: common/models/lang.py:101
 msgid "Herero"
-msgstr ""
+msgstr "herero"
 
 #: common/models/lang.py:102
 msgid "Hiri Motu"
-msgstr ""
+msgstr "hirimotu"
 
 #: common/models/lang.py:103
 msgid "Croatian"
-msgstr ""
+msgstr "kroatiska"
 
 #: common/models/lang.py:104
 msgid "Hungarian"
-msgstr ""
+msgstr "ungerska"
 
 #: common/models/lang.py:105
 msgid "Igbo"
-msgstr ""
+msgstr "igbo"
 
 #: common/models/lang.py:106
 msgid "Ido"
-msgstr ""
+msgstr "ido"
 
 #: common/models/lang.py:107
 msgid "Yi"
-msgstr ""
+msgstr "yi"
 
 #: common/models/lang.py:108
 msgid "Inuktitut"
-msgstr ""
+msgstr "inuktitut"
 
 #: common/models/lang.py:109
 msgid "Interlingue"
-msgstr ""
+msgstr "interlingue"
 
 #: common/models/lang.py:110
 msgid "Interlingua"
-msgstr ""
+msgstr "interlingua"
 
 #: common/models/lang.py:111
 msgid "Indonesian"
-msgstr ""
+msgstr "indonesiska"
 
 #: common/models/lang.py:112
 msgid "Inupiaq"
-msgstr ""
+msgstr "inupiak"
 
 #: common/models/lang.py:113
 msgid "Icelandic"
-msgstr ""
+msgstr "isländska"
 
 #: common/models/lang.py:115
 msgid "Javanese"
-msgstr ""
+msgstr "javanesiska"
 
 #: common/models/lang.py:116
 msgid "Japanese"
-msgstr ""
+msgstr "japanska"
 
 #: common/models/lang.py:117
 msgid "Kalaallisut"
-msgstr ""
+msgstr "grönländska"
 
 #: common/models/lang.py:118
 msgid "Kannada"
-msgstr ""
+msgstr "kannada"
 
 #: common/models/lang.py:119
 msgid "Kashmiri"
-msgstr ""
+msgstr "kashmiriska"
 
 #: common/models/lang.py:120
 msgid "Kanuri"
-msgstr ""
+msgstr "kanuri"
 
 #: common/models/lang.py:121
 msgid "Kazakh"
-msgstr ""
+msgstr "kazakiska"
 
 #: common/models/lang.py:122
 msgid "Khmer"
-msgstr ""
+msgstr "khmer"
 
 #: common/models/lang.py:123
 msgid "Kikuyu"
-msgstr ""
+msgstr "kikuyu"
 
 #: common/models/lang.py:124
 msgid "Kinyarwanda"
-msgstr ""
+msgstr "kinjarwanda"
 
 #: common/models/lang.py:125
 msgid "Kirghiz"
-msgstr ""
+msgstr "kirgisiska"
 
 #: common/models/lang.py:126
 msgid "Komi"
-msgstr ""
+msgstr "kome"
 
 #: common/models/lang.py:127
 msgid "Kongo"
-msgstr ""
+msgstr "kikongo"
 
 #: common/models/lang.py:128
 msgid "Korean"
-msgstr ""
+msgstr "koreanska"
 
 #: common/models/lang.py:129
 msgid "Kuanyama"
-msgstr ""
+msgstr "kuanyama"
 
 #: common/models/lang.py:130
 msgid "Kurdish"
-msgstr ""
+msgstr "kurdiska"
 
 #: common/models/lang.py:131
 msgid "Lao"
-msgstr ""
+msgstr "laotiska"
 
 #: common/models/lang.py:132
 msgid "Latin"
-msgstr ""
+msgstr "latin"
 
 #: common/models/lang.py:133
 msgid "Latvian"
-msgstr ""
+msgstr "lettiska"
 
 #: common/models/lang.py:134
 msgid "Limburgish"
-msgstr ""
+msgstr "limburgiska"
 
 #: common/models/lang.py:135
 msgid "Lingala"
-msgstr ""
+msgstr "lingala"
 
 #: common/models/lang.py:136
 msgid "Lithuanian"
-msgstr ""
+msgstr "litauiska"
 
 #: common/models/lang.py:137
 msgid "Letzeburgesch"
-msgstr ""
+msgstr "luxemburgiska"
 
 #: common/models/lang.py:138
 msgid "Luba-Katanga"
-msgstr ""
+msgstr "luba-katanga"
 
 #: common/models/lang.py:139
 msgid "Ganda"
-msgstr ""
+msgstr "luganda"
 
 #: common/models/lang.py:140
 msgid "Marshall"
-msgstr ""
+msgstr "marshallesiska"
 
 #: common/models/lang.py:141
 msgid "Malayalam"
-msgstr ""
+msgstr "malayalam"
 
 #: common/models/lang.py:142
 msgid "Marathi"
-msgstr ""
+msgstr "marathi"
 
 #: common/models/lang.py:143
 msgid "Malagasy"
-msgstr ""
+msgstr "malagassiska"
 
 #: common/models/lang.py:144
 msgid "Maltese"
-msgstr ""
+msgstr "maltesiska"
 
 #: common/models/lang.py:145
 msgid "Moldavian"
-msgstr ""
+msgstr "moldaviska"
 
 #: common/models/lang.py:146
 msgid "Mongolian"
-msgstr ""
+msgstr "mongoliska"
 
 #: common/models/lang.py:147
 msgid "Maori"
-msgstr ""
+msgstr "maoriska"
 
 #: common/models/lang.py:148
 msgid "Malay"
-msgstr ""
+msgstr "malajiska"
 
 #: common/models/lang.py:149
 msgid "Burmese"
-msgstr ""
+msgstr "burmesiska"
 
 #: common/models/lang.py:150
 msgid "Nauru"
-msgstr ""
+msgstr "nauruanska"
 
 #: common/models/lang.py:151
 msgid "Navajo"
-msgstr ""
+msgstr "navaho"
 
 #: common/models/lang.py:152 common/models/lang.py:153
 msgid "Ndebele"
-msgstr ""
+msgstr "ndebele"
 
 #: common/models/lang.py:154
 msgid "Ndonga"
-msgstr ""
+msgstr "ndonga"
 
 #: common/models/lang.py:155
 msgid "Nepali"
-msgstr ""
+msgstr "nepalesiska"
 
 #: common/models/lang.py:156
 msgid "Dutch"
-msgstr ""
+msgstr "nederländska"
 
 #: common/models/lang.py:157
 msgid "Norwegian Nynorsk"
-msgstr ""
+msgstr "nynorska"
 
 #: common/models/lang.py:158
 msgid "Norwegian Bokmål"
-msgstr ""
+msgstr "norskt bokmål"
 
 #: common/models/lang.py:159
 msgid "Norwegian"
-msgstr ""
+msgstr "norska"
 
 #: common/models/lang.py:160
 msgid "Chichewa; Nyanja"
-msgstr ""
+msgstr "chewa"
 
 #: common/models/lang.py:161
 msgid "Occitan"
-msgstr ""
+msgstr "occitanska"
 
 #: common/models/lang.py:162
 msgid "Ojibwa"
-msgstr ""
+msgstr "odjibwa"
 
 #: common/models/lang.py:163
 msgid "Oriya"
-msgstr ""
+msgstr "oriya"
 
 #: common/models/lang.py:164
 msgid "Oromo"
-msgstr ""
+msgstr "oromo"
 
 #: common/models/lang.py:165
 msgid "Ossetian; Ossetic"
-msgstr ""
+msgstr "ossetiska"
 
 #: common/models/lang.py:166
 msgid "Pali"
-msgstr ""
+msgstr "pali"
 
 #: common/models/lang.py:167
 msgid "Polish"
-msgstr ""
+msgstr "polska"
 
 #: common/models/lang.py:169
 msgid "Quechua"
-msgstr ""
+msgstr "quechua"
 
 #: common/models/lang.py:170
 msgid "Raeto-Romance"
-msgstr ""
+msgstr "rätoromanska"
 
 #: common/models/lang.py:171
 msgid "Romanian"
-msgstr ""
+msgstr "rumänska"
 
 #: common/models/lang.py:172
 msgid "Rundi"
-msgstr ""
+msgstr "rundi"
 
 #: common/models/lang.py:173
 msgid "Russian"
-msgstr ""
+msgstr "ryska"
 
 #: common/models/lang.py:174
 msgid "Sango"
-msgstr ""
+msgstr "sango"
 
 #: common/models/lang.py:175
 msgid "Sanskrit"
-msgstr ""
+msgstr "sanskrit"
 
 #: common/models/lang.py:176
 msgid "Sinhalese"
-msgstr ""
+msgstr "singalesiska"
 
 #: common/models/lang.py:177
 msgid "Slovak"
-msgstr ""
+msgstr "slovakiska"
 
 #: common/models/lang.py:178
 msgid "Slovenian"
-msgstr ""
+msgstr "slovenska"
 
 #: common/models/lang.py:179
 msgid "Northern Sami"
-msgstr ""
+msgstr "nordsamiska"
 
 #: common/models/lang.py:180
 msgid "Samoan"
-msgstr ""
+msgstr "samoanska"
 
 #: common/models/lang.py:181
 msgid "Shona"
-msgstr ""
+msgstr "shona"
 
 #: common/models/lang.py:182
 msgid "Sindhi"
-msgstr ""
+msgstr "sindhi"
 
 #: common/models/lang.py:183
 msgid "Somali"
-msgstr ""
+msgstr "somaliska"
 
 #: common/models/lang.py:184
 msgid "Sotho"
-msgstr ""
+msgstr "sotho"
 
 #: common/models/lang.py:186
 msgid "Albanian"
-msgstr ""
+msgstr "albanska"
 
 #: common/models/lang.py:187
 msgid "Sardinian"
-msgstr ""
+msgstr "sardinska"
 
 #: common/models/lang.py:188
 msgid "Serbian"
-msgstr ""
+msgstr "serbiska"
 
 #: common/models/lang.py:189
 msgid "Swati"
-msgstr ""
+msgstr "swati"
 
 #: common/models/lang.py:190
 msgid "Sundanese"
-msgstr ""
+msgstr "sundanesiska"
 
 #: common/models/lang.py:191
 msgid "Swahili"
-msgstr ""
+msgstr "swahili"
 
 #: common/models/lang.py:192
 msgid "Swedish"
-msgstr ""
+msgstr "Svenska"
 
 #: common/models/lang.py:193
 msgid "Tahitian"
-msgstr ""
+msgstr "tahitiska"
 
 #: common/models/lang.py:194
 msgid "Tamil"
-msgstr ""
+msgstr "tamil"
 
 #: common/models/lang.py:195
 msgid "Tatar"
-msgstr ""
+msgstr "tatariska"
 
 #: common/models/lang.py:196
 msgid "Telugu"
-msgstr ""
+msgstr "telugu"
 
 #: common/models/lang.py:197
 msgid "Tajik"
-msgstr ""
+msgstr "tadzjikiska"
 
 #: common/models/lang.py:198
 msgid "Tagalog"
-msgstr ""
+msgstr "tagalog"
 
 #: common/models/lang.py:199
 msgid "Thai"
-msgstr ""
+msgstr "thailändska"
 
 #: common/models/lang.py:200
 msgid "Tigrinya"
-msgstr ""
+msgstr "tigrinja"
 
 #: common/models/lang.py:201
 msgid "Tonga"
-msgstr ""
+msgstr "tonga"
 
 #: common/models/lang.py:202
 msgid "Tswana"
-msgstr ""
+msgstr "tswana"
 
 #: common/models/lang.py:203
 msgid "Tsonga"
-msgstr ""
+msgstr "tsonga"
 
 #: common/models/lang.py:204
 msgid "Turkmen"
-msgstr ""
+msgstr "turkmeniska"
 
 #: common/models/lang.py:205
 msgid "Turkish"
-msgstr ""
+msgstr "turkiska"
 
 #: common/models/lang.py:206
 msgid "Twi"
-msgstr ""
+msgstr "twi"
 
 #: common/models/lang.py:207
 msgid "Uighur"
-msgstr ""
+msgstr "uiguriska"
 
 #: common/models/lang.py:208
 msgid "Ukrainian"
-msgstr ""
+msgstr "ukrainska"
 
 #: common/models/lang.py:209
 msgid "Urdu"
-msgstr ""
+msgstr "urdu"
 
 #: common/models/lang.py:210
 msgid "Uzbek"
-msgstr ""
+msgstr "uzbekiska"
 
 #: common/models/lang.py:211
 msgid "Venda"
-msgstr ""
+msgstr "venda"
 
 #: common/models/lang.py:212
 msgid "Vietnamese"
-msgstr ""
+msgstr "vietnamesiska"
 
 #: common/models/lang.py:213
 msgid "Volapük"
-msgstr ""
+msgstr "volapük"
 
 #: common/models/lang.py:214
 msgid "Walloon"
-msgstr ""
+msgstr "vallonska"
 
 #: common/models/lang.py:215
 msgid "Wolof"
-msgstr ""
+msgstr "wolof"
 
 #: common/models/lang.py:216
 msgid "Xhosa"
-msgstr ""
+msgstr "xhosa"
 
 #: common/models/lang.py:217
 msgid "Yiddish"
-msgstr ""
+msgstr "jiddisch"
 
 #: common/models/lang.py:218
 msgid "Zhuang"
-msgstr ""
+msgstr "zhuang"
 
 #: common/models/lang.py:219
 msgid "Zulu"
-msgstr ""
+msgstr "zulu"
 
 #: common/models/lang.py:220
 msgid "Abkhazian"
-msgstr ""
+msgstr "abchaziska"
 
 #: common/models/lang.py:221
 msgid "Chinese"
-msgstr ""
+msgstr "kinesiska"
 
 #: common/models/lang.py:222
 msgid "Pushto"
-msgstr ""
+msgstr "pashto"
 
 #: common/models/lang.py:223
 msgid "Amharic"
-msgstr ""
+msgstr "amhariska"
 
 #: common/models/lang.py:224
 msgid "Arabic"
-msgstr ""
+msgstr "arabiska"
 
 #: common/models/lang.py:225
 msgid "Bulgarian"
-msgstr ""
+msgstr "bulgariska"
 
 #: common/models/lang.py:226
 msgid "Macedonian"
-msgstr ""
+msgstr "makedonska"
 
 #: common/models/lang.py:227
 msgid "Greek"
-msgstr ""
+msgstr "grekiska"
 
 #: common/models/lang.py:228
 msgid "Persian"
-msgstr ""
+msgstr "persiska"
 
 #: common/models/lang.py:229
 msgid "Hebrew"
-msgstr ""
+msgstr "hebreiska"
 
 #: common/models/lang.py:230
 msgid "Hindi"
-msgstr ""
+msgstr "hindi"
 
 #: common/models/lang.py:231
 msgid "Armenian"
-msgstr ""
+msgstr "armeniska"
 
 #: common/models/lang.py:233
 msgid "Ewe"
-msgstr ""
+msgstr "ewe"
 
 #: common/models/lang.py:234
 msgid "Georgian"
-msgstr ""
+msgstr "georgiska"
 
 #: common/models/lang.py:235
 msgid "Punjabi"
-msgstr ""
+msgstr "punjabi"
 
 #: common/models/lang.py:236
 msgid "Bengali"
-msgstr ""
+msgstr "bengaliska"
 
 #: common/models/lang.py:237
 msgid "Bosnian"
-msgstr ""
+msgstr "bosniska"
 
 #: common/models/lang.py:238
 msgid "Chamorro"
-msgstr ""
+msgstr "chamorro"
 
 #: common/models/lang.py:239
 msgid "Belarusian"
-msgstr ""
+msgstr "belarusiska"
 
 #: common/models/lang.py:240
 msgid "Yoruba"
-msgstr ""
+msgstr "yoruba"
 
 #: common/models/lang.py:302
 msgid "Simplified Chinese (Mainland)"
-msgstr ""
+msgstr "förenklad kinesiska (Fastlandskina)"
 
 #: common/models/lang.py:303
 msgid "Traditional Chinese (Taiwan)"
-msgstr ""
+msgstr "traditionell kinesiska (Taiwan)"
 
 #: common/models/lang.py:304
 msgid "Traditional Chinese (Hongkong)"
-msgstr ""
+msgstr "traditionell kinesiska (Hongkong)"
 
 #: common/models/lang.py:312
 msgid "Portuguese (Brazil)"
-msgstr ""
+msgstr "portugisiska (Brasilien)"
 
 #: common/models/lang.py:315
 msgid "Simplified Chinese (Singapore)"
-msgstr ""
+msgstr "förenklad kinesiska (Singapore)"
 
 #: common/models/lang.py:316
 msgid "Simplified Chinese (Malaysia)"
-msgstr ""
+msgstr "förenklad kinesiska (Malaysia)"
 
 #: common/models/lang.py:317
 msgid "Traditional Chinese (Macau)"
-msgstr ""
+msgstr "traditionell kinesiska (Macao)"
 
 #: common/models/lang.py:325
 msgid "Mandarin Chinese"
-msgstr ""
+msgstr "mandarinkinesiska"
 
 #: common/models/lang.py:326
 msgid "Yue Chinese"
-msgstr ""
+msgstr "kantonesiska"
 
 #: common/models/lang.py:330
 msgid "Min Nan Chinese"
-msgstr ""
+msgstr "min nan-kinesiska"
 
 #: common/models/lang.py:331
 msgid "Wu Chinese"
-msgstr ""
+msgstr "wu-kinesiska"
 
 #: common/models/lang.py:332
 msgid "Hakka Chinese"
-msgstr ""
+msgstr "hakka"
 
 #: common/models/music_format.py:18
 msgctxt "album_type"
@@ -4026,7 +4027,7 @@ msgstr ""
 #: common/templates/_footer.html:6 common/templates/common/about.html:12
 #: common/templates/common/about.html:14
 msgid "About"
-msgstr ""
+msgstr "Om"
 
 #: common/templates/_footer.html:7
 msgid "API"
@@ -4064,7 +4065,7 @@ msgstr ""
 #: common/templates/_header.html:111 journal/templates/profile.html:13
 #: users/templates/users/preferences.html:46
 msgid "Home"
-msgstr ""
+msgstr "Hem"
 
 #: common/templates/_header.html:127 common/templates/common/scan.html:9
 #: common/templates/common/scan.html:17
@@ -4085,11 +4086,11 @@ msgstr ""
 #: users/templates/users/preferences.html:23
 #: users/templates/users/preferences_anonymous.html:13
 msgid "Preferences"
-msgstr ""
+msgstr "Inställningar"
 
 #: common/templates/_header.html:144
 msgid "Account"
-msgstr ""
+msgstr "Konto"
 
 #: common/templates/_header.html:148
 msgid "Manage"
@@ -4113,7 +4114,7 @@ msgstr ""
 
 #: common/templates/_header.html:192
 msgid "Open"
-msgstr ""
+msgstr "Öppna"
 
 #: common/templates/_layout_editor.html:5
 msgid "Edit layout"
@@ -4145,7 +4146,7 @@ msgstr ""
 
 #: common/templates/_pagination.html:9 common/templates/_pagination.html:13
 msgid "Previous"
-msgstr ""
+msgstr "Föregående"
 
 #: common/templates/_pagination.html:32
 #, python-format
@@ -4158,7 +4159,7 @@ msgstr ""
 
 #: common/templates/_pagination.html:38 common/templates/_pagination.html:42
 msgid "Next"
-msgstr ""
+msgstr "Nästa"
 
 #: common/templates/_sidebar.html:59
 #: users/templates/users/profile_actions.html:36
@@ -4347,7 +4348,7 @@ msgstr ""
 
 #: common/templates/common/error.html:12 journal/models/crosspost.py:13
 msgid "Error"
-msgstr ""
+msgstr "Fel"
 
 #: common/templates/common/scan.html:20
 msgid "Point the camera at a book ISBN or product barcode (EAN / UPC). You will be redirected to the search once a code is detected."
@@ -4411,7 +4412,7 @@ msgstr ""
 
 #: common/templates/manage/environment.html:26
 msgid "Default"
-msgstr ""
+msgstr "Standard"
 
 #: common/templatetags/duration.py:59
 msgid "just now"
@@ -5088,7 +5089,7 @@ msgstr ""
 #: users/templates/users/account.html:45 users/templates/users/account.html:55
 #: users/templates/users/login.html:62
 msgid "Email"
-msgstr ""
+msgstr "E-post"
 
 #: common/views_manage.py:822
 msgid "Data import"
@@ -5282,7 +5283,7 @@ msgstr ""
 #: social/templates/notification.html:11 social/templates/notification.html:19
 #: social/templates/notification.html:41
 msgid "Notifications"
-msgstr ""
+msgstr "Aviseringar"
 
 #: common/views_manage.py:1016
 msgid "Scraping providers"
@@ -5502,7 +5503,7 @@ msgstr ""
 
 #: common/views_manage.py:1261
 msgid "Security"
-msgstr ""
+msgstr "Säkerhet"
 
 #: common/views_manage.py:1270
 msgid "Other environment variables"
@@ -5519,7 +5520,7 @@ msgstr ""
 #: journal/forms.py:27 journal/forms.py:29 journal/forms.py:75
 #: journal/forms.py:78 journal/forms.py:148
 msgid "Title"
-msgstr ""
+msgstr "Titel"
 
 #: journal/forms.py:33 journal/forms.py:38 journal/forms.py:39
 #: journal/forms.py:94 journal/forms.py:99 journal/forms.py:100
@@ -5591,7 +5592,7 @@ msgstr ""
 
 #: journal/forms.py:199
 msgid "Status"
-msgstr ""
+msgstr "Status"
 
 #: journal/forms.py:204 journal/forms.py:270 journal/templates/comment.html:16
 msgid "Comment"
@@ -6334,11 +6335,11 @@ msgstr ""
 
 #: journal/templates/_list_item.html:14
 msgid "Move to top"
-msgstr ""
+msgstr "Flytta överst"
 
 #: journal/templates/_list_item.html:19
 msgid "Move to bottom"
-msgstr ""
+msgstr "Flytta nederst"
 
 #: journal/templates/_list_item.html:24
 msgid "Remove from collection"
@@ -6390,7 +6391,7 @@ msgstr ""
 
 #: journal/templates/_sidebar_search_journal.html:15
 msgid "Filter by tag"
-msgstr ""
+msgstr "Filtrera efter tagg"
 
 #: journal/templates/_sidebar_search_journal.html:21
 msgid "Filter by one of these types"
@@ -6429,7 +6430,7 @@ msgstr ""
 #: users/templates/users/rym_import.html:49
 #: users/templates/users/storygraph_import.html:49
 msgid "Date"
-msgstr ""
+msgstr "Datum"
 
 #: journal/templates/_sidebar_user_tag_filter.html:21
 msgid "All categories"
@@ -6770,7 +6771,7 @@ msgstr ""
 #: journal/templates/post_compose.html:160
 #: journal/templates/post_compose.html:170
 msgid "No file selected"
-msgstr ""
+msgstr "Ingen fil har valts"
 
 #: journal/templates/post_compose.html:178
 msgid "Alt text"
@@ -6895,7 +6896,7 @@ msgstr ""
 
 #: journal/templates/wrapped.html:40
 msgid "Download"
-msgstr ""
+msgstr "Hämta"
 
 #: journal/templates/wrapped_share.html:16
 msgid "Share annual summary"
@@ -6985,7 +6986,7 @@ msgstr ""
 #: journal/views/mark.py:224 journal/views/mark.py:226
 #: journal/views/mark.py:280
 msgid "Invalid input"
-msgstr ""
+msgstr "Ogiltig inmatning"
 
 #: journal/views/note.py:22
 msgid "Progress"
@@ -7270,7 +7271,7 @@ msgstr ""
 
 #: mastodon/views/email.py:39
 msgid "Invalid email address"
-msgstr ""
+msgstr "Ogiltig e-postadress"
 
 #: mastodon/views/email.py:46
 msgid "Unable to register with this email address"
@@ -7748,7 +7749,7 @@ msgstr ""
 
 #: users/templates/users/_crosspost_row.html:52
 msgid "Retry"
-msgstr ""
+msgstr "Försök igen"
 
 #: users/templates/users/_crosspost_row.html:57
 #: users/templates/users/crossposts.html:21
@@ -7972,11 +7973,11 @@ msgstr ""
 
 #: users/templates/users/account.html:26
 msgid "Username"
-msgstr ""
+msgstr "Användarnamn"
 
 #: users/templates/users/account.html:50 users/templates/users/register.html:34
 msgid "Email address"
-msgstr ""
+msgstr "E-postadress"
 
 #: users/templates/users/account.html:59 users/templates/users/register.html:43
 #, python-format
@@ -8099,7 +8100,7 @@ msgstr ""
 #: users/templates/users/account.html:233
 #: users/templates/users/authorized_app_create.html:24
 msgid "Name"
-msgstr ""
+msgstr "Namn"
 
 #: users/templates/users/account.html:234
 #: users/templates/users/account.html:384
@@ -8403,7 +8404,7 @@ msgstr ""
 #: users/templates/users/verify_email.html:25
 #: users/templates/users/welcome.html:48
 msgid "Continue"
-msgstr ""
+msgstr "Fortsätt"
 
 #: users/templates/users/crossposts.html:9
 #: users/templates/users/crossposts.html:39
@@ -8799,7 +8800,7 @@ msgstr ""
 #: users/templates/users/rym_import.html:77
 #: users/templates/users/storygraph_import.html:77
 msgid "Back"
-msgstr ""
+msgstr "Tillbaka"
 
 #: users/templates/users/import/_base.html:30
 #: users/templates/users/steam_import.html:22
@@ -9028,7 +9029,7 @@ msgstr ""
 
 #: users/templates/users/preferences.html:153
 msgid "Language"
-msgstr ""
+msgstr "Språk"
 
 #: users/templates/users/preferences.html:162
 msgid "Automatic bookmark for these categories"
@@ -9189,7 +9190,7 @@ msgstr ""
 
 #: users/templates/users/register.html:102
 msgid "Close"
-msgstr ""
+msgstr "Stäng"
 
 #: users/templates/users/register.html:108
 msgid "Cut the sh*t and get me in!"
@@ -9453,7 +9454,7 @@ msgstr ""
 
 #: users/views/account.py:350
 msgid "Please try again later."
-msgstr ""
+msgstr "Försök igen senare."
 
 #: users/views/account.py:439
 msgid "Username already taken. Please try again."
@@ -9840,7 +9841,7 @@ msgstr ""
 #: journal/templates/article_edit.html:82 journal/templates/review_edit.html:38
 #: journal/templates/review_edit.html:74
 msgid "Save changes"
-msgstr ""
+msgstr "Spara ändringar"
 
 #: journal/templates/article_edit.html:39 journal/templates/review_edit.html:38
 msgid "Continue to publish"
