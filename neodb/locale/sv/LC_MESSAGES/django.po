@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-03 13:46-0400\n"
-"PO-Revision-Date: 2026-12-28 14:08+0000\n"
+"PO-Revision-Date: 2026-12-28 14:10+0000\n"
 "Last-Translator: Daniel Nylander <yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/neodb/neodb/sv/>\n"
 "Language: sv\n"
@@ -7082,69 +7082,69 @@ msgstr "Synligheten är för hög för att citera det här inlägget"
 
 #: journal/views/post.py:339 journal/views/post.py:414
 msgid "Content cannot be empty."
-msgstr ""
+msgstr "Innehållet får inte vara tomt."
 
 #: journal/views/post.py:392
 msgid "This post cannot be edited here"
-msgstr ""
+msgstr "Det här inlägget kan inte redigeras här"
 
 #: journal/views/post.py:531
 msgid "Invalid choices"
-msgstr ""
+msgstr "Ogiltiga val"
 
 #: journal/views/post.py:534
 msgid "Invalid post"
-msgstr ""
+msgstr "Ogiltigt inlägg"
 
 #: journal/views/review.py:188 journal/views/review.py:202
 #, python-brace-format
 msgid "Reviews by {0}"
-msgstr ""
+msgstr "Recensioner av {0}"
 
 #: journal/views/review.py:211
 #, python-brace-format
 msgid "{review_title} - a review of {item_title}"
-msgstr ""
+msgstr "{review_title} – en recension av {item_title}"
 
 #: journal/views/review.py:215
 msgid "May contain spoiler or triggering content"
-msgstr ""
+msgstr "Kan innehålla spoilers eller känsligt innehåll"
 
 #: journal/views/tag.py:46 journal/views/tag.py:60
 msgid "Invalid tag"
-msgstr ""
+msgstr "Ogiltig tagg"
 
 #: journal/views/tag.py:49
 msgid "Tag not found"
-msgstr ""
+msgstr "Taggen hittades inte"
 
 #: journal/views/tag.py:65
 msgid "Tag deleted."
-msgstr ""
+msgstr "Taggen togs bort."
 
 #: journal/views/tag.py:75
 msgid "Duplicated tag."
-msgstr ""
+msgstr "Taggen finns redan."
 
 #: journal/views/tag.py:83
 msgid "Tag updated."
-msgstr ""
+msgstr "Taggen uppdaterades."
 
 #: journal/views/wrapped.py:161
 msgid "Summary posted to timeline."
-msgstr ""
+msgstr "Sammanfattningen publicerades i tidslinjen."
 
 #: mastodon/models/common.py:31
 msgid "Mastodon"
-msgstr ""
+msgstr "Mastodon"
 
 #: mastodon/models/common.py:32 users/templates/users/login.html:101
 msgid "Threads"
-msgstr ""
+msgstr "Threads"
 
 #: mastodon/models/common.py:33
 msgid "Bluesky"
-msgstr ""
+msgstr "Bluesky"
 
 #: mastodon/models/email.py:87
 msgid ""
@@ -7152,10 +7152,13 @@ msgid ""
 "\n"
 "If you did not mean to register or login, please ignore this email. If you are concerned with your account security, please change the email linked with your account, or contact us."
 msgstr ""
+"\n"
+"\n"
+"Om du inte avsåg att registrera dig eller logga in kan du ignorera det här meddelandet. Om du är orolig för kontots säkerhet kan du ändra e-postadressen som är kopplad till kontot eller kontakta oss."
 
 #: mastodon/models/email.py:92 mastodon/models/email.py:97
 msgid "Verification Code"
-msgstr ""
+msgstr "Verifieringskod"
 
 #: mastodon/models/email.py:94
 #, python-brace-format
@@ -7164,6 +7167,9 @@ msgid ""
 "\n"
 "{code}"
 msgstr ""
+"Använd den här koden för att verifiera din e-postadress {email}\n"
+"\n"
+"{code}"
 
 #: mastodon/models/email.py:98
 #, python-brace-format
@@ -7172,13 +7178,16 @@ msgid ""
 "\n"
 "{code}"
 msgstr ""
+"Använd den här koden för att logga in som {email}\n"
+"\n"
+"{code}"
 
 #: mastodon/models/email.py:102 users/templates/users/captcha.html:13
 #: users/templates/users/captcha_solved.html:9
 #: users/templates/users/login.html:20 users/templates/users/register.html:9
 #: users/templates/users/welcome.html:10
 msgid "Register"
-msgstr ""
+msgstr "Registrera"
 
 #: mastodon/models/email.py:104
 #, python-brace-format
@@ -7189,54 +7198,59 @@ msgid ""
 "\n"
 "If you prefer to register a new account with this email, please use this verification code: {code}"
 msgstr ""
+"Inget konto är ännu registrerat med den här e-postadressen: {email}\n"
+"\n"
+"Om du redan har ett konto loggar du bara in och lägger till adressen på kontot.\n"
+"\n"
+"Om du vill registrera ett nytt konto med adressen använder du den här verifieringskoden: {code}"
 
 #: mastodon/models/mastodon.py:588
 msgid "site domain name"
-msgstr ""
+msgstr "Webbplatsens domännamn"
 
 #: mastodon/models/mastodon.py:589
 msgid "domain for api call"
-msgstr ""
+msgstr "Domän för API-anrop"
 
 #: mastodon/models/mastodon.py:590
 msgid "type and verion"
-msgstr ""
+msgstr "Typ och version"
 
 #: mastodon/models/mastodon.py:591
 msgid "in-site app id"
-msgstr ""
+msgstr "App-id på webbplatsen"
 
 #: mastodon/models/mastodon.py:592
 msgid "client id"
-msgstr ""
+msgstr "Klient-id"
 
 #: mastodon/models/mastodon.py:593
 msgid "client secret"
-msgstr ""
+msgstr "Klienthemlighet"
 
 #: mastodon/models/mastodon.py:594
 msgid "vapid key"
-msgstr ""
+msgstr "VAPID-nyckel"
 
 #: mastodon/models/mastodon.py:596
 msgid "0: unicode moon; 1: custom emoji"
-msgstr ""
+msgstr "0: Unicode-måne, 1: anpassad emoji"
 
 #: mastodon/models/mastodon.py:599
 msgid "max toot len"
-msgstr ""
+msgstr "Maxlängd för inlägg"
 
 #: mastodon/models/mastodon.py:725
 msgid "New Post"
-msgstr ""
+msgstr "Nytt inlägg"
 
 #: mastodon/views/bluesky.py:32 mastodon/views/bluesky.py:93
 msgid "Bluesky login is disabled."
-msgstr ""
+msgstr "Bluesky-inloggning är avstängd."
 
 #: mastodon/views/threads.py:31 mastodon/views/threads.py:56
 msgid "Threads login is disabled."
-msgstr ""
+msgstr "Threads-inloggning är avstängd."
 
 #: mastodon/views/bluesky.py:47 mastodon/views/bluesky.py:59
 #: mastodon/views/bluesky.py:65 mastodon/views/bluesky.py:98
@@ -7248,82 +7262,82 @@ msgstr ""
 #: mastodon/views/threads.py:71 users/views/account.py:278
 #: users/views/account.py:397
 msgid "Authentication failed"
-msgstr ""
+msgstr "Autentiseringen misslyckades"
 
 #: mastodon/views/bluesky.py:47 mastodon/views/common.py:103
 msgid "Identity not found."
-msgstr ""
+msgstr "Identiteten hittades inte."
 
 #: mastodon/views/bluesky.py:53 mastodon/views/email.py:35
 #: mastodon/views/mastodon.py:36 mastodon/views/threads.py:31
 #: users/templates/users/login.html:6 users/views/webauthn.py:142
 msgid "Security check failed. Please try again."
-msgstr ""
+msgstr "Säkerhetskontrollen misslyckades. Försök igen."
 
 #: mastodon/views/bluesky.py:60 mastodon/views/email.py:74
 msgid "Too many attempts, please try again later."
-msgstr ""
+msgstr "För många försök. Försök igen senare."
 
 #: mastodon/views/bluesky.py:65
 msgid "ATProto handle is required."
-msgstr ""
+msgstr "En ATProto-identitet krävs."
 
 #: mastodon/views/bluesky.py:84
 msgid "Error connecting to your ATProto server"
-msgstr ""
+msgstr "Det gick inte att ansluta till din ATProto-server"
 
 #: mastodon/views/bluesky.py:107
 msgid "Invalid response from ATProto authorization server."
-msgstr ""
+msgstr "Ogiltigt svar från ATProtos auktoriseringsserver."
 
 #: mastodon/views/bluesky.py:112
 msgid "Invalid account data from Bluesky."
-msgstr ""
+msgstr "Ogiltiga kontouppgifter från Bluesky."
 
 #: mastodon/views/common.py:36 mastodon/views/common.py:107
 msgid "Invalid user."
-msgstr ""
+msgstr "Ogiltig användare."
 
 #: mastodon/views/common.py:52 users/views/account.py:438
 msgid "Registration failed"
-msgstr ""
+msgstr "Registreringen misslyckades"
 
 #: mastodon/views/common.py:52
 msgid "User already logged in."
-msgstr ""
+msgstr "Användaren är redan inloggad."
 
 #: mastodon/views/common.py:70
 #, python-brace-format
 msgid "Continue login as {handle}."
-msgstr ""
+msgstr "Fortsätt inloggningen som {handle}."
 
 #: mastodon/views/common.py:76
 msgid "Unable to update login information"
-msgstr ""
+msgstr "Det gick inte att uppdatera inloggningsuppgifterna"
 
 #: mastodon/views/common.py:77
 #, python-brace-format
 msgid "Identity {handle} in use by a different user."
-msgstr ""
+msgstr "Identiteten {handle} används av en annan användare."
 
 #: mastodon/views/common.py:93
 #, python-brace-format
 msgid "Login information updated as {handle}."
-msgstr ""
+msgstr "Inloggningsuppgifterna uppdaterades till {handle}."
 
 #: mastodon/views/common.py:103 mastodon/views/common.py:107
 #: mastodon/views/common.py:116
 msgid "Disconnect identity failed"
-msgstr ""
+msgstr "Det gick inte att koppla bort identiteten"
 
 #: mastodon/views/common.py:117
 msgid "You cannot disconnect last login identity."
-msgstr ""
+msgstr "Du kan inte koppla bort din sista inloggningsidentitet."
 
 #: mastodon/views/common.py:126
 #, python-brace-format
 msgid "Login information about {handle} has been removed."
-msgstr ""
+msgstr "Inloggningsuppgifterna för {handle} har tagits bort."
 
 #: mastodon/views/email.py:39
 msgid "Invalid email address"
@@ -7331,127 +7345,127 @@ msgstr "Ogiltig e-postadress"
 
 #: mastodon/views/email.py:46
 msgid "Unable to register with this email address"
-msgstr ""
+msgstr "Det gick inte att registrera med den här e-postadressen"
 
 #: mastodon/views/email.py:47
 msgid "Please use a different email address."
-msgstr ""
+msgstr "Använd en annan e-postadress."
 
 #: mastodon/views/email.py:54
 msgid "Verification"
-msgstr ""
+msgstr "Verifiering"
 
 #: mastodon/views/email.py:56 users/templates/users/verify.html:20
 msgid "Verification email is being sent, please check your inbox."
-msgstr ""
+msgstr "Verifieringsmeddelandet skickas. Kontrollera din inkorg."
 
 #: mastodon/views/email.py:88
 msgid "Invalid verification code"
-msgstr ""
+msgstr "Ogiltig verifieringskod"
 
 #: mastodon/views/mastodon.py:25 mastodon/views/mastodon.py:57
 msgid "Mastodon login is disabled."
-msgstr ""
+msgstr "Mastodon-inloggning är avstängd."
 
 #: mastodon/views/mastodon.py:28
 msgid "Missing instance domain"
-msgstr ""
+msgstr "Instansens domän saknas"
 
 #: mastodon/views/mastodon.py:46
 msgid "Error connecting to instance"
-msgstr ""
+msgstr "Det gick inte att ansluta till instansen"
 
 #: mastodon/views/mastodon.py:63
 msgid "Invalid response from Fediverse instance."
-msgstr ""
+msgstr "Ogiltigt svar från instansen i fediversum."
 
 #: mastodon/views/mastodon.py:71 mastodon/views/threads.py:66
 msgid "Invalid OAuth state. Please try again."
-msgstr ""
+msgstr "Ogiltigt OAuth-tillstånd. Försök igen."
 
 #: mastodon/views/mastodon.py:78
 msgid "Invalid cookie data."
-msgstr ""
+msgstr "Ogiltiga kakuppgifter."
 
 #: mastodon/views/mastodon.py:83
 msgid "Invalid instance domain"
-msgstr ""
+msgstr "Ogiltig instansdomän"
 
 #: mastodon/views/mastodon.py:88
 msgid "Invalid token from Fediverse instance."
-msgstr ""
+msgstr "Ogiltig token från instansen i fediversum."
 
 #: mastodon/views/mastodon.py:95
 msgid "Invalid account data from Fediverse instance."
-msgstr ""
+msgstr "Ogiltiga kontouppgifter från instansen i fediversum."
 
 #: mastodon/views/threads.py:71
 msgid "Invalid account data from Threads."
-msgstr ""
+msgstr "Ogiltiga kontouppgifter från Threads."
 
 #: mastodon/views/threads.py:149
 msgid "Data deletion completed"
-msgstr ""
+msgstr "Databorttagningen är klar"
 
 #: mastodon/views/threads.py:151
 #, python-brace-format
 msgid "Data linked to your Threads account has been deleted. Confirmation code: {code}"
-msgstr ""
+msgstr "Uppgifter kopplade till ditt Threads-konto har tagits bort. Bekräftelsekod: {code}"
 
 #: social/templates/_article_teaser.html:10
 #, python-format
 msgid "%(counter)s word"
 msgid_plural "%(counter)s words"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(counter)s ord"
+msgstr[1] "%(counter)s ord"
 
 #: social/templates/_compose_menu.html:19
 msgid "New post"
-msgstr ""
+msgstr "Nytt inlägg"
 
 #: social/templates/_compose_menu.html:20
 msgid "Share a short note"
-msgstr ""
+msgstr "Dela en kort anteckning"
 
 #: social/templates/_compose_menu.html:30
 msgid "New article"
-msgstr ""
+msgstr "Ny artikel"
 
 #: social/templates/_compose_menu.html:31
 msgid "Write a longer piece with a title"
-msgstr ""
+msgstr "Skriv en längre text med titel"
 
 #: social/templates/_event_mark_group.html:26
 #, python-format
 msgid "marked %(counter)s item"
 msgid_plural "marked %(counter)s items"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "markerade %(counter)s objekt"
+msgstr[1] "markerade %(counter)s objekt"
 
 #: social/templates/_event_post.html:20
 msgid "boosted"
-msgstr ""
+msgstr "delade"
 
 #: social/templates/_event_post.html:77
 msgid "wrote a note"
-msgstr ""
+msgstr "skrev en anteckning"
 
 #: social/templates/_event_post.html:86
 msgid "replying to"
-msgstr ""
+msgstr "som svar på"
 
 #: social/templates/_post_action_menu.html:5
 msgid "More"
-msgstr ""
+msgstr "Mer"
 
 #: social/templates/_remote_article_teaser.html:11
 #: social/templates/_remote_article_teaser.html:30
 msgid "Untitled article"
-msgstr ""
+msgstr "Artikel utan titel"
 
 #: social/templates/event/boosted.html:2
 msgid "boosted your post"
-msgstr ""
+msgstr "delade ditt inlägg"
 
 #: social/templates/event/boosted_article.html:2
 #, python-format
@@ -7459,6 +7473,8 @@ msgid ""
 "\n"
 "boosted your article <a href=\"%(piece_url)s\">%(piece_title)s</a>\n"
 msgstr ""
+"\n"
+"delade din artikel <a href=\"%(piece_url)s\">%(piece_title)s</a>\n"
 
 #: social/templates/event/boosted_collection.html:2
 #, python-format
@@ -7466,6 +7482,8 @@ msgid ""
 "\n"
 "boosted your collection <a href=\"%(piece_url)s\">%(piece_title)s</a>\n"
 msgstr ""
+"\n"
+"delade din samling <a href=\"%(piece_url)s\">%(piece_title)s</a>\n"
 
 #: social/templates/event/boosted_comment.html:3
 #, python-format
@@ -7473,6 +7491,8 @@ msgid ""
 "\n"
 "boosted your comment on <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 msgstr ""
+"\n"
+"delade din kommentar till <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 
 #: social/templates/event/boosted_note.html:3
 #, python-format
@@ -7480,6 +7500,8 @@ msgid ""
 "\n"
 "boosted your note on <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 msgstr ""
+"\n"
+"delade din anteckning om <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 
 #: social/templates/event/boosted_rating.html:3
 #, python-format
@@ -7487,6 +7509,8 @@ msgid ""
 "\n"
 "boosted your rating on <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 msgstr ""
+"\n"
+"delade ditt betyg på <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 
 #: social/templates/event/boosted_review.html:2
 #, python-format
@@ -7494,6 +7518,8 @@ msgid ""
 "\n"
 "boosted your review <a href=\"%(piece_url)s\">%(piece_title)s</a> on <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 msgstr ""
+"\n"
+"delade din recension <a href=\"%(piece_url)s\">%(piece_title)s</a> om <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 
 #: social/templates/event/boosted_shelfmember.html:3
 #, python-format
@@ -7501,18 +7527,20 @@ msgid ""
 "\n"
 "boosted your mark on <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 msgstr ""
+"\n"
+"delade din markering av <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 
 #: social/templates/event/follow_requested.html:3
 msgid "requested to follow you"
-msgstr ""
+msgstr "ville följa dig"
 
 #: social/templates/event/followed.html:3
 msgid "followed you"
-msgstr ""
+msgstr "började följa dig"
 
 #: social/templates/event/liked.html:2
 msgid "liked your post"
-msgstr ""
+msgstr "gillade ditt inlägg"
 
 #: social/templates/event/liked_article.html:2
 #, python-format
@@ -7520,6 +7548,8 @@ msgid ""
 "\n"
 "liked your article <a href=\"%(piece_url)s\">%(piece_title)s</a>\n"
 msgstr ""
+"\n"
+"gillade din artikel <a href=\"%(piece_url)s\">%(piece_title)s</a>\n"
 
 #: social/templates/event/liked_collection.html:2
 #, python-format
@@ -7527,6 +7557,8 @@ msgid ""
 "\n"
 "liked your collection <a href=\"%(piece_url)s\">%(piece_title)s</a>\n"
 msgstr ""
+"\n"
+"gillade din samling <a href=\"%(piece_url)s\">%(piece_title)s</a>\n"
 
 #: social/templates/event/liked_comment.html:3
 #, python-format
@@ -7534,6 +7566,8 @@ msgid ""
 "\n"
 "liked your comment on <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 msgstr ""
+"\n"
+"gillade din kommentar till <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 
 #: social/templates/event/liked_note.html:3
 #, python-format
@@ -7541,6 +7575,8 @@ msgid ""
 "\n"
 "liked your note on <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 msgstr ""
+"\n"
+"gillade din anteckning om <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 
 #: social/templates/event/liked_rating.html:3
 #, python-format
@@ -7548,6 +7584,8 @@ msgid ""
 "\n"
 "liked your rating on <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 msgstr ""
+"\n"
+"gillade ditt betyg på <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 
 #: social/templates/event/liked_review.html:2
 #, python-format
@@ -7555,6 +7593,8 @@ msgid ""
 "\n"
 "liked your review <a href=\"%(piece_url)s\">%(piece_title)s</a> on <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 msgstr ""
+"\n"
+"gillade din recension <a href=\"%(piece_url)s\">%(piece_title)s</a> om <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 
 #: social/templates/event/liked_shelfmember.html:3
 #, python-format
@@ -7562,10 +7602,12 @@ msgid ""
 "\n"
 "liked your mark on <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 msgstr ""
+"\n"
+"gillade din markering av <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 
 #: social/templates/event/mentioned.html:2
 msgid "mentioned you"
-msgstr ""
+msgstr "omnämnde dig"
 
 #: social/templates/event/mentioned_article.html:2
 #, python-format
@@ -7573,6 +7615,8 @@ msgid ""
 "\n"
 "replied to your article <a href=\"%(piece_url)s\">%(piece_title)s</a>\n"
 msgstr ""
+"\n"
+"svarade på din artikel <a href=\"%(piece_url)s\">%(piece_title)s</a>\n"
 
 #: social/templates/event/mentioned_collection.html:2
 #, python-format
@@ -7580,6 +7624,8 @@ msgid ""
 "\n"
 "replied to your collection <a href=\"%(piece_url)s\">%(piece_title)s</a>\n"
 msgstr ""
+"\n"
+"svarade på din samling <a href=\"%(piece_url)s\">%(piece_title)s</a>\n"
 
 #: social/templates/event/mentioned_comment.html:3
 #, python-format
@@ -7587,6 +7633,8 @@ msgid ""
 "\n"
 "replied to your comment on <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 msgstr ""
+"\n"
+"svarade på din kommentar till <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 
 #: social/templates/event/mentioned_note.html:3
 #, python-format
@@ -7594,6 +7642,8 @@ msgid ""
 "\n"
 "replied to your note on <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 msgstr ""
+"\n"
+"svarade på din anteckning om <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 
 #: social/templates/event/mentioned_rating.html:3
 #, python-format
@@ -7601,6 +7651,8 @@ msgid ""
 "\n"
 "replied to your rating on <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 msgstr ""
+"\n"
+"svarade på ditt betyg på <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 
 #: social/templates/event/mentioned_review.html:2
 #, python-format
@@ -7608,6 +7660,8 @@ msgid ""
 "\n"
 "replied to your review <a href=\"%(piece_url)s\">%(piece_title)s</a> on <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 msgstr ""
+"\n"
+"svarade på din recension <a href=\"%(piece_url)s\">%(piece_title)s</a> om <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 
 #: social/templates/event/mentioned_shelfmember.html:3
 #, python-format
@@ -7615,40 +7669,42 @@ msgid ""
 "\n"
 "replied to your mark on <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 msgstr ""
+"\n"
+"svarade på din markering av <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 
 #: social/templates/feed.html:19 social/templates/notification.html:35
 #: users/templates/users/preferences.html:40
 msgid "Activities"
-msgstr ""
+msgstr "Aktiviteter"
 
 #: social/templates/feed.html:34
 msgid "Feeds"
-msgstr ""
+msgstr "Flöden"
 
 #: social/templates/feed.html:45 social/templates/feed.html:47
 msgid "Marks and reviews"
-msgstr ""
+msgstr "Markeringar och recensioner"
 
 #: social/templates/feed.html:53 social/templates/feed.html:55
 msgid "Local"
-msgstr ""
+msgstr "Lokalt"
 
 #: social/templates/feed.html:62 social/templates/feed.html:64
 msgid "World"
-msgstr ""
+msgstr "Världen"
 
 #: social/templates/feed_events.html:27
 msgid "No matching activities."
-msgstr ""
+msgstr "Inga matchande aktiviteter."
 
 #: social/templates/feed_events.html:29
 msgid "No public activities yet."
-msgstr ""
+msgstr "Inga offentliga aktiviteter än."
 
 #: social/templates/feed_events.html:34
 #, python-format
 msgid "Find and mark some books/movies/podcasts/games, <a href=\"%(import_url)s\">import your data</a> from Goodreads/Letterboxd/Douban, follow some fellow %(site_name)s users on the fediverse, so their recent activities and yours will show up here."
-msgstr ""
+msgstr "Hitta och markera böcker, filmer, poddar eller spel, <a href=\"%(import_url)s\">importera dina uppgifter</a> från Goodreads, Letterboxd eller Douban och följ andra %(site_name)s-användare på fediversum, så visas era senaste aktiviteter här."
 
 #: social/templates/feed_events.html:43 users/templates/users/account.html:447
 #: users/templates/users/data.html:89 users/templates/users/data.html:141
@@ -7658,24 +7714,24 @@ msgstr ""
 #: users/templates/users/data.html:632
 #: users/templates/users/steam_import.html:140
 msgid "Import"
-msgstr ""
+msgstr "Importera"
 
 #: social/templates/notification.html:22
 #, python-format
 msgid "%(count)s unread"
-msgstr ""
+msgstr "%(count)s olästa"
 
 #: social/templates/notification.html:52 social/templates/notification.html:54
 msgid "Mentions"
-msgstr ""
+msgstr "Omnämnanden"
 
 #: social/templates/notification.html:59 social/templates/notification.html:61
 msgid "Follows"
-msgstr ""
+msgstr "Följer"
 
 #: social/templates/post_question.html:6
 msgid "Poll options"
-msgstr ""
+msgstr "Svarsalternativ i omröstningen"
 
 #: social/templates/post_question.html:21
 msgid "Poll has ended."
