@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-03 13:46-0400\n"
-"PO-Revision-Date: 2026-12-28 12:19+0000\n"
+"PO-Revision-Date: 2026-12-28 13:54+0000\n"
 "Last-Translator: Daniel Nylander <yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/neodb/neodb/sv/>\n"
 "Language: sv\n"
@@ -49,7 +49,7 @@ msgstr "portugisiska"
 
 #: boofilsic/settings.py:511
 msgid "Brazilian Portuguese"
-msgstr ""
+msgstr "Brasiliansk portugisiska"
 
 #: boofilsic/settings.py:512 common/models/lang.py:318
 msgid "Simplified Chinese"
@@ -61,114 +61,114 @@ msgstr "traditionell kinesiska"
 
 #: catalog/forms.py:35 catalog/models/item.py:423
 msgid "Primary ID Type"
-msgstr ""
+msgstr "Primär ID-typ"
 
 #: catalog/forms.py:40 catalog/models/item.py:426
 msgid "Primary ID Value"
-msgstr ""
+msgstr "Primärt ID-värde"
 
 #: catalog/forms.py:177
 msgid "Invalid date, expecting YYYY, YYYY-MM or YYYY-MM-DD."
-msgstr ""
+msgstr "Ogiltigt datum. Förväntat format är YYYY, YYYY-MM eller YYYY-MM-DD."
 
 #: catalog/models/book.py:141 catalog/models/book.py:160
 #: catalog/models/common.py:290 catalog/models/common.py:308
 msgid "locale"
-msgstr ""
+msgstr "lokalinställning"
 
 #: catalog/models/book.py:144 catalog/models/book.py:163
 #: catalog/models/common.py:293 catalog/models/common.py:313
 msgid "text content"
-msgstr ""
+msgstr "textinnehåll"
 
 #: catalog/models/book.py:179
 msgid "Paperback"
-msgstr ""
+msgstr "Pocket"
 
 #: catalog/models/book.py:180
 msgid "Hardcover"
-msgstr ""
+msgstr "Inbunden"
 
 #: catalog/models/book.py:181
 msgid "eBook"
-msgstr ""
+msgstr "E-bok"
 
 #: catalog/models/book.py:182
 msgid "Audiobook"
-msgstr ""
+msgstr "Ljudbok"
 
 #: catalog/models/book.py:184
 msgid "Web Fiction"
-msgstr ""
+msgstr "Webbpublicerad skönlitteratur"
 
 #: catalog/models/book.py:185 catalog/models/game.py:38
 msgid "Other"
-msgstr ""
+msgstr "Annat"
 
 #: catalog/models/book.py:262
 msgid "subtitle"
-msgstr ""
+msgstr "undertitel"
 
 #: catalog/models/book.py:272 catalog/models/movie.py:120
 #: catalog/models/performance.py:385 catalog/models/tv.py:213
 #: catalog/models/tv.py:440
 msgid "original title"
-msgstr ""
+msgstr "originaltitel"
 
 #: catalog/models/book.py:276
 msgid "other title"
-msgstr ""
+msgstr "annan titel"
 
 #: catalog/models/book.py:282 catalog/models/book.py:567
 #: catalog/models/item.py:229
 msgid "author"
-msgstr ""
+msgstr "författare"
 
 #: catalog/models/book.py:289 catalog/models/item.py:230
 msgid "translator"
-msgstr ""
+msgstr "översättare"
 
 #: catalog/models/book.py:296 catalog/templates/edition.html:25
 msgid "book format"
-msgstr ""
+msgstr "bokformat"
 
 #: catalog/models/book.py:303 catalog/models/game.py:135
 #: catalog/models/item.py:244 catalog/models/music.py:142
 msgid "publisher"
-msgstr ""
+msgstr "förlag"
 
 #: catalog/models/book.py:310
 msgid "publication year"
-msgstr ""
+msgstr "utgivningsår"
 
 #: catalog/models/book.py:316
 msgid "publication month"
-msgstr ""
+msgstr "utgivningsmånad"
 
 #: catalog/models/book.py:321
 msgid "binding"
-msgstr ""
+msgstr "bindning"
 
 #: catalog/models/book.py:322
 msgid "pages"
-msgstr ""
+msgstr "sidor"
 
 #: catalog/models/book.py:323 catalog/templates/edition.html:44
 msgid "series"
-msgstr ""
+msgstr "serie"
 
 #: catalog/models/book.py:324 catalog/templates/edition.html:64
 msgid "contents"
-msgstr ""
+msgstr "innehåll"
 
 #: catalog/models/book.py:325 catalog/templates/edition.html:50
 msgid "price"
-msgstr ""
+msgstr "pris"
 
 #: catalog/models/book.py:326 catalog/models/item.py:255
 #: catalog/templates/edition.html:33
 msgid "imprint"
-msgstr ""
+msgstr "utgivningsetikett"
 
 #: catalog/models/common.py:26 common/models/lang.py:258
 msgid "Unknown"
@@ -176,424 +176,424 @@ msgstr "Okänd"
 
 #: catalog/models/common.py:27
 msgid "Douban"
-msgstr ""
+msgstr "Douban"
 
 #: catalog/models/common.py:28 catalog/models/common.py:83
 msgid "Goodreads"
-msgstr ""
+msgstr "Goodreads"
 
 #: catalog/models/common.py:29 catalog/models/common.py:85
 msgid "Google Books"
-msgstr ""
+msgstr "Google Books"
 
 #: catalog/models/common.py:30
 msgid "BooksTW"
-msgstr ""
+msgstr "BooksTW"
 
 #: catalog/models/common.py:31 catalog/models/common.py:95
 #: catalog/models/common.py:97
 msgid "Bibliotek.dk"
-msgstr ""
+msgstr "Bibliotek.dk"
 
 #: catalog/models/common.py:32 catalog/models/common.py:96
 msgid "eReolen.dk"
-msgstr ""
+msgstr "eReolen.dk"
 
 #: catalog/models/common.py:33 catalog/models/common.py:78
 #: catalog/templates/movie.html:41 catalog/templates/people.html:39
 #: catalog/templates/tvseason.html:58 catalog/templates/tvshow.html:53
 msgid "IMDb"
-msgstr ""
+msgstr "IMDb"
 
 #: catalog/models/common.py:34
 msgid "TMDB"
-msgstr ""
+msgstr "TMDB"
 
 #: catalog/models/common.py:35 catalog/models/common.py:99
 msgid "Bandcamp"
-msgstr ""
+msgstr "Bandcamp"
 
 #: catalog/models/common.py:36
 msgid "Spotify"
-msgstr ""
+msgstr "Spotify"
 
 #: catalog/models/common.py:37
 msgid "IGDB"
-msgstr ""
+msgstr "IGDB"
 
 #: catalog/models/common.py:38
 msgid "Steam"
-msgstr ""
+msgstr "Steam"
 
 #: catalog/models/common.py:39 catalog/models/common.py:119
 msgid "itch.io"
-msgstr ""
+msgstr "itch.io"
 
 #: catalog/models/common.py:40 catalog/models/common.py:120
 msgid "Bangumi"
-msgstr ""
+msgstr "Bangumi"
 
 #: catalog/models/common.py:41
 msgid "BGG"
-msgstr ""
+msgstr "BGG"
 
 #: catalog/models/common.py:42 catalog/models/common.py:121
 msgid "Apple Podcast"
-msgstr ""
+msgstr "Apple Podcasts"
 
 #: catalog/models/common.py:43
 msgid "RSS"
-msgstr ""
+msgstr "RSS"
 
 #: catalog/models/common.py:44
 msgid "Discogs"
-msgstr ""
+msgstr "Discogs"
 
 #: catalog/models/common.py:45 catalog/models/common.py:122
 msgid "Apple Music"
-msgstr ""
+msgstr "Apple Music"
 
 #: catalog/models/common.py:46 catalog/models/common.py:124
 msgid "Fediverse"
-msgstr ""
+msgstr "Fediverse"
 
 #: catalog/models/common.py:47 catalog/models/common.py:125
 msgid "Qidian"
-msgstr ""
+msgstr "Qidian"
 
 #: catalog/models/common.py:48 catalog/models/common.py:126
 msgid "Ypshuo"
-msgstr ""
+msgstr "Ypshuo"
 
 #: catalog/models/common.py:49 catalog/models/common.py:127
 msgid "Archive of Our Own"
-msgstr ""
+msgstr "Archive of Our Own"
 
 #: catalog/models/common.py:50 catalog/models/common.py:128
 msgid "JinJiang"
-msgstr ""
+msgstr "JinJiang"
 
 #: catalog/models/common.py:51 catalog/models/common.py:68
 msgid "WikiData"
-msgstr ""
+msgstr "WikiData"
 
 #: catalog/models/common.py:52 catalog/models/common.py:129
 msgid "Open Library"
-msgstr ""
+msgstr "Open Library"
 
 #: catalog/models/common.py:53
 msgid "MusicBrainz"
-msgstr ""
+msgstr "MusicBrainz"
 
 #: catalog/models/common.py:54
 msgid "WorldCat"
-msgstr ""
+msgstr "WorldCat"
 
 #: catalog/models/common.py:55 catalog/models/common.py:131
 msgid "MobyGames"
-msgstr ""
+msgstr "MobyGames"
 
 #: catalog/models/common.py:56 catalog/models/common.py:132
 msgid "StoryGraph"
-msgstr ""
+msgstr "StoryGraph"
 
 #: catalog/models/common.py:57 catalog/models/common.py:123
 msgid "YouTube Music"
-msgstr ""
+msgstr "YouTube Music"
 
 #: catalog/models/common.py:58
 msgid "RateYourMusic"
-msgstr ""
+msgstr "RateYourMusic"
 
 #: catalog/models/common.py:59
 msgid "AniList"
-msgstr ""
+msgstr "AniList"
 
 #: catalog/models/common.py:60
 msgid "Readmoo"
-msgstr ""
+msgstr "Readmoo"
 
 #: catalog/models/common.py:61
 msgid "MyAnimeList"
-msgstr ""
+msgstr "MyAnimeList"
 
 #: catalog/models/common.py:62 catalog/models/common.py:143
 msgid "MangaUpdates"
-msgstr ""
+msgstr "MangaUpdates"
 
 #: catalog/models/common.py:63
 msgid "TheTVDB"
-msgstr ""
+msgstr "TheTVDB"
 
 #: catalog/models/common.py:64
 msgid "BnF"
-msgstr ""
+msgstr "BnF"
 
 #: catalog/models/common.py:69
 msgid "ISBN10"
-msgstr ""
+msgstr "ISBN10"
 
 #: catalog/models/common.py:70 catalog/templates/edition.html:18
 msgid "ISBN"
-msgstr ""
+msgstr "ISBN"
 
 #: catalog/models/common.py:71
 msgid "ASIN"
-msgstr ""
+msgstr "ASIN"
 
 #: catalog/models/common.py:72
 msgid "ISSN"
-msgstr ""
+msgstr "ISSN"
 
 #: catalog/models/common.py:73
 msgid "CUBN"
-msgstr ""
+msgstr "CUBN"
 
 #: catalog/models/common.py:74
 msgid "ISRC"
-msgstr ""
+msgstr "ISRC"
 
 #: catalog/models/common.py:75
 msgid "GTIN UPC EAN"
-msgstr ""
+msgstr "GTIN UPC EAN"
 
 #: catalog/models/common.py:76
 msgid "OCLC Number"
-msgstr ""
+msgstr "OCLC-nummer"
 
 #: catalog/models/common.py:77
 msgid "RSS Feed URL"
-msgstr ""
+msgstr "RSS-flödets webbadress"
 
 #: catalog/models/common.py:79
 msgid "TMDB TV Series"
-msgstr ""
+msgstr "TMDB TV-serie"
 
 #: catalog/models/common.py:80
 msgid "TMDB TV Season"
-msgstr ""
+msgstr "TMDB TV-säsong"
 
 #: catalog/models/common.py:81
 msgid "TMDB TV Episode"
-msgstr ""
+msgstr "TMDB TV-avsnitt"
 
 #: catalog/models/common.py:82
 msgid "TMDB Movie"
-msgstr ""
+msgstr "TMDB film"
 
 #: catalog/models/common.py:84
 msgid "Goodreads Work"
-msgstr ""
+msgstr "Goodreads verk"
 
 #: catalog/models/common.py:86
 msgid "Douban Book"
-msgstr ""
+msgstr "Douban bok"
 
 #: catalog/models/common.py:87
 msgid "Douban Book Work"
-msgstr ""
+msgstr "Douban bokverk"
 
 #: catalog/models/common.py:88
 msgid "Douban Movie"
-msgstr ""
+msgstr "Douban film"
 
 #: catalog/models/common.py:89
 msgid "Douban Music"
-msgstr ""
+msgstr "Douban musik"
 
 #: catalog/models/common.py:90
 msgid "Douban Game"
-msgstr ""
+msgstr "Douban spel"
 
 #: catalog/models/common.py:91
 msgid "Douban Drama"
-msgstr ""
+msgstr "Douban drama"
 
 #: catalog/models/common.py:92
 msgid "Douban Drama Version"
-msgstr ""
+msgstr "Douban dramaversion"
 
 #: catalog/models/common.py:93
 msgid "BooksTW Book"
-msgstr ""
+msgstr "BooksTW bok"
 
 #: catalog/models/common.py:94
 msgid "Readmoo Book"
-msgstr ""
+msgstr "Readmoo bok"
 
 #: catalog/models/common.py:98
 msgid "BnF Catalogue"
-msgstr ""
+msgstr "BnF katalog"
 
 #: catalog/models/common.py:100
 msgid "Spotify Album"
-msgstr ""
+msgstr "Spotify album"
 
 #: catalog/models/common.py:101
 msgid "Spotify Podcast"
-msgstr ""
+msgstr "Spotify podd"
 
 #: catalog/models/common.py:102
 msgid "Discogs Release"
-msgstr ""
+msgstr "Discogs utgåva"
 
 #: catalog/models/common.py:103
 msgid "Discogs Master"
-msgstr ""
+msgstr "Discogs masterutgåva"
 
 #: catalog/models/common.py:106
 msgid "MusicBrainz Release Group"
-msgstr ""
+msgstr "MusicBrainz utgåvegrupp"
 
 #: catalog/models/common.py:108
 msgid "MusicBrainz Release"
-msgstr ""
+msgstr "MusicBrainz utgåva"
 
 #: catalog/models/common.py:109
 msgid "MusicBrainz Artist"
-msgstr ""
+msgstr "MusicBrainz artist"
 
 #: catalog/models/common.py:110
 msgid "Douban Personage"
-msgstr ""
+msgstr "Douban person"
 
 #: catalog/models/common.py:111
 msgid "Goodreads Author"
-msgstr ""
+msgstr "Goodreads författare"
 
 #: catalog/models/common.py:112
 msgid "Spotify Artist"
-msgstr ""
+msgstr "Spotify artist"
 
 #: catalog/models/common.py:113
 msgid "TMDB Person"
-msgstr ""
+msgstr "TMDB person"
 
 #: catalog/models/common.py:114
 msgid "Open Library Author"
-msgstr ""
+msgstr "Open Library författare"
 
 #: catalog/models/common.py:115
 msgid "IGDB Company"
-msgstr ""
+msgstr "IGDB företag"
 
 #: catalog/models/common.py:116
 msgid "IGDB Game"
-msgstr ""
+msgstr "IGDB spel"
 
 #: catalog/models/common.py:117
 msgid "BGG Boardgame"
-msgstr ""
+msgstr "BGG brädspel"
 
 #: catalog/models/common.py:118
 msgid "Steam Game"
-msgstr ""
+msgstr "Steam spel"
 
 #: catalog/models/common.py:130
 msgid "Open Library Work"
-msgstr ""
+msgstr "Open Library verk"
 
 #: catalog/models/common.py:133
 msgid "RateYourMusic Release"
-msgstr ""
+msgstr "RateYourMusic utgåva"
 
 #: catalog/models/common.py:137
 msgid "AniList Anime"
-msgstr ""
+msgstr "AniList anime"
 
 #: catalog/models/common.py:138
 msgid "AniList Manga"
-msgstr ""
+msgstr "AniList manga"
 
 #: catalog/models/common.py:139
 msgid "MyAnimeList Anime"
-msgstr ""
+msgstr "MyAnimeList anime"
 
 #: catalog/models/common.py:140
 msgid "MyAnimeList Manga"
-msgstr ""
+msgstr "MyAnimeList manga"
 
 #: catalog/models/common.py:146
 msgid "TheTVDB Series"
-msgstr ""
+msgstr "TheTVDB serie"
 
 #: catalog/models/common.py:147
 msgid "TheTVDB Season"
-msgstr ""
+msgstr "TheTVDB säsong"
 
 #: catalog/models/common.py:148
 msgid "TheTVDB Episode"
-msgstr ""
+msgstr "TheTVDB avsnitt"
 
 #: catalog/models/common.py:149
 msgid "TheTVDB Movie"
-msgstr ""
+msgstr "TheTVDB film"
 
 #: catalog/models/common.py:150
 msgid "TheTVDB Person"
-msgstr ""
+msgstr "TheTVDB person"
 
 #: catalog/models/common.py:172
 msgid "Edition"
-msgstr ""
+msgstr "Utgåva"
 
 #: catalog/models/common.py:173 catalog/templates/_sidebar_edit.html:289
 msgid "Work"
-msgstr ""
+msgstr "Verk"
 
 #: catalog/models/common.py:174
 msgid "TV Series"
-msgstr ""
+msgstr "TV-serie"
 
 #: catalog/models/common.py:175 catalog/templates/_sidebar_edit.html:202
 #: catalog/views/edit.py:381
 msgid "TV Season"
-msgstr ""
+msgstr "TV-säsong"
 
 #: catalog/models/common.py:176
 msgid "TV Episode"
-msgstr ""
+msgstr "TV-avsnitt"
 
 #: catalog/models/common.py:177 catalog/models/common.py:193
 #: catalog/models/common.py:207 catalog/templates/_sidebar_edit.html:196
 #: catalog/views/edit.py:380 journal/templates/_sidebar_user_mark_list.html:35
 #: journal/templates/_sidebar_user_tag_filter.html:27
 msgid "Movie"
-msgstr ""
+msgstr "Film"
 
 #: catalog/models/common.py:178
 msgid "Album"
-msgstr ""
+msgstr "Album"
 
 #: catalog/models/common.py:179 catalog/models/common.py:196
 #: catalog/models/common.py:210 common/templates/_header.html:53
 #: journal/templates/_sidebar_user_mark_list.html:48
 #: journal/templates/_sidebar_user_tag_filter.html:39
 msgid "Game"
-msgstr ""
+msgstr "Spel"
 
 #: catalog/models/common.py:180
 msgid "Podcast Program"
-msgstr ""
+msgstr "Poddserie"
 
 #: catalog/models/common.py:181
 msgid "Podcast Episode"
-msgstr ""
+msgstr "Poddavsnitt"
 
 #: catalog/models/common.py:182 catalog/models/common.py:198
 #: catalog/models/common.py:212 common/templates/_header.html:57
 #: journal/templates/_sidebar_user_mark_list.html:52
 #: journal/templates/_sidebar_user_tag_filter.html:43
 msgid "Performance"
-msgstr ""
+msgstr "Framförande"
 
 #: catalog/models/common.py:183 catalog/templates/performance.html:42
 msgid "Production"
-msgstr ""
+msgstr "Produktion"
 
 #: catalog/models/common.py:184
 msgid "Exhibition"
-msgstr ""
+msgstr "Utställning"
 
 #: catalog/models/common.py:185 catalog/models/common.py:202
 #: journal/templates/collection.html:30 journal/templates/collection.html:41
@@ -602,24 +602,24 @@ msgstr ""
 #: journal/templates/profile.html:160 journal/templates/profile.html:165
 #: journal/views/collection.py:448 journal/views/profile.py:434
 msgid "Collection"
-msgstr ""
+msgstr "Samling"
 
 #: catalog/models/common.py:188 catalog/models/common.py:201
 msgid "Person / Organization"
-msgstr ""
+msgstr "Person / organisation"
 
 #: catalog/models/common.py:192 catalog/models/common.py:206
 #: common/templates/_header.html:37
 #: journal/templates/_sidebar_user_mark_list.html:32
 #: journal/templates/_sidebar_user_tag_filter.html:24
 msgid "Book"
-msgstr ""
+msgstr "Bok"
 
 #: catalog/models/common.py:194 catalog/models/common.py:208
 #: journal/templates/_sidebar_user_mark_list.html:38
 #: journal/templates/_sidebar_user_tag_filter.html:30
 msgid "TV"
-msgstr ""
+msgstr "TV"
 
 #: catalog/models/common.py:195 catalog/models/common.py:209
 #: catalog/templates/search_header.html:49
@@ -627,126 +627,126 @@ msgstr ""
 #: journal/templates/_sidebar_user_mark_list.html:45
 #: journal/templates/_sidebar_user_tag_filter.html:36
 msgid "Music"
-msgstr ""
+msgstr "Musik"
 
 #: catalog/models/common.py:197 catalog/models/common.py:211
 #: catalog/templates/_sidebar_edit.html:213 common/templates/_header.html:45
 #: journal/templates/_sidebar_user_mark_list.html:42
 #: journal/templates/_sidebar_user_tag_filter.html:33
 msgid "Podcast"
-msgstr ""
+msgstr "Podd"
 
 #: catalog/models/common.py:356 catalog/templates/_genre_list.html:5
 msgid "genre"
-msgstr ""
+msgstr "genre"
 
 #: catalog/models/common.py:394
 msgid "origin country"
-msgstr ""
+msgstr "ursprungsland"
 
 #: catalog/models/common.py:423 catalog/templates/album.html:33
 msgid "album type"
-msgstr ""
+msgstr "albumtyp"
 
 #: catalog/models/common.py:427 catalog/templates/_platform_list.html:5
 msgid "platform"
-msgstr ""
+msgstr "plattform"
 
 #: catalog/models/common.py:431
 msgid "media format"
-msgstr ""
+msgstr "medieformat"
 
 #: catalog/models/common.py:436 catalog/templates/_language_list.html:5
 #: users/models/user.py:144
 msgid "language"
-msgstr ""
+msgstr "språk"
 
 #: catalog/models/creator.py:26
 msgid "pending"
-msgstr ""
+msgstr "väntar"
 
 #: catalog/models/creator.py:27
 msgid "verified"
-msgstr ""
+msgstr "verifierad"
 
 #: catalog/models/creator.py:28
 msgid "failed"
-msgstr ""
+msgstr "misslyckades"
 
 #: catalog/models/creator.py:31
 msgid "no feed url available for this item"
-msgstr ""
+msgstr "ingen flödesadress finns för objektet"
 
 #: catalog/models/creator.py:32
 msgid "unable to fetch or parse the feed"
-msgstr ""
+msgstr "det gick inte att hämta eller tolka flödet"
 
 #: catalog/models/creator.py:33
 msgid "no audio episode found in the feed"
-msgstr ""
+msgstr "inget ljudavsnitt hittades i flödet"
 
 #: catalog/models/creator.py:36
 msgid "no matching identity found in the feed or its linked website"
-msgstr ""
+msgstr "ingen matchande identitet hittades i flödet eller på den länkade webbplatsen"
 
 #: catalog/models/game.py:30
 msgid "Main Game"
-msgstr ""
+msgstr "Huvudspel"
 
 #: catalog/models/game.py:31
 msgid "Expansion"
-msgstr ""
+msgstr "Expansion"
 
 #: catalog/models/game.py:32
 msgid "Downloadable Content"
-msgstr ""
+msgstr "Nedladdningsbart innehåll"
 
 #: catalog/models/game.py:33
 msgid "Mod"
-msgstr ""
+msgstr "Modifikation"
 
 #: catalog/models/game.py:34
 msgid "Bundle"
-msgstr ""
+msgstr "Paket"
 
 #: catalog/models/game.py:35
 msgid "Remaster"
-msgstr ""
+msgstr "Remastrad utgåva"
 
 #: catalog/models/game.py:36
 msgid "Remake"
-msgstr ""
+msgstr "Nyversion"
 
 #: catalog/models/game.py:37
 msgid "Special Edition"
-msgstr ""
+msgstr "Specialutgåva"
 
 #: catalog/models/game.py:111 catalog/models/item.py:236
 msgid "designer"
-msgstr ""
+msgstr "speldesigner"
 
 #: catalog/models/game.py:119 catalog/models/item.py:235
 #: catalog/models/music.py:134
 msgid "artist"
-msgstr ""
+msgstr "artist"
 
 #: catalog/models/game.py:127 catalog/models/item.py:245
 msgid "developer"
-msgstr ""
+msgstr "utvecklare"
 
 #: catalog/models/game.py:143 catalog/models/podcast.py:283
 msgid "date of publication"
-msgstr ""
+msgstr "utgivningsdatum"
 
 #: catalog/models/game.py:147 catalog/models/movie.py:156
 #: catalog/models/music.py:128 catalog/models/tv.py:249
 #: catalog/models/tv.py:476
 msgid "YYYY, YYYY-MM or YYYY-MM-DD"
-msgstr ""
+msgstr "YYYY, YYYY-MM eller YYYY-MM-DD"
 
 #: catalog/models/game.py:169 catalog/templates/game.html:17
 msgid "release type"
-msgstr ""
+msgstr "utgåvetyp"
 
 #: catalog/models/game.py:180 catalog/models/movie.py:158
 #: catalog/models/people.py:178 catalog/models/performance.py:258
@@ -758,145 +758,145 @@ msgstr ""
 #: catalog/templates/podcast.html:23 catalog/templates/tvseason.html:65
 #: catalog/templates/tvshow.html:60
 msgid "website"
-msgstr ""
+msgstr "webbplats"
 
 #: catalog/models/item.py:231 catalog/models/movie.py:123
 #: catalog/models/performance.py:182 catalog/models/performance.py:389
 #: catalog/models/tv.py:216 catalog/models/tv.py:443
 msgid "director"
-msgstr ""
+msgstr "regissör"
 
 #: catalog/models/item.py:232 catalog/models/movie.py:130
 #: catalog/models/performance.py:189 catalog/models/performance.py:396
 #: catalog/models/tv.py:223 catalog/models/tv.py:450
 msgid "playwright"
-msgstr ""
+msgstr "dramatiker"
 
 #: catalog/models/item.py:233 catalog/models/movie.py:137
 #: catalog/models/performance.py:217 catalog/models/performance.py:424
 #: catalog/models/tv.py:230 catalog/models/tv.py:457
 msgid "actor"
-msgstr ""
+msgstr "skådespelare"
 
 #: catalog/models/item.py:234 catalog/models/movie.py:144
 #: catalog/models/tv.py:237 catalog/models/tv.py:464
 msgid "producer"
-msgstr ""
+msgstr "producent"
 
 #: catalog/models/item.py:237 catalog/models/performance.py:203
 #: catalog/models/performance.py:410
 msgid "composer"
-msgstr ""
+msgstr "kompositör"
 
 #: catalog/models/item.py:238 catalog/models/performance.py:210
 #: catalog/models/performance.py:417
 msgid "choreographer"
-msgstr ""
+msgstr "koreograf"
 
 #: catalog/models/item.py:239 catalog/models/performance.py:224
 #: catalog/models/performance.py:431
 msgid "performer"
-msgstr ""
+msgstr "utövare"
 
 #: catalog/models/item.py:240 catalog/models/podcast.py:82
 msgid "host"
-msgstr ""
+msgstr "värd"
 
 #: catalog/models/item.py:241 catalog/models/performance.py:196
 #: catalog/models/performance.py:403
 msgid "original creator"
-msgstr ""
+msgstr "ursprunglig skapare"
 
 #: catalog/models/item.py:242 catalog/models/performance.py:238
 #: catalog/models/performance.py:445
 msgid "crew"
-msgstr ""
+msgstr "medverkande"
 
 #: catalog/models/item.py:246
 msgid "production company"
-msgstr ""
+msgstr "produktionsbolag"
 
 #: catalog/models/item.py:247
 msgid "record label"
-msgstr ""
+msgstr "skivbolag"
 
 #: catalog/models/item.py:248
 msgid "distributor"
-msgstr ""
+msgstr "distributör"
 
 #: catalog/models/item.py:249
 msgid "studio"
-msgstr ""
+msgstr "studio"
 
 #: catalog/models/item.py:250 catalog/models/performance.py:231
 #: catalog/models/performance.py:438
 msgid "troupe"
-msgstr ""
+msgstr "ensemble"
 
 #: catalog/models/item.py:253
 msgid "voice actor"
-msgstr ""
+msgstr "röstskådespelare"
 
 #: catalog/models/item.py:254 catalog/templates/edition.html:29
 msgid "publishing house"
-msgstr ""
+msgstr "förlag"
 
 #: catalog/models/item.py:279 catalog/models/people.py:484
 #: catalog/models/performance.py:115 catalog/models/performance.py:134
 msgid "role"
-msgstr ""
+msgstr "roll"
 
 #: catalog/models/item.py:280 catalog/models/people.py:155
 #: catalog/models/performance.py:114 catalog/models/performance.py:129
 #: users/models/webauthn.py:14
 msgid "name"
-msgstr ""
+msgstr "namn"
 
 #: catalog/models/item.py:282 catalog/templates/_item_credits_list.html:30
 msgid "character name"
-msgstr ""
+msgstr "rollnamn"
 
 #: catalog/models/item.py:420 catalog/models/item.py:452
 #: journal/models/collection.py:108
 msgid "title"
-msgstr ""
+msgstr "titel"
 
 #: catalog/models/item.py:421 catalog/models/item.py:460
 #: journal/models/collection.py:109
 msgid "description"
-msgstr ""
+msgstr "beskrivning"
 
 #: catalog/models/item.py:432 catalog/models/people.py:492
 msgid "metadata"
-msgstr ""
+msgstr "metadata"
 
 #: catalog/models/item.py:434 catalog/templates/_item_card.html:27
 msgid "cover"
-msgstr ""
+msgstr "omslag"
 
 #: catalog/models/item.py:1718
 msgid "source site"
-msgstr ""
+msgstr "källwebbplats"
 
 #: catalog/models/item.py:1720
 msgid "ID on source site"
-msgstr ""
+msgstr "ID på källwebbplatsen"
 
 #: catalog/models/item.py:1722
 msgid "source url"
-msgstr ""
+msgstr "källans webbadress"
 
 #: catalog/models/item.py:1738
 msgid "IdType of the source site"
-msgstr ""
+msgstr "ID-typ för källwebbplatsen"
 
 #: catalog/models/item.py:1744
 msgid "Primary Id on the source site"
-msgstr ""
+msgstr "Primärt ID på källwebbplatsen"
 
 #: catalog/models/item.py:1747
 msgid "url to the resource"
-msgstr ""
+msgstr "webbadress till resursen"
 
 #: catalog/models/movie.py:152 catalog/models/music.py:124
 #: catalog/models/tv.py:245 catalog/models/tv.py:472
@@ -905,242 +905,242 @@ msgstr ""
 #: catalog/templates/movie.html:36 catalog/templates/tvseason.html:53
 #: catalog/templates/tvshow.html:48
 msgid "release date"
-msgstr ""
+msgstr "utgivningsdatum"
 
 #: catalog/models/movie.py:162 catalog/models/music.py:131
 #: catalog/templates/movie.html:21 catalog/templates/tvseason.html:48
 #: catalog/templates/tvshow.html:43
 msgid "length"
-msgstr ""
+msgstr "längd"
 
 #: catalog/models/movie.py:162 catalog/models/music.py:131
 #: catalog/models/tv.py:261 catalog/models/tv.py:489
 msgid "seconds"
-msgstr ""
+msgstr "sekunder"
 
 #: catalog/models/music.py:148
 msgid "tracks"
-msgstr ""
+msgstr "spår"
 
 #: catalog/models/music.py:153 catalog/templates/album.html:51
 msgid "number of discs"
-msgstr ""
+msgstr "antal skivor"
 
 #: catalog/models/people.py:33
 msgid "Person"
-msgstr ""
+msgstr "Person"
 
 #: catalog/models/people.py:34
 msgid "Organization"
-msgstr ""
+msgstr "Organisation"
 
 #: catalog/models/people.py:39
 msgid "Author"
-msgstr ""
+msgstr "Författare"
 
 #: catalog/models/people.py:40
 msgid "Translator"
-msgstr ""
+msgstr "Översättare"
 
 #: catalog/models/people.py:41
 msgid "Performer"
-msgstr ""
+msgstr "Utövare"
 
 #: catalog/models/people.py:42
 msgid "Actor"
-msgstr ""
+msgstr "Skådespelare"
 
 #: catalog/models/people.py:43
 msgid "Director"
-msgstr ""
+msgstr "Regissör"
 
 #: catalog/models/people.py:44
 msgid "Composer"
-msgstr ""
+msgstr "Kompositör"
 
 #: catalog/models/people.py:45
 msgid "Artist"
-msgstr ""
+msgstr "Artist"
 
 #: catalog/models/people.py:46
 msgid "Voice Actor"
-msgstr ""
+msgstr "Röstskådespelare"
 
 #: catalog/models/people.py:47
 msgid "Host"
-msgstr ""
+msgstr "Värd"
 
 #: catalog/models/people.py:48
 msgid "Playwright"
-msgstr ""
+msgstr "Dramatiker"
 
 #: catalog/models/people.py:49
 msgid "Designer"
-msgstr ""
+msgstr "Speldesigner"
 
 #: catalog/models/people.py:50
 msgid "Choreographer"
-msgstr ""
+msgstr "Koreograf"
 
 #: catalog/models/people.py:51
 msgid "Original Creator"
-msgstr ""
+msgstr "Ursprunglig skapare"
 
 #: catalog/models/people.py:52
 msgid "Producer"
-msgstr ""
+msgstr "Producent"
 
 #: catalog/models/people.py:55
 msgid "Publisher"
-msgstr ""
+msgstr "Förläggare"
 
 #: catalog/models/people.py:56
 msgid "Distributor"
-msgstr ""
+msgstr "Distributör"
 
 #: catalog/models/people.py:57
 msgid "Production Company"
-msgstr ""
+msgstr "Produktionsbolag"
 
 #: catalog/models/people.py:58
 msgid "Record Label"
-msgstr ""
+msgstr "Skivbolag"
 
 #: catalog/models/people.py:59
 msgid "Developer"
-msgstr ""
+msgstr "Utvecklare"
 
 #: catalog/models/people.py:60
 msgid "Studio"
-msgstr ""
+msgstr "Studio"
 
 #: catalog/models/people.py:61
 msgid "Publishing House"
-msgstr ""
+msgstr "Förlag"
 
 #: catalog/models/people.py:62
 msgid "Troupe"
-msgstr ""
+msgstr "Ensemble"
 
 #: catalog/models/people.py:63
 msgid "Crew"
-msgstr ""
+msgstr "Medverkande"
 
 #: catalog/models/people.py:151
 msgid "type"
-msgstr ""
+msgstr "typ"
 
 #: catalog/models/people.py:163
 msgid "bio"
-msgstr ""
+msgstr "biografi"
 
 #: catalog/models/people.py:172
 msgid "date of birth"
-msgstr ""
+msgstr "födelsedatum"
 
 #: catalog/models/people.py:175
 msgid "date of death"
-msgstr ""
+msgstr "dödsdatum"
 
 #: catalog/models/people.py:486
 msgid "character"
-msgstr ""
+msgstr "rollfigur"
 
 #: catalog/models/people.py:490
 msgid "Character name for actor roles"
-msgstr ""
+msgstr "Rollfigurens namn för skådespelarroller"
 
 #: catalog/models/performance.py:130
 msgid "required"
-msgstr ""
+msgstr "obligatoriskt"
 
 #: catalog/models/performance.py:135
 msgid "optional"
-msgstr ""
+msgstr "valfritt"
 
 #: catalog/models/performance.py:177
 msgid "original name"
-msgstr ""
+msgstr "originalnamn"
 
 #: catalog/models/performance.py:245 catalog/models/performance.py:452
 msgid "theater"
-msgstr ""
+msgstr "teater"
 
 #: catalog/models/performance.py:252 catalog/models/performance.py:459
 #: catalog/templates/performance.html:14
 #: catalog/templates/performanceproduction.html:13
 msgid "opening date"
-msgstr ""
+msgstr "öppningsdatum"
 
 #: catalog/models/performance.py:255 catalog/models/performance.py:462
 msgid "closing date"
-msgstr ""
+msgstr "stängningsdatum"
 
 #: catalog/models/tv.py:188 catalog/templates/tvseason.html:38
 #: catalog/templates/tvshow.html:33
 msgid "number of seasons"
-msgstr ""
+msgstr "antal säsonger"
 
 #: catalog/models/tv.py:191 catalog/models/tv.py:418
 #: catalog/templates/tvseason.html:43 catalog/templates/tvshow.html:38
 msgid "number of episodes"
-msgstr ""
+msgstr "antal avsnitt"
 
 #: catalog/models/tv.py:258 catalog/models/tv.py:486
 msgid "episode length"
-msgstr ""
+msgstr "avsnittslängd"
 
 #: catalog/models/tv.py:415 catalog/templates/tvseason.html:33
 msgid "season number"
-msgstr ""
+msgstr "säsongsnummer"
 
 #: catalog/models/tv.py:534
 #, python-brace-format
 msgid "{show_title} Season {season_number}"
-msgstr ""
+msgstr "{show_title} säsong {season_number}"
 
 #: catalog/models/tv.py:688
 #, python-brace-format
 msgid "{season_title} E{episode_number}"
-msgstr ""
+msgstr "{season_title} A{episode_number}"
 
 #: catalog/templates/_catalog_confirm_item.html:7
 #: catalog/templates/catalog_edit.html:24
 msgid "Item has been deleted."
-msgstr ""
+msgstr "Objektet har tagits bort."
 
 #: catalog/templates/_catalog_confirm_item.html:12
 #: catalog/templates/catalog_edit.html:27
 msgid "Item contains sub-items."
-msgstr ""
+msgstr "Objektet innehåller underordnade objekt."
 
 #: catalog/templates/_catalog_confirm_item.html:17
 msgid "Item has been merged to another item."
-msgstr ""
+msgstr "Objektet har slagits samman med ett annat objekt."
 
 #: catalog/templates/_catalog_confirm_item.html:22
 msgid "Item has been marked by users."
-msgstr ""
+msgstr "Objektet har markerats av användare."
 
 #: catalog/templates/_catalog_edit_preview.html:11
 msgid "Confirm changes"
-msgstr ""
+msgstr "Bekräfta ändringar"
 
 #: catalog/templates/_catalog_edit_preview.html:16
 msgid "Please correct the errors below."
-msgstr ""
+msgstr "Rätta felen nedan."
 
 #: catalog/templates/_catalog_edit_preview.html:24
 msgid "Field"
-msgstr ""
+msgstr "Fält"
 
 #: catalog/templates/_catalog_edit_preview.html:25
 msgid "From"
-msgstr ""
+msgstr "Från"
 
 #: catalog/templates/_catalog_edit_preview.html:26
 msgid "To"
-msgstr ""
+msgstr "Till"
 
 #: catalog/templates/_catalog_edit_preview.html:45
 msgid "No changes detected."
@@ -1149,15 +1149,15 @@ msgstr "Inga ändringar upptäcktes."
 #: catalog/templates/_catalog_edit_preview.html:54
 #: users/templates/users/register.html:100
 msgid "Confirm and save"
-msgstr ""
+msgstr "Bekräfta och spara"
 
 #: catalog/templates/_catalog_edit_preview.html:57
 msgid "Back to editing"
-msgstr ""
+msgstr "Tillbaka till redigering"
 
 #: catalog/templates/_country_list.html:5
 msgid "region"
-msgstr ""
+msgstr "region"
 
 #: catalog/templates/_discover_collections.html:4
 #: catalog/templates/_discover_collections.html:7
@@ -1165,11 +1165,11 @@ msgstr ""
 #: journal/templates/user_collection_list.html:18
 #: journal/templates/user_collection_list.html:32
 msgid "Collections"
-msgstr ""
+msgstr "Samlingar"
 
 #: catalog/templates/_discover_collections.html:8
 msgid "Lists made by members, most recently updated first."
-msgstr ""
+msgstr "Listor skapade av medlemmar, senast uppdaterade först."
 
 #: catalog/templates/_discover_collections.html:12
 #: catalog/templates/_discover_shelf.html:14
@@ -1177,7 +1177,7 @@ msgstr ""
 #: catalog/templates/discover.html:196 catalog/templates/discover.html:225
 #: journal/templates/profile.html:75 journal/templates/profile_items.html:16
 msgid "Scroll left"
-msgstr ""
+msgstr "Rulla åt vänster"
 
 #: catalog/templates/_discover_collections.html:18
 #: catalog/templates/_discover_shelf.html:20
@@ -1185,68 +1185,68 @@ msgstr ""
 #: catalog/templates/discover.html:202 catalog/templates/discover.html:231
 #: journal/templates/profile.html:81 journal/templates/profile_items.html:22
 msgid "Scroll right"
-msgstr ""
+msgstr "Rulla åt höger"
 
 #: catalog/templates/_discover_originals.html:5
 #: catalog/templates/_discover_originals.html:10
 msgid "Fediverse originals"
-msgstr ""
+msgstr "Original från fediversum"
 
 #: catalog/templates/_discover_originals.html:12
 msgid "Podcasts by creators on the Fediverse. Play right on this page."
-msgstr ""
+msgstr "Poddar av skapare på fediversum. Spela upp dem direkt på sidan."
 
 #: catalog/templates/_discover_originals.html:15
 msgid "All original shows"
-msgstr ""
+msgstr "Alla originalserier"
 
 #: catalog/templates/_discover_originals.html:32
 #: catalog/templates/_item_card_metadata_podcast.html:15
 #: social/templates/_event_post.html:38
 msgid "Play"
-msgstr ""
+msgstr "Spela upp"
 
 #: catalog/templates/_discover_originals.html:49
 #, python-format
 msgid "%(counter)s recent episode"
 msgid_plural "%(counter)s recent episodes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(counter)s senaste avsnitt"
+msgstr[1] "%(counter)s senaste avsnitt"
 
 #: catalog/templates/_discover_shelf.html:11
 #: catalog/templates/discover.html:193 catalog/templates/discover.html:222
 msgid "See all"
-msgstr ""
+msgstr "Visa alla"
 
 #: catalog/templates/_discover_spotlight.html:6
 #: catalog/templates/_discover_spotlight.html:8
 msgid "Trending now"
-msgstr ""
+msgstr "Populärt just nu"
 
 #: catalog/templates/_discover_spotlight.html:9
 msgid "Marked most across the Fediverse recently."
-msgstr ""
+msgstr "Flest markeringar på fediversum den senaste tiden."
 
 #: catalog/templates/_discover_spotlight.html:41
 #, python-format
 msgid "Marked by %(counter)s person recently"
 msgid_plural "Marked by %(counter)s people recently"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Markerat av %(counter)s person nyligen"
+msgstr[1] "Markerat av %(counter)s personer nyligen"
 
 #: catalog/templates/_discover_tags.html:4
 #: catalog/templates/_discover_tags.html:6
 #: common/templates/_sidebar_anonymous.html:54
 msgid "Popular tags"
-msgstr ""
+msgstr "Populära taggar"
 
 #: catalog/templates/_discover_tags.html:7
 msgid "Most used public tags in the last two weeks."
-msgstr ""
+msgstr "Mest använda offentliga taggar de senaste två veckorna."
 
 #: catalog/templates/_fetch_failed.html:4
 msgid "Unable to fetch from the link, please check again. Some sites may require login for certain links, please manually create them here."
-msgstr ""
+msgstr "Det gick inte att hämta uppgifter från länken. Kontrollera den igen. Vissa webbplatser kräver inloggning för vissa länkar. Skapa dem då manuellt här."
 
 #: catalog/templates/_item_card_metadata_base.html:25
 #: catalog/templates/item_base.html:241
