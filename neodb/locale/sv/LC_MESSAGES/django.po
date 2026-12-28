@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-03 13:46-0400\n"
-"PO-Revision-Date: 2026-12-28 14:14+0000\n"
+"PO-Revision-Date: 2026-12-28 14:16+0000\n"
 "Last-Translator: Daniel Nylander <yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/neodb/neodb/sv/>\n"
 "Language: sv\n"
@@ -9268,40 +9268,40 @@ msgstr "Klicka för att följa"
 
 #: users/templates/users/profile_actions.html:125
 msgid "Sure to follow?"
-msgstr ""
+msgstr "Vill du följa?"
 
 #: users/templates/users/profile_actions.html:135
 msgid "Click to mute"
-msgstr ""
+msgstr "Klicka för att tysta"
 
 #: users/templates/users/profile_actions.html:144
 msgid "Click to unmute"
-msgstr ""
+msgstr "Klicka för att sluta tysta"
 
 #: users/templates/users/profile_actions.html:154
 msgid "Click to block"
-msgstr ""
+msgstr "Klicka för att blockera"
 
 #: users/templates/users/profile_actions.html:155
 msgid "Sure to block?"
-msgstr ""
+msgstr "Vill du verkligen blockera?"
 
 #: users/templates/users/register.html:23
 #, python-format
 msgid "Your username on %(site_name)s"
-msgstr ""
+msgstr "Ditt användarnamn på %(site_name)s"
 
 #: users/templates/users/register.html:25
 msgid "2-30 alphabets, numbers or underscore, can't be changed once saved"
-msgstr ""
+msgstr "2–30 bokstäver, siffror eller understreck. Kan inte ändras när det har sparats."
 
 #: users/templates/users/register.html:68
 msgid "Use display name, bio and avatar from the social network you authenticated with"
-msgstr ""
+msgstr "Använd visningsnamn, biografi och avatar från det sociala nätverk du autentiserade dig med"
 
 #: users/templates/users/register.html:76
 msgid "Add follow, mute and block list from the social network you authenticated with"
-msgstr ""
+msgstr "Lägg till listan över följda, tystade och blockerade från det sociala nätverk du autentiserade dig med"
 
 #: users/templates/users/register.html:102
 msgid "Close"
@@ -9309,194 +9309,194 @@ msgstr "Stäng"
 
 #: users/templates/users/register.html:108
 msgid "Cut the sh*t and get me in!"
-msgstr ""
+msgstr "Strunta i snacket och släpp in mig!"
 
 #: users/templates/users/relationship_list.html:16
 msgid "Export"
-msgstr ""
+msgstr "Exportera"
 
 #: users/templates/users/data.html:38
 msgid "Export your data"
-msgstr ""
+msgstr "Exportera dina uppgifter"
 
 #: users/templates/users/data.html:40
 msgid "NeoDB archive"
-msgstr ""
+msgstr "NeoDB-arkiv"
 
 #: users/templates/users/relationship_list.html:20
 msgid "You may download the list here."
-msgstr ""
+msgstr "Du kan hämta listan här."
 
 #: users/templates/users/rym_import.html:9
 #: users/templates/users/rym_import.html:26
 msgid "Review RateYourMusic matches"
-msgstr ""
+msgstr "Granska matchningar från RateYourMusic"
 
 #: users/templates/users/rym_import.html:46
 msgid "Title / artist"
-msgstr ""
+msgstr "Titel / artist"
 
 #: users/templates/users/steam_import.html:10
 msgid "Import from Steam"
-msgstr ""
+msgstr "Importera från Steam"
 
 #: users/templates/users/steam_import.html:20
 msgid "Steam ID"
-msgstr ""
+msgstr "Steam-id"
 
 #: users/templates/users/steam_import.html:28
 msgid "Your personal Steam API key"
-msgstr ""
+msgstr "Din personliga Steam API-nyckel"
 
 #: users/templates/users/steam_import.html:33
 msgid "Get a free key at"
-msgstr ""
+msgstr "Hämta en gratis nyckel på"
 
 #: users/templates/users/steam_import.html:37
 msgid "You can revoke or regenerate the key after the import is complete."
-msgstr ""
+msgstr "Du kan återkalla eller skapa en ny nyckel när importen är klar."
 
 #: users/templates/users/steam_import.html:42
 msgid "Import sources"
-msgstr ""
+msgstr "Importkällor"
 
 #: users/templates/users/steam_import.html:45
 msgid "Steam wishlist"
-msgstr ""
+msgstr "Steams önskelista"
 
 #: users/templates/users/steam_import.html:49
 msgid "Steam Library (owned games)"
-msgstr ""
+msgstr "Steam-biblioteket (ägda spel)"
 
 #: users/templates/users/steam_import.html:54
 msgid "Include all free games"
-msgstr ""
+msgstr "Inkludera alla gratisspel"
 
 #: users/templates/users/steam_import.html:58
 msgid "Include played free games"
-msgstr ""
+msgstr "Inkludera spelade gratisspel"
 
 #: users/templates/users/steam_import.html:62
 msgid "Include no free games"
-msgstr ""
+msgstr "Uteslut gratisspel"
 
 #: users/templates/users/steam_import.html:67
 msgid "Status filter"
-msgstr ""
+msgstr "Statusfilter"
 
 #: users/templates/users/steam_import.html:68
 msgid "Import marks with these estimated status"
-msgstr ""
+msgstr "Importera markeringar med dessa uppskattade statusar"
 
 #: users/templates/users/steam_import.html:74
 msgid "Launched in playing threshold"
-msgstr ""
+msgstr "Startat inom gränsen för pågående"
 
 #: users/templates/users/steam_import.html:76
 msgid "Playing"
-msgstr ""
+msgstr "Pågående"
 
 #: users/templates/users/steam_import.html:82
 msgid "Not launched in playing threshold & play time > finished threshold"
-msgstr ""
+msgstr "Inte startat inom gränsen för pågående och speltiden överstiger gränsen för slutfört"
 
 #: users/templates/users/steam_import.html:84
 msgid "Played"
-msgstr ""
+msgstr "Spelat"
 
 #: users/templates/users/steam_import.html:90
 msgid "Games in wishlist; or purchased in library but never played, mark date will be set as today"
-msgstr ""
+msgstr "Spel på önskelistan eller köpta i biblioteket men aldrig spelade. Markeringsdatum sätts till i dag."
 
 #: users/templates/users/steam_import.html:91
 msgid "To play"
-msgstr ""
+msgstr "Att spela"
 
 #: users/templates/users/steam_import.html:97
 msgid "Not launched in playing threshold & play time < finished threshold"
-msgstr ""
+msgstr "Inte startat inom gränsen för pågående och speltiden understiger gränsen för slutfört"
 
 #: users/templates/users/steam_import.html:98
 msgid "No longer playing"
-msgstr ""
+msgstr "Spelas inte längre"
 
 #: users/templates/users/steam_import.html:102
 msgid "Playing threshold"
-msgstr ""
+msgstr "Gräns för pågående"
 
 #: users/templates/users/steam_import.html:104
 msgid "In days, launched in recent X days to be considered playing"
-msgstr ""
+msgstr "Antal dagar sedan spelet startades för att räknas som pågående"
 
 #: users/templates/users/steam_import.html:107
 msgid "Finished threshold"
-msgstr ""
+msgstr "Gräns för slutfört"
 
 #: users/templates/users/steam_import.html:109
 msgid "In hours, played for more than these hours to be considered finished"
-msgstr ""
+msgstr "Antal speltimmar som måste överskridas för att spelet ska räknas som slutfört"
 
 #: users/templates/users/steam_import.html:115
 msgid "Ignored games"
-msgstr ""
+msgstr "Ignorerade spel"
 
 #: users/templates/users/steam_import.html:117
 msgid "Comma-separated Steam AppIDs"
-msgstr ""
+msgstr "Kommaseparerade Steam-app-id:n"
 
 #: users/templates/users/steam_import.html:121
 msgid "Allow reverse override of status (e.g. playing -> want to, or played -> playing)"
-msgstr ""
+msgstr "Tillåt omvänd statusändring (t.ex. från pågående till vill spela eller från spelat till pågående)"
 
 #: users/templates/users/steam_import.html:139
 msgid "To import from Steam, your game details must be visible to public in Steam privacy settings."
-msgstr ""
+msgstr "För att importera från Steam måste dina speldetaljer vara offentliga i Steams integritetsinställningar."
 
 #: users/templates/users/import/steam.html:13
 msgid "Games in your wishlist and library. The status of a library game is estimated from its play time."
-msgstr ""
+msgstr "Spel på din önskelista och i biblioteket. Status för bibliotekets spel uppskattas utifrån speltiden."
 
 #: users/templates/users/import/steam.html:14
 msgid "Games with a status that you do not select, and games on your ignore list."
-msgstr ""
+msgstr "Spel med en status du inte valt samt spel på din ignorera-lista."
 
 #: users/templates/users/import/steam.html:15
 msgid "A mark that is already complete, or a move back to wishlist, is skipped, unless you allow reverse status changes in the settings."
-msgstr ""
+msgstr "En redan slutförd markering eller en ändring tillbaka till önskelistan hoppas över, om du inte tillåter omvända statusändringar i inställningarna."
 
 #: users/templates/users/storygraph_import.html:9
 #: users/templates/users/storygraph_import.html:26
 msgid "Review StoryGraph matches"
-msgstr ""
+msgstr "Granska matchningar från StoryGraph"
 
 #: users/templates/users/user_task_status.html:29
 msgid "Failed items"
-msgstr ""
+msgstr "Misslyckade objekt"
 
 #: users/templates/users/user_task_status.html:33
 msgid "Failed links, you may have to mark them manually"
-msgstr ""
+msgstr "Länkar som misslyckades kan behöva markeras manuellt"
 
 #: users/templates/users/verify.html:22
 msgid "Please enter the verification code you received."
-msgstr ""
+msgstr "Ange verifieringskoden du fick."
 
 #: users/templates/users/verify_email.html:10
 #: users/templates/users/verify_email.html:19
 msgid "Verify your email"
-msgstr ""
+msgstr "Verifiera din e-post"
 
 #: users/templates/users/verify_email.html:22
 msgid "Verified successfully."
-msgstr ""
+msgstr "Verifieringen lyckades."
 
 #: users/templates/users/verify_email.html:30
 msgid "Login again"
-msgstr ""
+msgstr "Logga in igen"
 
 #: users/templates/users/welcome.html:19
 msgid "Welcome"
-msgstr ""
+msgstr "Välkommen"
 
 #: users/templates/users/welcome.html:21
 #, python-format
@@ -9505,67 +9505,70 @@ msgid ""
 "              %(site_name)s is flourishing because of collaborations and contributions from users like you. Please read our <a href=\"/pages/rules\">rules</a>, and feel free to <a href=\"%(support_link)s\">contact us</a> if you have any question or feedback.\n"
 "        "
 msgstr ""
+"\n"
+"              %(site_name)s utvecklas tack vare samarbete och bidrag från användare som du. Läs våra <a href=\"/pages/rules\">regler</a> och <a href=\"%(support_link)s\">kontakta oss</a> gärna om du har frågor eller återkoppling.\n"
+"        "
 
 #: users/templates/users/welcome.html:34
 msgid "Set up a passkey to sign in quickly next time using your fingerprint, face, or screen lock."
-msgstr ""
+msgstr "Skapa en inloggningsnyckel för att logga in snabbt nästa gång med fingeravtryck, ansikte eller skärmlås."
 
 #: users/templates/users/welcome.html:36
 msgid "Creating a passkey is highly recommended, as the website or email you use to create this account may not be always available."
-msgstr ""
+msgstr "Vi rekommenderar starkt att du skapar en inloggningsnyckel eftersom webbplatsen eller e-posttjänsten du använder för kontot kanske inte alltid är tillgänglig."
 
 #: users/templates/users/welcome.html:40
 msgid "Create passkey"
-msgstr ""
+msgstr "Skapa inloggningsnyckel"
 
 #: users/templates/users/welcome.html:44
 msgid "Maybe later"
-msgstr ""
+msgstr "Kanske senare"
 
 #: users/templates/users/welcome.html:73
 msgid "Passkey created"
-msgstr ""
+msgstr "Inloggningsnyckeln skapades"
 
 #: users/views/account.py:131
 msgid "This username is already in use."
-msgstr ""
+msgstr "Användarnamnet används redan."
 
 #: users/views/account.py:142
 msgid "This email address is already in use."
-msgstr ""
+msgstr "E-postadressen används redan."
 
 #: users/views/account.py:145
 msgid "Email addresses from this domain are not accepted."
-msgstr ""
+msgstr "E-postadresser från den här domänen godtas inte."
 
 #: users/views/account.py:244
 msgid "Registration with email is not available"
-msgstr ""
+msgstr "Registrering med e-post är inte tillgänglig"
 
 #: users/views/account.py:246
 msgid "Only accounts that already have this email address linked can log in with it. Please use a different login method."
-msgstr ""
+msgstr "Bara konton som redan har den här e-postadressen länkad kan logga in med den. Använd en annan inloggningsmetod."
 
 #: users/views/account.py:279 users/views/account.py:398
 msgid "Registration is for invitation only"
-msgstr ""
+msgstr "Registrering kräver inbjudan"
 
 #: users/views/account.py:290 users/views/account.py:362
 msgid "Time is up"
-msgstr ""
+msgstr "Tiden är ute"
 
 #: users/views/account.py:291 users/views/account.py:334
 #: users/views/account.py:363
 msgid "Please log in again to continue registration."
-msgstr ""
+msgstr "Logga in igen för att fortsätta registreringen."
 
 #: users/views/account.py:337
 msgid "That is not quite right. Here is a new set."
-msgstr ""
+msgstr "Det stämmer inte riktigt. Här är en ny uppsättning."
 
 #: users/views/account.py:349
 msgid "Too many attempts"
-msgstr ""
+msgstr "För många försök"
 
 #: users/views/account.py:350
 msgid "Please try again later."
@@ -9573,384 +9576,384 @@ msgstr "Försök igen senare."
 
 #: users/views/account.py:439
 msgid "Username already taken. Please try again."
-msgstr ""
+msgstr "Användarnamnet är redan upptaget. Försök igen."
 
 #: users/views/account.py:469
 msgid "Valid username required"
-msgstr ""
+msgstr "Ett giltigt användarnamn krävs"
 
 #: users/views/account.py:558
 msgid "Account is being deleted."
-msgstr ""
+msgstr "Kontot håller på att tas bort."
 
 #: users/views/account.py:561
 msgid "Account mismatch."
-msgstr ""
+msgstr "Kontot stämmer inte överens."
 
 #: users/views/data.py:315 users/views/data.py:341
 msgid "Export file not available."
-msgstr ""
+msgstr "Exportfilen är inte tillgänglig."
 
 #: users/views/data.py:335
 msgid "Generating exports."
-msgstr ""
+msgstr "Skapar exporter."
 
 #: users/views/data.py:353
 msgid "Export file expired. Please export again."
-msgstr ""
+msgstr "Exportfilen har gått ut. Exportera igen."
 
 #: users/views/data.py:368 users/views/data.py:389 users/views/data.py:410
 msgid "Recent export still in progress."
-msgstr ""
+msgstr "En nylig export pågår fortfarande."
 
 #: users/views/data.py:426 users/views/data.py:444 users/views/data.py:464
 #: users/views/data.py:588 users/views/data.py:634 users/views/data.py:836
 #: users/views/data.py:1039 users/views/data.py:1226 users/views/data.py:1244
 #: users/views/data.py:1261 users/views/data.py:1278 users/views/data.py:1340
 msgid "Invalid file."
-msgstr ""
+msgstr "Ogiltig fil."
 
 #: users/views/data.py:478
 msgid "Sync in progress."
-msgstr ""
+msgstr "Synkronisering pågår."
 
 #: users/views/data.py:492
 msgid "Settings saved."
-msgstr ""
+msgstr "Inställningarna sparades."
 
 #: users/views/data.py:547
 msgid "Account no longer linked."
-msgstr ""
+msgstr "Kontot är inte längre länkat."
 
 #: users/views/data.py:550
 msgid "Content is no longer public."
-msgstr ""
+msgstr "Innehållet är inte längre offentligt."
 
 #: users/views/data.py:578
 msgid "Retry did not complete, please try again."
-msgstr ""
+msgstr "Försöket slutfördes inte. Försök igen."
 
 #: users/views/data.py:652 users/views/data.py:854 users/views/data.py:1056
 msgid "Loaded from uploaded matched file."
-msgstr ""
+msgstr "Inläst från den uppladdade matchningsfilen."
 
 #: users/views/data.py:677 users/views/data.py:883 users/views/data.py:1084
 msgid "Cancelled."
-msgstr ""
+msgstr "Avbrutet."
 
 #: users/views/data.py:697
 msgid "No RateYourMusic import to preview."
-msgstr ""
+msgstr "Ingen RateYourMusic-import att förhandsgranska."
 
 #: users/views/data.py:705 users/views/data.py:815 users/views/data.py:913
 #: users/views/data.py:1018 users/views/data.py:1110 users/views/data.py:1214
 msgid "Matched file missing."
-msgstr ""
+msgstr "Matchningsfilen saknas."
 
 #: users/views/data.py:801 users/views/data.py:1004 users/views/data.py:1200
 msgid "Starting import..."
-msgstr ""
+msgstr "Startar importen …"
 
 #: users/views/data.py:811 users/views/data.py:1014 users/views/data.py:1210
 msgid "No matched file available."
-msgstr ""
+msgstr "Ingen matchningsfil är tillgänglig."
 
 #: users/views/data.py:905
 msgid "No StoryGraph import to preview."
-msgstr ""
+msgstr "Ingen StoryGraph-import att förhandsgranska."
 
 #: users/views/data.py:1103
 msgid "No Hardcover import to preview."
-msgstr ""
+msgstr "Ingen Hardcover-import att förhandsgranska."
 
 #: users/views/data.py:1422
 msgid "Name is required."
-msgstr ""
+msgstr "Namn krävs."
 
 #: users/views/data.py:1446
 msgid "Application access has been revoked."
-msgstr ""
+msgstr "Appens åtkomst har återkallats."
 
 #: users/views/data.py:1462
 msgid "Alias update not allowed for a moved account."
-msgstr ""
+msgstr "Alias får inte ändras för ett flyttat konto."
 
 #: users/views/data.py:1467
 msgid "No alias specified."
-msgstr ""
+msgstr "Inget alias angavs."
 
 #: users/views/data.py:1477 users/views/data.py:1528
 msgid "Looking up the account. Please try again in a few seconds."
-msgstr ""
+msgstr "Söker efter kontot. Försök igen om några sekunder."
 
 #: users/views/data.py:1484
 #, python-brace-format
 msgid "Alias to {handle} removed."
-msgstr ""
+msgstr "Alias till {handle} togs bort."
 
 #: users/views/data.py:1489
 #, python-brace-format
 msgid "Alias to {handle} added."
-msgstr ""
+msgstr "Alias till {handle} lades till."
 
 #: users/views/data.py:1515
 msgid "Migration cancelled."
-msgstr ""
+msgstr "Flytten avbröts."
 
 #: users/views/data.py:1520
 msgid "No target account specified."
-msgstr ""
+msgstr "Inget målkonto angavs."
 
 #: users/views/data.py:1533
 msgid "Cannot migrate to a local account."
-msgstr ""
+msgstr "Det går inte att flytta till ett lokalt konto."
 
 #: users/views/data.py:1544
 msgid "You must set up an alias in the target account first."
-msgstr ""
+msgstr "Du måste först skapa ett alias på målkontot."
 
 #: users/views/data.py:1550
 #, python-brace-format
 msgid "Start moving to {handle}."
-msgstr ""
+msgstr "Börja flytta till {handle}."
 
 #: users/views/data.py:1608
 msgid "No file uploaded."
-msgstr ""
+msgstr "Ingen fil har laddats upp."
 
 #: users/views/data.py:1624
 msgid "The uploaded file is not a valid CSV."
-msgstr ""
+msgstr "Den uppladdade filen är inte en giltig CSV-fil."
 
 #: users/views/data.py:1628
 msgid "No valid entries found in the CSV file."
-msgstr ""
+msgstr "Inga giltiga poster hittades i CSV-filen."
 
 #: users/views/data.py:1638
 #, python-brace-format
 msgid "Import of {count} entries received. They will be processed in the background."
-msgstr ""
+msgstr "Import av {count} poster har tagits emot. De behandlas i bakgrunden."
 
 #: users/views/webauthn.py:113
 msgid "Passkey registration failed"
-msgstr ""
+msgstr "Registreringen av inloggningsnyckeln misslyckades"
 
 #: users/views/webauthn.py:132
 msgid "Credential already registered"
-msgstr ""
+msgstr "Autentiseringsuppgiften är redan registrerad"
 
 #: users/views/webauthn.py:176 users/views/webauthn.py:183
 #: users/views/webauthn.py:192
 msgid "Passkey not recognized"
-msgstr ""
+msgstr "Inloggningsnyckeln känns inte igen"
 
 #: users/views/webauthn.py:197
 msgid "Account is inactive"
-msgstr ""
+msgstr "Kontot är inaktivt"
 
 #: users/views/webauthn.py:214
 msgid "Passkey verification failed"
-msgstr ""
+msgstr "Verifieringen av inloggningsnyckeln misslyckades"
 
 #: users/views/webauthn.py:242 users/views/webauthn.py:266
 msgid "Passkey not found"
-msgstr ""
+msgstr "Inloggningsnyckeln hittades inte"
 
 #: users/views/webauthn.py:260
 msgid "Name is required"
-msgstr ""
+msgstr "Namn krävs"
 
 #: common/templates/_header.html:135 social/templates/conversation.html:9
 #: social/templates/conversation.html:18
 #: social/templates/conversation_new.html:17
 #: social/templates/conversations.html:9 social/templates/conversations.html:17
 msgid "Messages"
-msgstr ""
+msgstr "Meddelanden"
 
 #: social/conversations.py:105
 #, python-brace-format
 msgid "@{handle} is not known here yet, try again in a moment."
-msgstr ""
+msgstr "@{handle} är ännu inte känd här. Försök igen om en stund."
 
 #: social/conversations.py:114
 #, python-brace-format
 msgid "@{handle} was not found."
-msgstr ""
+msgstr "@{handle} hittades inte."
 
 #: social/conversations.py:121
 #, python-brace-format
 msgid "You cannot send messages to @{handle}."
-msgstr ""
+msgstr "Du kan inte skicka meddelanden till @{handle}."
 
 #: social/conversations.py:133
 msgid "Conversation not found"
-msgstr ""
+msgstr "Konversationen hittades inte"
 
 #: social/conversations.py:171 social/conversations.py:232
 msgid "Message cannot be empty."
-msgstr ""
+msgstr "Meddelandet får inte vara tomt."
 
 #: social/conversations.py:173
 msgid "Add at least one recipient."
-msgstr ""
+msgstr "Lägg till minst en mottagare."
 
 #: social/templates/conversation.html:32
 msgid "Mark as unread"
-msgstr ""
+msgstr "Markera som oläst"
 
 #: social/templates/conversation.html:41
 msgid "Remove from list"
-msgstr ""
+msgstr "Ta bort från listan"
 
 #: social/templates/conversation.html:50
 msgid "Earlier messages"
-msgstr ""
+msgstr "Tidigare meddelanden"
 
 #: social/templates/conversation.html:101
 msgid "Write a message"
-msgstr ""
+msgstr "Skriv ett meddelande"
 
 #: social/templates/conversation.html:102
 #: social/templates/conversation_new.html:45
 msgid "Message"
-msgstr ""
+msgstr "Meddelande"
 
 #: social/templates/conversation.html:106
 #, python-format
 msgid "Pixelfed users do not receive messages sent to more than %(count)s people."
-msgstr ""
+msgstr "Pixelfed-användare tar inte emot meddelanden som skickas till fler än %(count)s personer."
 
 #: social/templates/conversation.html:111
 #: social/templates/conversation_new.html:50
 msgid "Send"
-msgstr ""
+msgstr "Skicka"
 
 #: social/templates/conversation_new.html:8
 #: social/templates/conversation_new.html:19
 #: social/templates/conversations.html:21
 #: social/templates/conversations.html:70
 msgid "New message"
-msgstr ""
+msgstr "Nytt meddelande"
 
 #: social/templates/conversation_new.html:39
 #, python-format
 msgid "Separate people with spaces. Pixelfed users do not receive messages sent to more than %(count)s people."
-msgstr ""
+msgstr "Separera personer med blanksteg. Pixelfed-användare tar inte emot meddelanden som skickas till fler än %(count)s personer."
 
 #: social/templates/conversation_new.html:49
 msgid "Only the people in a conversation can see its messages, but messages are not end-to-end encrypted."
-msgstr ""
+msgstr "Bara deltagarna i en konversation kan se dess meddelanden, men meddelandena är inte totalsträckskrypterade."
 
 #: social/templates/conversations.html:45
 msgid "You:"
-msgstr ""
+msgstr "Du:"
 
 #: social/templates/conversations.html:53
 msgid "Unread"
-msgstr ""
+msgstr "Oläst"
 
 #: social/templates/conversations.html:63
 msgid "Older conversations"
-msgstr ""
+msgstr "Äldre konversationer"
 
 #: social/templates/conversations.html:68
 msgid "No messages yet. Only the people in a conversation can see its messages, but messages are not end-to-end encrypted."
-msgstr ""
+msgstr "Inga meddelanden än. Bara deltagarna i en konversation kan se dess meddelanden, men meddelandena är inte totalsträckskrypterade."
 
 #: social/templates/event/mentioned.html:3
 msgid "sent you a message"
-msgstr ""
+msgstr "skickade ett meddelande till dig"
 
 #: social/templates/event/mentioned.html:4
 msgid "Open conversation"
-msgstr ""
+msgstr "Öppna konversation"
 
 #: social/conversations.py:254 social/templates/conversation.html:123
 msgid "You cannot send messages in this conversation."
-msgstr ""
+msgstr "Du kan inte skicka meddelanden i den här konversationen."
 
 #: common/templates/_sidebar.html:80 common/templates/_sidebar.html:85
 #, python-format
 msgid "%(counter)s follower"
 msgid_plural "%(counter)s followers"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(counter)s följare"
+msgstr[1] "%(counter)s följare"
 
 #: catalog/templates/search_header.html:11
 msgid "Search categories"
-msgstr ""
+msgstr "Sök kategorier"
 
 #: journal/forms.py:117
 msgid "Review date"
-msgstr ""
+msgstr "Recensionsdatum"
 
 #: journal/forms.py:152
 msgid "Please choose a review date."
-msgstr ""
+msgstr "Välj ett datum för recensionen."
 
 #: journal/forms.py:154
 msgid "Choose a date between 1900 and today."
-msgstr ""
+msgstr "Välj ett datum mellan 1900 och i dag."
 
 #: journal/templates/_article_reading.html:8
 #: journal/templates/user_article_list.html:24
 #, python-format
 msgid "Articles by %(name)s"
-msgstr ""
+msgstr "Artiklar av %(name)s"
 
 #: journal/templates/_article_reading.html:52
 msgid "Contents"
-msgstr ""
+msgstr "Innehåll"
 
 #: journal/templates/_article_reading.html:79
 msgid "Link copied"
-msgstr ""
+msgstr "Länken kopierades"
 
 #: journal/templates/_article_reading.html:79
 msgid "Copy link"
-msgstr ""
+msgstr "Kopiera länk"
 
 #: journal/templates/_article_reading.html:83
 msgid "More reviews"
-msgstr ""
+msgstr "Fler recensioner"
 
 #: journal/templates/_article_reading.html:85
 msgid "More articles"
-msgstr ""
+msgstr "Fler artiklar"
 
 #: journal/templates/_article_tag_picker.html:4
 msgid "Remove tag"
-msgstr ""
+msgstr "Ta bort tagg"
 
 #: journal/templates/_article_tag_picker.html:5
 msgid "Too many tags or too much text. Remove a tag to continue."
-msgstr ""
+msgstr "För många taggar eller för mycket text. Ta bort en tagg för att fortsätta."
 
 #: journal/templates/_article_tag_picker.html:13
 msgid "Find or add a tag"
-msgstr ""
+msgstr "Hitta eller lägg till en tagg"
 
 #: journal/templates/_article_tag_picker.html:18
 msgid "Choose a tag below, or type a new one and press Enter."
-msgstr ""
+msgstr "Välj en tagg nedan eller skriv en ny och tryck på Enter."
 
 #: journal/templates/article_edit.html:20
 msgid "My articles"
-msgstr ""
+msgstr "Mina artiklar"
 
 #: journal/templates/article_edit.html:25 journal/templates/review_edit.html:24
 msgid "Not published"
-msgstr ""
+msgstr "Inte publicerad"
 
 #: journal/templates/article_edit.html:32 journal/templates/review_edit.html:31
 msgid "Write"
-msgstr ""
+msgstr "Skriv"
 
 #: journal/templates/article_edit.html:33
 #: journal/templates/article_edit.html:35 journal/templates/review_edit.html:32
 #: journal/templates/review_edit.html:34
 msgid "Preview"
-msgstr ""
+msgstr "Förhandsgranska"
 
 #: journal/templates/article_edit.html:39
 #: journal/templates/article_edit.html:82 journal/templates/review_edit.html:38
@@ -9960,98 +9963,98 @@ msgstr "Spara ändringar"
 
 #: journal/templates/article_edit.html:39 journal/templates/review_edit.html:38
 msgid "Continue to publish"
-msgstr ""
+msgstr "Fortsätt till publicering"
 
 #: journal/templates/article_edit.html:49
 msgid "Featured image"
-msgstr ""
+msgstr "Utvald bild"
 
 #: journal/templates/article_edit.html:51
 msgid "Add a cover image"
-msgstr ""
+msgstr "Lägg till en omslagsbild"
 
 #: journal/templates/article_edit.html:63
 msgid "Markdown supported. Add images using the toolbar or paste them into your article."
-msgstr ""
+msgstr "Markdown stöds. Lägg till bilder med verktygsfältet eller klistra in dem i artikeln."
 
 #: journal/templates/article_edit.html:68 journal/templates/review_edit.html:54
 msgid "Publishing settings"
-msgstr ""
+msgstr "Publiceringsinställningar"
 
 #: journal/templates/article_edit.html:78 journal/templates/review_edit.html:63
 msgid "More options"
-msgstr ""
+msgstr "Fler alternativ"
 
 #: journal/templates/article_edit.html:84
 msgid "Publish article"
-msgstr ""
+msgstr "Publicera artikel"
 
 #: journal/templates/profile_articles.html:9
 msgid "View all"
-msgstr ""
+msgstr "Visa alla"
 
 #: journal/templates/review_edit.html:22
 msgid "Edit review"
-msgstr ""
+msgstr "Redigera recension"
 
 #: journal/templates/review_edit.html:49
 msgid "Markdown supported. Add images using the toolbar or paste them into your review."
-msgstr ""
+msgstr "Markdown stöds. Lägg till bilder med verktygsfältet eller klistra in dem i recensionen."
 
 #: journal/templates/review_edit.html:76
 msgid "Publish review"
-msgstr ""
+msgstr "Publicera recension"
 
 #: journal/templates/user_article_list.html:43
 msgid "Browse by tag"
-msgstr ""
+msgstr "Bläddra efter tagg"
 
 #: journal/templates/user_article_list.html:45
 msgid "All tags"
-msgstr ""
+msgstr "Alla taggar"
 
 #: journal/templates/user_article_list.html:56
 msgid "All articles"
-msgstr ""
+msgstr "Alla artiklar"
 
 #: journal/templates/user_article_list.html:59
 msgid "Clear filters"
-msgstr ""
+msgstr "Rensa filter"
 
 #: journal/templates/user_article_list.html:63
 #: journal/templates/user_article_list.html:66
 msgid "All dates"
-msgstr ""
+msgstr "Alla datum"
 
 #: journal/templates/user_article_list.html:64
 msgid "Browse by date"
-msgstr ""
+msgstr "Bläddra efter datum"
 
 #: journal/templates/user_article_list.html:72
 #, python-format
 msgid "Months in %(year)s"
-msgstr ""
+msgstr "Månader under %(year)s"
 
 #: journal/templates/user_article_list.html:72
 msgid "Months"
-msgstr ""
+msgstr "Månader"
 
 #: journal/templates/user_article_list.html:95
 msgid "Latest article"
-msgstr ""
+msgstr "Senaste artikel"
 
 #: journal/templates/user_article_list.html:125
 msgid "No articles match these filters."
-msgstr ""
+msgstr "Inga artiklar matchar de här filtren."
 
 #: journal/templates/user_article_list.html:126
 msgid "View all articles"
-msgstr ""
+msgstr "Visa alla artiklar"
 
 #: journal/templates/user_article_list.html:128
 msgid "A home for your words"
-msgstr ""
+msgstr "En plats för dina texter"
 
 #: journal/templates/user_article_list.html:129
 msgid "Write about a book, a film, or whatever is on your mind."
-msgstr ""
+msgstr "Skriv om en bok, en film eller vad du än tänker på."
