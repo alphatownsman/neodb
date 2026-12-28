@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-03 13:46-0400\n"
-"PO-Revision-Date: 2026-12-28 13:58+0000\n"
+"PO-Revision-Date: 2026-12-28 14:01+0000\n"
 "Last-Translator: Daniel Nylander <yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/neodb/neodb/sv/>\n"
 "Language: sv\n"
@@ -3869,160 +3869,160 @@ msgstr "hakka"
 #: common/models/music_format.py:18
 msgctxt "album_type"
 msgid "Album"
-msgstr ""
+msgstr "Album"
 
 #: common/models/music_format.py:19
 msgctxt "album_type"
 msgid "Single"
-msgstr ""
+msgstr "Singel"
 
 #: common/models/music_format.py:20
 msgctxt "album_type"
 msgid "EP"
-msgstr ""
+msgstr "EP"
 
 #: common/models/music_format.py:21
 msgctxt "album_type"
 msgid "Compilation"
-msgstr ""
+msgstr "Samlingsalbum"
 
 #: common/models/music_format.py:22
 msgctxt "album_type"
 msgid "Soundtrack"
-msgstr ""
+msgstr "Filmmusik"
 
 #: common/models/music_format.py:23
 msgctxt "album_type"
 msgid "Live"
-msgstr ""
+msgstr "Live"
 
 #: common/models/music_format.py:24
 msgctxt "album_type"
 msgid "Remix"
-msgstr ""
+msgstr "Remix"
 
 #: common/models/music_format.py:25
 msgctxt "album_type"
 msgid "DJ-Mix"
-msgstr ""
+msgstr "DJ-mix"
 
 #: common/models/music_format.py:26
 msgctxt "album_type"
 msgid "Mixtape"
-msgstr ""
+msgstr "Mixtape"
 
 #: common/models/music_format.py:27
 msgctxt "album_type"
 msgid "Demo"
-msgstr ""
+msgstr "Demo"
 
 #: common/models/music_format.py:28
 msgctxt "album_type"
 msgid "Spoken Word"
-msgstr ""
+msgstr "Talat ord"
 
 #: common/models/music_format.py:29
 msgctxt "album_type"
 msgid "Audiobook"
-msgstr ""
+msgstr "Ljudbok"
 
 #: common/models/music_format.py:30
 msgctxt "album_type"
 msgid "Audio Drama"
-msgstr ""
+msgstr "Ljuddrama"
 
 #: common/models/music_format.py:31
 msgctxt "album_type"
 msgid "Interview"
-msgstr ""
+msgstr "Intervju"
 
 #: common/models/music_format.py:32
 msgctxt "album_type"
 msgid "Broadcast"
-msgstr ""
+msgstr "Sändning"
 
 #: common/models/music_format.py:33
 msgctxt "album_type"
 msgid "Field Recording"
-msgstr ""
+msgstr "Fältinspelning"
 
 #: common/models/music_format.py:37
 msgctxt "media_format"
 msgid "CD"
-msgstr ""
+msgstr "CD"
 
 #: common/models/music_format.py:38
 msgctxt "media_format"
 msgid "Vinyl"
-msgstr ""
+msgstr "Vinyl"
 
 #: common/models/music_format.py:39
 msgctxt "media_format"
 msgid "Cassette"
-msgstr ""
+msgstr "Kassett"
 
 #: common/models/music_format.py:40
 msgctxt "media_format"
 msgid "Digital"
-msgstr ""
+msgstr "Digitalt"
 
 #: common/models/music_format.py:41
 msgctxt "media_format"
 msgid "SACD"
-msgstr ""
+msgstr "SACD"
 
 #: common/models/music_format.py:42
 msgctxt "media_format"
 msgid "DVD"
-msgstr ""
+msgstr "DVD"
 
 #: common/models/music_format.py:43
 msgctxt "media_format"
 msgid "Blu-ray"
-msgstr ""
+msgstr "Blu-ray"
 
 #: common/models/music_format.py:44
 msgctxt "media_format"
 msgid "MiniDisc"
-msgstr ""
+msgstr "MiniDisc"
 
 #: common/models/music_format.py:45
 msgctxt "media_format"
 msgid "VCD"
-msgstr ""
+msgstr "VCD"
 
 #: common/templates/400.html:23
 msgid "You may have submitted invalid data, or the content may have been deleted by the author."
-msgstr ""
+msgstr "Du kan ha skickat ogiltiga uppgifter, eller så kan författaren ha tagit bort innehållet."
 
 #: common/templates/400.html:25 common/templates/403.html:24
 #: common/templates/404.html:24
 msgid "If you believe this is our mistake, please contact us through the link at the bottom of the page."
-msgstr ""
+msgstr "Kontakta oss via länken längst ned på sidan om du tror att vi har gjort fel."
 
 #: common/templates/403.html:22
 msgid "Author may require you to log in before accessing this content, or you do not have permission to view it."
-msgstr ""
+msgstr "Du kan behöva logga in för att komma åt innehållet, eller så saknar du behörighet att visa det."
 
 #: common/templates/404.html:20
 msgid "Something is missing"
-msgstr ""
+msgstr "Något saknas"
 
 #: common/templates/404.html:22
 msgid "You may have visited an incorrect URL, or the content you are looking for has been deleted by the author."
-msgstr ""
+msgstr "Du kan ha besökt en felaktig adress, eller så har författaren tagit bort innehållet du söker."
 
 #: common/templates/404.html:26
 msgid "Go to Home"
-msgstr ""
+msgstr "Till startsidan"
 
 #: common/templates/500.html:22
 msgid "An internal error occurred. If this error occurs repeatedly, it will be recorded and handled by a human."
-msgstr ""
+msgstr "Ett internt fel uppstod. Om det återkommer loggas det och hanteras av en person."
 
 #: common/templates/500.html:24
 msgid "If you have an urgent situation or any questions, please contact us through the link at the bottom of the page."
-msgstr ""
+msgstr "Kontakta oss via länken längst ned på sidan om det är brådskande eller om du har frågor."
 
 #: common/templates/_footer.html:6 common/templates/common/about.html:12
 #: common/templates/common/about.html:14
@@ -4031,36 +4031,36 @@ msgstr "Om"
 
 #: common/templates/_footer.html:7
 msgid "API"
-msgstr ""
+msgstr "API"
 
 #: common/templates/_footer.html:8
 msgid "Apps"
-msgstr ""
+msgstr "Appar"
 
 #: common/templates/_footer.html:11 users/templates/users/login.html:245
 #, python-format
 msgid "You are visiting an alternative domain for %(site_name)s, please always use <a href=\"%(site_url)s%(request.get_full_path)s\">original version</a> if possible."
-msgstr ""
+msgstr "Du besöker en alternativ domän för %(site_name)s. Använd alltid <a href=\"%(site_url)s%(request.get_full_path)s\">originalversionen</a> om möjligt."
 
 #: common/templates/_header.html:19 common/templates/_header.html:177
 msgid "Title, creator, ISBN, item url, @user, @user@instance"
-msgstr ""
+msgstr "Titel, skapare, ISBN, objektadress, @user, @user@instance"
 
 #: common/templates/_header.html:34
 msgid "All items"
-msgstr ""
+msgstr "Alla objekt"
 
 #: common/templates/_header.html:62
 msgid "Journal"
-msgstr ""
+msgstr "Dagbok"
 
 #: common/templates/_header.html:102
 msgid "Explore"
-msgstr ""
+msgstr "Upptäck"
 
 #: common/templates/_header.html:106 common/views_manage.py:36
 msgid "Feed"
-msgstr ""
+msgstr "Flöde"
 
 #: common/templates/_header.html:111 journal/templates/profile.html:13
 #: users/templates/users/preferences.html:46
@@ -4070,16 +4070,16 @@ msgstr "Hem"
 #: common/templates/_header.html:127 common/templates/common/scan.html:9
 #: common/templates/common/scan.html:17
 msgid "Scan barcode"
-msgstr ""
+msgstr "Skanna streckkod"
 
 #: common/templates/_header.html:135 users/models/task.py:26
 #: users/templates/users/account.html:219
 msgid "Pending"
-msgstr ""
+msgstr "Väntar"
 
 #: common/templates/_header.html:138
 msgid "Data"
-msgstr ""
+msgstr "Data"
 
 #: common/templates/_header.html:141 common/templates/_header.html:159
 #: users/templates/users/preferences.html:12
@@ -4094,23 +4094,23 @@ msgstr "Konto"
 
 #: common/templates/_header.html:148
 msgid "Manage"
-msgstr ""
+msgstr "Hantera"
 
 #: common/templates/_header.html:152
 msgid "Logout"
-msgstr ""
+msgstr "Logga ut"
 
 #: common/templates/_header.html:156
 msgid "Sign up or login"
-msgstr ""
+msgstr "Registrera dig eller logga in"
 
 #: common/templates/_header.html:173
 msgid "Title or content  category:tv  status:complete  rating:8..10  date:2021-09-11..2022-02"
-msgstr ""
+msgstr "Titel eller innehåll  category:tv  status:complete  rating:8..10  date:2021-09-11..2022-02"
 
 #: common/templates/_header.html:175
 msgid "Name of a person or company"
-msgstr ""
+msgstr "Namn på en person eller ett företag"
 
 #: common/templates/_header.html:192
 msgid "Open"
@@ -4118,31 +4118,31 @@ msgstr "Öppna"
 
 #: common/templates/_layout_editor.html:5
 msgid "Edit layout"
-msgstr ""
+msgstr "Redigera layout"
 
 #: common/templates/_layout_editor.html:17
 msgid "Page layout"
-msgstr ""
+msgstr "Sidlayout"
 
 #: common/templates/_layout_editor.html:19
 msgid "Switch sections on or off and move them up or down. The order applies on every device."
-msgstr ""
+msgstr "Slå på eller av avsnitt och flytta dem uppåt eller nedåt. Ordningen gäller på alla enheter."
 
 #: common/templates/_layout_editor.html:40
 msgid "Move up"
-msgstr ""
+msgstr "Flytta upp"
 
 #: common/templates/_layout_editor.html:46
 msgid "Move down"
-msgstr ""
+msgstr "Flytta ned"
 
 #: common/templates/_pagination.html:3
 msgid "Pagination"
-msgstr ""
+msgstr "Sidnavigering"
 
 #: common/templates/_pagination.html:9 common/templates/_pagination.html:13
 msgid "Previous page"
-msgstr ""
+msgstr "Föregående sida"
 
 #: common/templates/_pagination.html:9 common/templates/_pagination.html:13
 msgid "Previous"
@@ -4151,11 +4151,11 @@ msgstr "Föregående"
 #: common/templates/_pagination.html:32
 #, python-format
 msgid "%(current)s of %(total)s"
-msgstr ""
+msgstr "%(current)s av %(total)s"
 
 #: common/templates/_pagination.html:38 common/templates/_pagination.html:42
 msgid "Next page"
-msgstr ""
+msgstr "Nästa sida"
 
 #: common/templates/_pagination.html:38 common/templates/_pagination.html:42
 msgid "Next"
@@ -4164,53 +4164,53 @@ msgstr "Nästa"
 #: common/templates/_sidebar.html:59
 #: users/templates/users/profile_actions.html:36
 msgid "Approving followers manually"
-msgstr ""
+msgstr "Godkänner följare manuellt"
 
 #: common/templates/_sidebar.html:109
 msgid "Current targets"
-msgstr ""
+msgstr "Aktuella mål"
 
 #: common/templates/_sidebar.html:122
 msgid "Set a collection as target, its progress will show up here."
-msgstr ""
+msgstr "Ange en samling som mål så visas framstegen här."
 
 #: common/templates/_sidebar.html:135
 msgid "Recent podcast episodes"
-msgstr ""
+msgstr "Senaste poddavsnitt"
 
 #: common/templates/_sidebar.html:149
 msgid "Currently reading"
-msgstr ""
+msgstr "Läser just nu"
 
 #: common/templates/_sidebar.html:163 journal/forms.py:212
 #: journal/templates/user_tag_list.html:13
 #: journal/templates/user_tagmember_list.html:4
 msgid "Tags"
-msgstr ""
+msgstr "Taggar"
 
 #: common/templates/_sidebar.html:169 journal/templates/user_tag_list.html:28
 #: journal/templates/user_tagmember_list.html:10
 msgid "Featured tag"
-msgstr ""
+msgstr "Utvald tagg"
 
 #: common/templates/_sidebar.html:172 journal/templates/user_tag_list.html:31
 #: journal/templates/user_tagmember_list.html:15
 msgid "Personal tag"
-msgstr ""
+msgstr "Personlig tagg"
 
 #: common/templates/_sidebar.html:179 journal/templates/user_tag_list.html:39
 msgid "No tags so far."
-msgstr ""
+msgstr "Inga taggar än."
 
 #: common/templates/_sidebar.html:183 common/templates/_sidebar.html:196
 #: journal/templates/profile_articles.html:7
 #: journal/templates/profile_items.html:5
 msgid "Show all"
-msgstr ""
+msgstr "Visa alla"
 
 #: common/templates/_sidebar.html:194
 msgid "Recent posts"
-msgstr ""
+msgstr "Senaste inlägg"
 
 #: common/templates/_sidebar_anonymous.html:15
 #, python-format
@@ -4237,114 +4237,135 @@ msgid ""
 "        </p>\n"
 "        "
 msgstr ""
+"\n"
+"        <h3>Välkommen 🙋🏻‍♀️ 🙋🏻 🙋🏻‍♂️</h3>\n"
+"        <p>\n"
+"          <i class=\"fa-solid fa-puzzle-piece\"></i> &nbsp; %(site_name)s arbetar för att skapa en fri, öppen och sammanlänkad plats för att samla och recensera böcker, filmer, musik, spel och poddar. Här kan du hantera dina samlingar, dela dina tankar, upptäcka nytt innehåll och knyta kontakt med andra.\n"
+"        </p>\n"
+"        <p>\n"
+"          <i class=\"fa-solid fa-globe\"></i> &nbsp; Det bästa sättet att logga in på %(site_name)s är med ett konto på en instans i fediversum, ett distribuerat socialt nätverk som omfattar bland annat Mastodon och Pleroma. Om du inte har registrerat dig ännu kan du <a href=\"https://joinmastodon.org/en/servers\" target=\"_blank\">välja en instans i fediversum och registrera dig</a>.\n"
+"        </p>\n"
+"        <p>\n"
+"          <i class=\"fa-brands fa-bluesky\"></i> &nbsp; Ett annat sätt att logga in är med ett Bluesky-konto. Bluesky är ett annat distribuerat socialt nätverk, även kallat ATProto. Om du inte har registrerat dig ännu kan du <a href=\"https://bsky.app\" target=\"_blank\">registrera dig via bsky.app</a>.\n"
+"        </p>\n"
+"        <p>\n"
+"          <i class=\"fa-solid fa-envelope\"></i> &nbsp; Om du inte vill gå med i vare sig fediversum eller Bluesky ännu går det också bra. Du kan skapa ett konto här med din e-postadress och länka det till fediversum och Bluesky i inställningarna när du är redo.\n"
+"        </p>\n"
+"        <p>\n"
+"          <i class=\"fa-solid fa-circle-question\"></i> &nbsp; Om du har frågor eller förslag är du välkommen att kontakta oss via <a href=\"https://mastodon.social/@neodb\">fediversum</a> eller <a href=\"https://discord.gg/uprvcH8gqD\">Discord</a>.\n"
+"        </p>\n"
+"        <p>\n"
+"          <i class=\"fa-solid fa-door-open\"></i> &nbsp; <a href=\"%(login_url)s\">Klicka här</a> för att registrera dig eller logga in.\n"
+"        </p>\n"
+"        "
 
 #: common/templates/common/about.html:45
 msgid "Statistics"
-msgstr ""
+msgstr "Statistik"
 
 #: common/templates/common/about.html:57
 msgid "Users"
-msgstr ""
+msgstr "Användare"
 
 #: common/templates/common/about.html:61
 msgid "Statuses"
-msgstr ""
+msgstr "Statusar"
 
 #: common/templates/common/about.html:65
 msgid "Known Fediverse instances"
-msgstr ""
+msgstr "Kända instanser på fediversum"
 
 #: common/templates/common/about.html:70 common/templates/common/about.html:165
 msgid "Known NeoDB instances"
-msgstr ""
+msgstr "Kända NeoDB-instanser"
 
 #: common/templates/common/about.html:74
 msgid "Statistics are being calculated. Please check back in a few minutes."
-msgstr ""
+msgstr "Statistiken beräknas. Titta in igen om några minuter."
 
 #: common/templates/common/about.html:80
 msgid "This instance"
-msgstr ""
+msgstr "Den här instansen"
 
 #: common/templates/common/about.html:83
 msgid "Instance domain"
-msgstr ""
+msgstr "Instansdomän"
 
 #: common/templates/common/about.html:87
 msgid "Software version"
-msgstr ""
+msgstr "Programversion"
 
 #: common/templates/common/about.html:92
 msgid "Source code"
-msgstr ""
+msgstr "Källkod"
 
 #: common/templates/common/about.html:94
 msgid "Registration"
-msgstr ""
+msgstr "Registrering"
 
 #: common/templates/common/about.html:97 common/views_manage.py:701
 msgid "Invite only"
-msgstr ""
+msgstr "Endast inbjudna"
 
 #: common/templates/common/about.html:99
 msgid "Open registration"
-msgstr ""
+msgstr "Öppen registrering"
 
 #: common/templates/common/about.html:102 common/views_manage.py:796
 msgid "Preferred languages"
-msgstr ""
+msgstr "Föredragna språk"
 
 #: common/templates/common/about.html:107
 msgid "Not specified"
-msgstr ""
+msgstr "Inte angivet"
 
 #: common/templates/common/about.html:115
 msgid "Team"
-msgstr ""
+msgstr "Team"
 
 #: common/templates/common/about.html:116
 msgid "The people who run this instance and keep the catalog tidy."
-msgstr ""
+msgstr "Personerna som driver instansen och håller katalogen i ordning."
 
 #: common/templates/common/about.html:121
 msgid "Site administrators"
-msgstr ""
+msgstr "Webbplatsadministratörer"
 
 #: common/templates/common/about.html:141
 msgid "Catalog moderators"
-msgstr ""
+msgstr "Katalogmoderatorer"
 
 #: common/templates/common/about.html:166
 msgid "Other communities running the same software. Follow people there from here."
-msgstr ""
+msgstr "Andra gemenskaper som använder samma programvara. Följ personer därifrån här."
 
 #: common/templates/common/about.html:181
 msgid "Copyrights and attributions"
-msgstr ""
+msgstr "Upphovsrätt och erkännanden"
 
 #: common/templates/common/about.html:185
 msgid "This website is powered by <a href=\"https://neodb.net\" target=\"_blank\">NeoDB</a>, a free and open-source software licensed under the AGPL-v3. All modifications to the software must be made available under the same license."
-msgstr ""
+msgstr "Webbplatsen drivs med <a href=\"https://neodb.net\" target=\"_blank\">NeoDB</a>, fri programvara med öppen källkod under AGPL-v3. Alla ändringar av programvaran måste göras tillgängliga under samma licens."
 
 #: common/templates/common/about.html:188
 msgid "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB."
-msgstr ""
+msgstr "Webbplatsen använder TMDB och dess API:er men stöds, certifieras eller godkänns inte på annat sätt av TMDB."
 
 #: common/templates/common/about.html:191
 msgid "This website uses Discogs' API but is not affiliated with, sponsored or endorsed by Discogs. 'Discogs' is a trademark of Zink Media, LLC."
-msgstr ""
+msgstr "Webbplatsen använder Discogs API men är inte ansluten till, sponsrad eller godkänd av Discogs. ”Discogs” är ett varumärke som tillhör Zink Media, LLC."
 
 #: common/templates/common/about.html:194
 msgid "Metadata provided by <a href=\"https://thetvdb.com\" target=\"_blank\">TheTVDB</a>. Please consider adding missing information or subscribing."
-msgstr ""
+msgstr "Metadata tillhandahålls av <a href=\"https://thetvdb.com\" target=\"_blank\">TheTVDB</a>. Överväg att lägga till saknade uppgifter eller prenumerera."
 
 #: common/templates/common/about.html:197
 msgid "Bibliographic data from the <a href=\"https://catalogue.bnf.fr\" target=\"_blank\">BnF catalogue général</a>, under the Licence Ouverte (Etalab)."
-msgstr ""
+msgstr "Bibliografiska uppgifter från <a href=\"https://catalogue.bnf.fr\" target=\"_blank\">BnF catalogue général</a>, under Licence Ouverte (Etalab)."
 
 #: common/templates/common/about.html:200
 msgid "This website may get catalog data from the sources below. These sources are not affiliated with this website."
-msgstr ""
+msgstr "Webbplatsen kan hämta kataloguppgifter från källorna nedan. Källorna är fristående från webbplatsen."
 
 #: common/templates/common/error.html:12 journal/models/crosspost.py:13
 msgid "Error"
@@ -4352,59 +4373,59 @@ msgstr "Fel"
 
 #: common/templates/common/scan.html:20
 msgid "Point the camera at a book ISBN or product barcode (EAN / UPC). You will be redirected to the search once a code is detected."
-msgstr ""
+msgstr "Rikta kameran mot en boks ISBN eller en produkts streckkod (EAN / UPC). När en kod identifieras öppnas sökningen."
 
 #: common/templates/common/scan.html:25
 msgid "Requesting camera access..."
-msgstr ""
+msgstr "Begär åtkomst till kameran …"
 
 #: common/templates/common/scan.html:32
 msgid "Or type barcode / ISBN manually"
-msgstr ""
+msgstr "Eller skriv in streckkod / ISBN manuellt"
 
 #: common/templates/common/scan.html:80
 msgid "Camera not supported on this device. Use manual entry below."
-msgstr ""
+msgstr "Kameran stöds inte på den här enheten. Ange koden manuellt nedan."
 
 #: common/templates/common/scan.html:101 common/templates/common/scan.html:121
 msgid "Scanning..."
-msgstr ""
+msgstr "Skannar …"
 
 #: common/templates/common/scan.html:118
 msgid "Loading scanner library..."
-msgstr ""
+msgstr "Läser in skannerbiblioteket …"
 
 #: common/templates/common/scan.html:132
 msgid "Could not load scanner. Use manual entry below."
-msgstr ""
+msgstr "Det gick inte att läsa in skannern. Ange koden manuellt nedan."
 
 #: common/templates/common/scan.html:140
 msgid "Camera permission denied. Use manual entry below."
-msgstr ""
+msgstr "Kameraåtkomst nekades. Ange koden manuellt nedan."
 
 #: common/templates/common/scan.html:142
 msgid "No camera found. Use manual entry below."
-msgstr ""
+msgstr "Ingen kamera hittades. Ange koden manuellt nedan."
 
 #: common/templates/common/scan.html:144
 msgid "Camera unavailable. Use manual entry below."
-msgstr ""
+msgstr "Kameran är inte tillgänglig. Ange koden manuellt nedan."
 
 #: common/templates/manage/base.html:9
 msgid "Site settings"
-msgstr ""
+msgstr "Webbplatsinställningar"
 
 #: common/templates/manage/base.html:29
 msgid "Takahe admin"
-msgstr ""
+msgstr "Takahe-administration"
 
 #: common/templates/manage/base.html:32
 msgid "Database admin"
-msgstr ""
+msgstr "Databasadministration"
 
 #: common/templates/manage/environment.html:6
 msgid "These settings come from environment variables and cannot be changed here. Edit .env and restart the server to change them. Passwords and keys are hidden."
-msgstr ""
+msgstr "Inställningarna kommer från miljövariabler och kan inte ändras här. Redigera .env och starta om servern för att ändra dem. Lösenord och nycklar är dolda."
 
 #: common/templates/manage/environment.html:23
 msgid "(empty)"
