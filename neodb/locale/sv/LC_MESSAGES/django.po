@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-03 13:46-0400\n"
-"PO-Revision-Date: 2026-12-28 14:10+0000\n"
+"PO-Revision-Date: 2026-12-28 14:11+0000\n"
 "Last-Translator: Daniel Nylander <yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/neodb/neodb/sv/>\n"
 "Language: sv\n"
@@ -7735,129 +7735,129 @@ msgstr "Svarsalternativ i omröstningen"
 
 #: social/templates/post_question.html:21
 msgid "Poll has ended."
-msgstr ""
+msgstr "Omröstningen har avslutats."
 
 #: social/templates/post_question.html:25
 msgid "Log in to vote."
-msgstr ""
+msgstr "Logga in för att rösta."
 
 #: social/templates/post_question.html:31
 #, python-format
 msgid "Poll ended at %(end_time)s"
-msgstr ""
+msgstr "Omröstningen avslutades %(end_time)s"
 
 #: social/templates/post_question.html:33
 #, python-format
 msgid "Poll ending at %(end_time)s"
-msgstr ""
+msgstr "Omröstningen avslutas %(end_time)s"
 
 #: social/templates/search_feed.html:11 social/views.py:66 social/views.py:67
 msgid "Activities from those you follow"
-msgstr ""
+msgstr "Aktiviteter från dem du följer"
 
 #: social/templates/single_post.html:12 social/templates/single_post.html:31
 msgid "Post"
-msgstr ""
+msgstr "Inlägg"
 
 #: social/templates/single_post.html:25
 msgid "Article"
-msgstr ""
+msgstr "Artikel"
 
 #: social/templates/single_post.html:28
 msgid "Poll"
-msgstr ""
+msgstr "Omröstning"
 
 #: social/views.py:68
 msgid "Activities on this site"
-msgstr ""
+msgstr "Aktiviteter på den här webbplatsen"
 
 #: social/views.py:69
 msgid "Activities from the fediverse"
-msgstr ""
+msgstr "Aktiviteter från fediversum"
 
 #: takahe/models.py:446
 msgid "Display Name"
-msgstr ""
+msgstr "Visningsnamn"
 
 #: takahe/models.py:448
 msgid "Bio"
-msgstr ""
+msgstr "Biografi"
 
 #: takahe/models.py:450
 msgid "Manually approve new followers"
-msgstr ""
+msgstr "Godkänn nya följare manuellt"
 
 #: takahe/models.py:454
 msgid "Include profile, marks and posts in discovery"
-msgstr ""
+msgstr "Inkludera profil, markeringar och inlägg i upptäckt"
 
 #: takahe/models.py:457
 msgid "Include posts in search results"
-msgstr ""
+msgstr "Inkludera inlägg i sökresultat"
 
 #: takahe/models.py:475
 msgid "Profile picture"
-msgstr ""
+msgstr "Profilbild"
 
 #: takahe/models.py:482
 msgid "Header picture"
-msgstr ""
+msgstr "Omslagsbild"
 
 #: users/models/task.py:27
 msgid "Started"
-msgstr ""
+msgstr "Började"
 
 #: users/models/user.py:71
 msgid "Enter a valid username. This value may contain only unaccented lowercase a-z and uppercase A-Z letters, numbers, and _ characters."
-msgstr ""
+msgstr "Ange ett giltigt användarnamn. Bara bokstäverna a–z och A–Z utan diakritiska tecken, siffror och _ får användas."
 
 #: users/models/user.py:132
 msgid "username"
-msgstr ""
+msgstr "användarnamn"
 
 #: users/models/user.py:137
 msgid "Required. 50 characters or fewer. Letters, digits and _ only."
-msgstr ""
+msgstr "Obligatoriskt. Högst 50 tecken. Bara bokstäver, siffror och _."
 
 #: users/models/user.py:140
 msgid "A user with that username already exists."
-msgstr ""
+msgstr "En användare med det användarnamnet finns redan."
 
 #: users/models/user.py:414
 msgid "This username is already taken."
-msgstr ""
+msgstr "Användarnamnet är redan upptaget."
 
 #: users/models/webauthn.py:15
 msgid "credential ID"
-msgstr ""
+msgstr "Autentiseringsuppgifts-id"
 
 #: users/models/webauthn.py:16
 msgid "public key"
-msgstr ""
+msgstr "Offentlig nyckel"
 
 #: users/models/webauthn.py:17
 msgid "sign count"
-msgstr ""
+msgstr "Signeringsräknare"
 
 #: users/models/webauthn.py:18
 msgid "transports"
-msgstr ""
+msgstr "Överföringsmetoder"
 
 #: users/models/webauthn.py:19
 msgid "created"
-msgstr ""
+msgstr "Skapad"
 
 #: users/models/webauthn.py:20
 msgid "last used"
-msgstr ""
+msgstr "Senast använd"
 
 #: users/templates/users/_crosspost_row.html:5
 msgid "Crossposted successfully."
-msgstr ""
+msgstr "Korspubliceringen lyckades."
 
 #: users/templates/users/_crosspost_row.html:41
 msgid "Re-authorize"
-msgstr ""
+msgstr "Auktorisera på nytt"
 
 #: users/templates/users/_crosspost_row.html:52
 msgid "Retry"
@@ -7866,222 +7866,222 @@ msgstr "Försök igen"
 #: users/templates/users/_crosspost_row.html:57
 #: users/templates/users/crossposts.html:21
 msgid "Dismiss"
-msgstr ""
+msgstr "Avfärda"
 
 #: users/templates/users/_hardcover_row.html:30
 #: users/templates/users/_storygraph_row.html:30
 msgid "Create new book"
-msgstr ""
+msgstr "Skapa ny bok"
 
 #: users/templates/users/_hardcover_row.html:31
 #: users/templates/users/_rym_row.html:28
 #: users/templates/users/_storygraph_row.html:31
 msgid "Then paste the link above; leave blank to skip this row."
-msgstr ""
+msgstr "Klistra sedan in länken ovan. Lämna tomt för att hoppa över raden."
 
 #: users/templates/users/_hardcover_row.html:42
 #: users/templates/users/_rym_row.html:39
 #: users/templates/users/_storygraph_row.html:42
 msgid "(skip)"
-msgstr ""
+msgstr "(hoppa över)"
 
 #: users/templates/users/_hardcover_section.html:5
 #: users/templates/users/_hardcover_section.html:23
 msgid "Import from Hardcover"
-msgstr ""
+msgstr "Importera från Hardcover"
 
 #: users/templates/users/_hardcover_section.html:11
 #: users/templates/users/_rym_section.html:11
 #: users/templates/users/_storygraph_section.html:11
 msgid "Review pending matches"
-msgstr ""
+msgstr "Granska väntande matchningar"
 
 #: users/templates/users/_hardcover_section.html:17
 msgid "Cancel the Hardcover import? Progress will be discarded."
-msgstr ""
+msgstr "Avbryta Hardcover-importen? Framstegen går förlorade."
 
 #: users/templates/users/_hardcover_section.html:18
 #: users/templates/users/_rym_section.html:18
 #: users/templates/users/_storygraph_section.html:18
 msgid "Cancel import"
-msgstr ""
+msgstr "Avbryt importen"
 
 #: users/templates/users/_hardcover_section.html:31
 msgid "On Hardcover, open <a href=\"https://hardcover.app/account/exports\" target=\"_blank\" rel=\"noopener\"><b>Export your data</b></a> in your account settings, then generate and download a CSV export."
-msgstr ""
+msgstr "Öppna <a href=\"https://hardcover.app/account/exports\" target=\"_blank\" rel=\"noopener\"><b>Export your data</b></a> i kontoinställningarna på Hardcover och skapa och hämta sedan en CSV-export."
 
 #: users/templates/users/_hardcover_section.html:33
 #: users/templates/users/_rym_section.html:33
 #: users/templates/users/_storygraph_section.html:33
 msgid "Upload the downloaded CSV file below."
-msgstr ""
+msgstr "Ladda upp den hämtade CSV-filen nedan."
 
 #: users/templates/users/_hardcover_section.html:35
 msgid "Books are matched by ISBN or ASIN against the local catalog, then by ISBN on Google Books and OpenLibrary, with a title and author search as fallback. After auto-matching, you can preview the matches in a table, edit any link or shelf status, and confirm the import."
-msgstr ""
+msgstr "Böcker matchas med ISBN eller ASIN mot den lokala katalogen, sedan med ISBN på Google Books och OpenLibrary och till sist vid behov genom sökning på titel och författare. Efter automatisk matchning kan du förhandsgranska träffarna i en tabell."
 
 #: users/templates/users/_hardcover_section.html:38
 msgid "Each book keeps its privacy setting from Hardcover: public books are imported as public, followers-only books as followers only, and private books as mentioned only."
-msgstr ""
+msgstr "Varje bok behåller sin synlighetsinställning från Hardcover. Offentliga böcker importeras som offentliga, böcker för följare som synliga för följare och privata böcker som synliga för omnämnda."
 
 #: users/templates/users/_hardcover_section.html:41
 #: users/templates/users/_rym_section.html:38
 #: users/templates/users/_storygraph_section.html:38
 msgid "You can also re-upload a previously-downloaded matched CSV — the existing <code>link</code> column will be honoured as the default match."
-msgstr ""
+msgstr "Du kan också ladda upp en tidigare hämtad CSV-fil med matchningar. Den befintliga kolumnen <code>link</code> används då som standardmatchning."
 
 #: users/templates/users/import/hardcover.html:21
 #: users/templates/users/import/storygraph.html:18
 msgid "Reading status, star rating and review of each book."
-msgstr ""
+msgstr "Lässtatus, stjärnbetyg och recension för varje bok."
 
 #: users/templates/users/import/hardcover.html:22
 #: users/templates/users/import/rym.html:19
 #: users/templates/users/import/storygraph.html:19
 msgid "Rows that you set to skip in the preview."
-msgstr ""
+msgstr "Rader som du har valt att hoppa över i förhandsvisningen."
 
 #: users/templates/users/_hardcover_section.html:45
 #: users/templates/users/_rym_section.html:42
 #: users/templates/users/_storygraph_section.html:42
 msgid "Upload and match"
-msgstr ""
+msgstr "Ladda upp och matcha"
 
 #: users/templates/users/_hardcover_section.html:51
 #: users/templates/users/_rym_section.html:48
 #: users/templates/users/_storygraph_section.html:48
 msgid "Download previous matches"
-msgstr ""
+msgstr "Hämta tidigare matchningar"
 
 #: users/templates/users/_import_rules.html:3
 msgid "What is imported"
-msgstr ""
+msgstr "Det här importeras"
 
 #: users/templates/users/_import_rules.html:8
 msgid "What is skipped"
-msgstr ""
+msgstr "Det här hoppas över"
 
 #: users/templates/users/_import_rules.html:14
 msgid "Data you already have"
-msgstr ""
+msgstr "Uppgifter du redan har"
 
 #: users/templates/users/_import_rules.html:20
 msgid "Importing again"
-msgstr ""
+msgstr "Importera igen"
 
 #: users/templates/users/_pref_device.html:4
 msgid "Settings for current device"
-msgstr ""
+msgstr "Inställningar för aktuell enhet"
 
 #: users/templates/users/_pref_device.html:6
 msgid "Theme"
-msgstr ""
+msgstr "Tema"
 
 #: users/templates/users/_pref_device.html:9
 msgid "System"
-msgstr ""
+msgstr "System"
 
 #: users/templates/users/_pref_device.html:11
 msgid "Light"
-msgstr ""
+msgstr "Ljust"
 
 #: users/templates/users/_pref_device.html:13
 msgid "Dark"
-msgstr ""
+msgstr "Mörkt"
 
 #: users/templates/users/_pref_device.html:15
 msgid "Focus mode"
-msgstr ""
+msgstr "Fokusläge"
 
 #: users/templates/users/_pref_device.html:18
 msgid "Hide reviews and ratings from other users"
-msgstr ""
+msgstr "Dölj recensioner och betyg från andra användare"
 
 #: users/templates/users/_pref_device.html:20
 msgid "Demetrication"
-msgstr ""
+msgstr "Dölj antal"
 
 #: users/templates/users/_pref_device.html:23
 msgid "Hide number of likes, boosts and replies"
-msgstr ""
+msgstr "Dölj antal gilla-markeringar, delningar och svar"
 
 #: users/templates/users/_pref_device.html:25
 msgid "Number of items per page"
-msgstr ""
+msgstr "Antal objekt per sida"
 
 #: users/templates/users/_pref_device.html:34
 msgid "Custom styles"
-msgstr ""
+msgstr "Anpassade stilar"
 
 #: users/templates/users/_pref_device.html:58
 msgid "Settings for current device saved"
-msgstr ""
+msgstr "Inställningarna för aktuell enhet har sparats"
 
 #: users/templates/users/_rym_row.html:27
 msgid "Create new album"
-msgstr ""
+msgstr "Skapa nytt album"
 
 #: users/templates/users/_rym_section.html:5
 #: users/templates/users/_rym_section.html:23
 msgid "Import from RateYourMusic"
-msgstr ""
+msgstr "Importera från RateYourMusic"
 
 #: users/templates/users/_rym_section.html:17
 msgid "Cancel the RateYourMusic import? Progress will be discarded."
-msgstr ""
+msgstr "Avbryta RateYourMusic-importen? Framstegen går förlorade."
 
 #: users/templates/users/_rym_section.html:31
 msgid "On RateYourMusic, go to your profile and use the <b>Export your music catalog</b> option to download your library as a CSV file."
-msgstr ""
+msgstr "Gå till din profil på RateYourMusic och använd alternativet <b>Export your music catalog</b> för att hämta biblioteket som en CSV-fil."
 
 #: users/templates/users/_rym_section.html:35
 msgid "Albums are matched by title + artist (and year if present) — first against the local catalog, then MusicBrainz, then Spotify. After auto-matching, you'll preview the matches in a table, edit any link or shelf status, and confirm the import."
-msgstr ""
+msgstr "Album matchas med titel och artist samt år om det finns, först mot den lokala katalogen, sedan MusicBrainz och sist Spotify. Efter automatisk matchning kan du förhandsgranska träffarna i en tabell, redigera länkar eller hyllstatus och bekräfta importen."
 
 #: users/templates/users/import/rym.html:18
 msgid "Status, rating and review of each album."
-msgstr ""
+msgstr "Status, betyg och recension för varje album."
 
 #: users/templates/users/import/rym.html:20
 msgid "Existing marks, ratings and reviews are replaced with the values in the preview, also when the status moves back."
-msgstr ""
+msgstr "Befintliga markeringar, betyg och recensioner ersätts med värdena i förhandsvisningen, även när statusen går bakåt."
 
 #: users/templates/users/import/steam.html:5
 msgid "Log in with Steam to confirm your Steam ID."
-msgstr ""
+msgstr "Logga in med Steam för att bekräfta ditt Steam-id."
 
 #: users/templates/users/import/steam.html:6
 msgid "Choose what to import on the next page, then start the import."
-msgstr ""
+msgstr "Välj vad du vill importera på nästa sida och starta sedan importen."
 
 #: users/templates/users/_storygraph_section.html:5
 #: users/templates/users/_storygraph_section.html:23
 msgid "Import from StoryGraph"
-msgstr ""
+msgstr "Importera från StoryGraph"
 
 #: users/templates/users/_storygraph_section.html:17
 msgid "Cancel the StoryGraph import? Progress will be discarded."
-msgstr ""
+msgstr "Avbryta StoryGraph-importen? Framstegen går förlorade."
 
 #: users/templates/users/_storygraph_section.html:31
 msgid "On StoryGraph, click <a href=\"https://app.thestorygraph.com/user-export\" target=\"_blank\" rel=\"noopener\"><b>Export your library</b></a> to download your library as a CSV file."
-msgstr ""
+msgstr "Klicka på <a href=\"https://app.thestorygraph.com/user-export\" target=\"_blank\" rel=\"noopener\"><b>Export your library</b></a> på StoryGraph för att hämta biblioteket som en CSV-fil."
 
 #: users/templates/users/_storygraph_section.html:35
 msgid "Books are matched by ISBN — first against the local catalog, then Google Books and OpenLibrary — with a title + author search as fallback. After auto-matching, you'll preview the matches in a table, edit any link or shelf status, and confirm the import."
-msgstr ""
+msgstr "Böcker matchas med ISBN, först mot den lokala katalogen, sedan Google Books och OpenLibrary, med sökning på titel och författare som reserv. Efter automatisk matchning kan du förhandsgranska träffarna i en tabell, redigera länkar eller hyllstatus och bekräfta importen."
 
 #: users/templates/users/account.html:11
 msgid "Account information"
-msgstr ""
+msgstr "Kontoinformation"
 
 #: users/templates/users/account.html:20
 msgid "Display name, avatar and other information"
-msgstr ""
+msgstr "Visningsnamn, avatar och annan information"
 
 #: users/templates/users/account.html:23
 msgid "Updating profile information here will turn off automatic sync of display name, bio and avatar from your Mastodon instance. Sure to continue?"
-msgstr ""
+msgstr "Om du uppdaterar profilinformationen här stängs automatisk synkronisering av visningsnamn, biografi och avatar från din Mastodon-instans av. Vill du fortsätta?"
 
 #: users/templates/users/account.html:26
 msgid "Username"
@@ -8094,120 +8094,120 @@ msgstr "E-postadress"
 #: users/templates/users/account.html:59 users/templates/users/register.html:43
 #, python-format
 msgid "Please click the confirmation link in the email sent to %(pending_email)s; if you haven't received it for more than a few minutes, please input and save again."
-msgstr ""
+msgstr "Klicka på bekräftelselänken i meddelandet som skickades till %(pending_email)s. Om du inte har fått det efter några minuter anger du adressen och sparar igen."
 
 #: users/templates/users/account.html:61 users/templates/users/register.html:46
 msgid "Email is recommended as a backup login method, if you log in via a Fediverse instance"
-msgstr ""
+msgstr "E-post rekommenderas som reservmetod för inloggning om du loggar in via en instans i fediversum"
 
 #: users/templates/users/account.html:73 users/templates/users/login.html:71
 msgid "Fediverse (Mastodon)"
-msgstr ""
+msgstr "Fediversum (Mastodon)"
 
 #: users/templates/users/account.html:79
 msgid "Verified identity"
-msgstr ""
+msgstr "Verifierad identitet"
 
 #: users/templates/users/account.html:86 users/templates/users/account.html:148
 #: users/templates/users/account.html:186
 #: users/templates/users/account.html:307
 msgid "Last updated"
-msgstr ""
+msgstr "Senast uppdaterad"
 
 #: users/templates/users/account.html:92
 msgid "If you have not yet registered with any Federated instance, you may <a href=\"https://joinmastodon.org/zh/servers\" target=\"_blank\">choose an instance</a> and register."
-msgstr ""
+msgstr "Om du ännu inte har registrerat dig på en federerad instans kan du <a href=\"https://joinmastodon.org/zh/servers\" target=\"_blank\">välja en instans</a> och registrera dig."
 
 #: users/templates/users/account.html:97
 msgid "To associate with another federated identity, please enter the domain name of the instance where the new identity is located."
-msgstr ""
+msgstr "Ange domännamnet för instansen där din nya identitet finns för att koppla till en annan federerad identitet."
 
 #: users/templates/users/account.html:99
 msgid "If you have registered with a federated instance, please enter the instance domain name."
-msgstr ""
+msgstr "Ange instansens domännamn om du har registrerat dig på en federerad instans."
 
 #: users/templates/users/account.html:104
 msgid "e.g. mastodon.online"
-msgstr ""
+msgstr "t.ex. mastodon.online"
 
 #: users/templates/users/account.html:108
 msgid "Go to target instance and authorize with the identity"
-msgstr ""
+msgstr "Gå till målinstansen och auktorisera med identiteten"
 
 #: users/templates/users/account.html:113
 msgid "After replacing the association, you may use the new Fediverse identity to log in and control data visibility. Existing data such as tags, comments, and collections will not be affected."
-msgstr ""
+msgstr "När kopplingen har ersatts kan du logga in med din nya identitet i fediversum och styra datans synlighet. Befintliga uppgifter som taggar, kommentarer och samlingar påverkas inte."
 
 #: users/templates/users/account.html:115
 msgid "Once associated with Fediverse identity, you can discover more users and use the full features of this site."
-msgstr ""
+msgstr "När du har kopplat en identitet i fediversum kan du upptäcka fler användare och använda webbplatsens alla funktioner."
 
 #: users/templates/users/account.html:123
 #: users/templates/users/account.html:160
 #: users/templates/users/account.html:206
 msgid "Once disconnected, you will no longer be able login with this identity. Are you sure to continue?"
-msgstr ""
+msgstr "När kopplingen tas bort kan du inte längre logga in med identiteten. Vill du fortsätta?"
 
 #: users/templates/users/account.html:126
 msgid "Disconnect with this identity"
-msgstr ""
+msgstr "Koppla bort den här identiteten"
 
 #: users/templates/users/account.html:135
 msgid "Threads.net"
-msgstr ""
+msgstr "Threads.net"
 
 #: users/templates/users/account.html:141
 msgid "Verified threads.net account"
-msgstr ""
+msgstr "Verifierat threads.net-konto"
 
 #: users/templates/users/account.html:154
 msgid "Link with a different threads.net account"
-msgstr ""
+msgstr "Länka till ett annat threads.net-konto"
 
 #: users/templates/users/account.html:154
 msgid "Link with a threads.net account"
-msgstr ""
+msgstr "Länka till ett threads.net-konto"
 
 #: users/templates/users/account.html:163
 msgid "Disconnect with Threads"
-msgstr ""
+msgstr "Koppla bort Threads"
 
 #: users/templates/users/account.html:173 users/templates/users/login.html:92
 msgid "Bluesky (ATProto)"
-msgstr ""
+msgstr "Bluesky (ATProto)"
 
 #: users/templates/users/account.html:179
 msgid "Verified ATProto identity"
-msgstr ""
+msgstr "Verifierad ATProto-identitet"
 
 #: users/templates/users/account.html:194 users/templates/users/login.html:196
 msgid "ATProto handle"
-msgstr ""
+msgstr "ATProto-kontoidentitet"
 
 #: users/templates/users/account.html:200
 msgid "Link with a different ATProto identity"
-msgstr ""
+msgstr "Länka till en annan ATProto-identitet"
 
 #: users/templates/users/account.html:200
 msgid "Link with an ATProto identity"
-msgstr ""
+msgstr "Länka till en ATProto-identitet"
 
 #: users/templates/users/account.html:209
 msgid "Disconnect with ATProto identity"
-msgstr ""
+msgstr "Koppla bort ATProto-identiteten"
 
 #: users/templates/users/account.html:224
 msgid "Passkeys"
-msgstr ""
+msgstr "Nycklar för lösenordsfri inloggning"
 
 #: users/templates/users/account.html:226 users/templates/users/welcome.html:29
 msgid "Name this passkey:"
-msgstr ""
+msgstr "Namnge nyckeln:"
 
 #: users/templates/users/account.html:227 users/templates/users/login.html:54
 #: users/templates/users/welcome.html:30 users/views/webauthn.py:116
 msgid "Passkey"
-msgstr ""
+msgstr "Inloggningsnyckel"
 
 #: users/templates/users/account.html:233
 #: users/templates/users/authorized_app_create.html:24
@@ -8217,35 +8217,35 @@ msgstr "Namn"
 #: users/templates/users/account.html:234
 #: users/templates/users/account.html:384
 msgid "Created"
-msgstr ""
+msgstr "Skapad"
 
 #: users/templates/users/account.html:235
 msgid "Last used"
-msgstr ""
+msgstr "Senast använd"
 
 #: users/templates/users/account.html:260
 msgid "No passkeys registered."
-msgstr ""
+msgstr "Inga inloggningsnycklar registrerade."
 
 #: users/templates/users/account.html:265
 msgid "Add passkey"
-msgstr ""
+msgstr "Lägg till inloggningsnyckel"
 
 #: users/templates/users/account.html:273
 msgid "Sync and import social account"
-msgstr ""
+msgstr "Synkronisera och importera socialt konto"
 
 #: users/templates/users/account.html:283
 msgid "Sync display name, bio and avatar"
-msgstr ""
+msgstr "Synkronisera visningsnamn, biografi och avatar"
 
 #: users/templates/users/account.html:291
 msgid "Sync follow, mute and block"
-msgstr ""
+msgstr "Synkronisera följningar, tystningar och blockeringar"
 
 #: users/templates/users/account.html:294
 msgid "Save sync settings"
-msgstr ""
+msgstr "Spara synkroniseringsinställningar"
 
 #: users/templates/users/account.html:296
 msgid "New follow, mute and blocks in the associated identity may be automatically imported; removal has to be done manually."
